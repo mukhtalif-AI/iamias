@@ -1,0 +1,64 @@
+{
+  "intro": "The Constitution as a building: promises below, three pillars, three floors, a roof that changes.",
+  "blocks": [
+    { "id": "amend", "zone": "roof", "name": "Amending the Constitution", "where": "Part XX, Art. 368", "line": "Parliament can change almost anything by special majority, some parts also need half the states, but never the basic structure.", "notes": ["10-amendments"] },
+    { "id": "emergency", "zone": "roof", "name": "Emergency provisions", "where": "Part XVIII, Art. 352-360", "line": "National, State (President's rule) and Financial emergencies: the federal building can turn unitary in a crisis.", "notes": ["07-emergency-provisions"] },
+
+    { "id": "u-leg", "zone": "pillar", "floor": "union", "col": "leg", "name": "Parliament", "where": "Part V Ch. II, Art. 79-122", "line": "President + Rajya Sabha + Lok Sabha. Makes Union laws, controls money, holds the government answerable.", "notes": ["03-parliament"] },
+    { "id": "u-exe", "zone": "pillar", "floor": "union", "col": "exe", "name": "President, PM and ministers", "where": "Part V Ch. I, Art. 52-78", "line": "The President is the formal head; real power is with the PM and Council of Ministers, answerable to the Lok Sabha.", "notes": ["04-president-governor-executive"] },
+    { "id": "u-jud", "zone": "pillar", "floor": "union", "col": "jud", "name": "Supreme Court", "where": "Part V Ch. IV, Art. 124-147", "line": "Top court: final interpreter of the Constitution, guardian of Fundamental Rights (Art. 32).", "notes": ["05-judiciary"] },
+    { "id": "s-leg", "zone": "pillar", "floor": "state", "col": "leg", "name": "State Legislature", "where": "Part VI Ch. III, Art. 168-212", "line": "Governor + Assembly (+ Council in a few states). Makes laws on the State List.", "notes": ["03-parliament"] },
+    { "id": "s-exe", "zone": "pillar", "floor": "state", "col": "exe", "name": "Governor, CM and ministers", "where": "Part VI Ch. II, Art. 153-167", "line": "The Governor is appointed by the President; real power is with the CM and ministers answerable to the Assembly.", "notes": ["04-president-governor-executive"] },
+    { "id": "s-jud", "zone": "pillar", "floor": "state", "col": "jud", "name": "High Courts", "where": "Part VI Ch. V-VI, Art. 214-237", "line": "Top court of a state, with writ power under Art. 226 (wider than the SC's Art. 32), and control over lower courts.", "notes": ["05-judiciary"] },
+    { "id": "local", "zone": "pillar", "floor": "local", "col": "all", "name": "Panchayats and municipalities", "where": "Parts IX and IXA, Art. 243-243ZG", "line": "Third tier made constitutional by the 73rd and 74th Amendments (1992): elections every 5 years, reserved seats, state election and finance commissions.", "notes": ["11-local-government"] },
+
+    { "id": "fed", "zone": "walls", "name": "Union-State relations", "where": "Part XI, Art. 245-263; Seventh Schedule", "line": "Three lists (Union, State, Concurrent) divide law-making; the Union is stronger: residuary powers, Art. 249, 252, 254.", "notes": ["06-federalism-centre-state"] },
+    { "id": "money", "zone": "walls", "name": "Sharing money", "where": "Part XII, Art. 264-300A", "line": "Who taxes what, and how it is shared: Finance Commission (Art. 280), GST Council (Art. 279A).", "notes": ["06-federalism-centre-state"] },
+    { "id": "special", "zone": "walls", "name": "Special areas", "where": "Part X; Fifth and Sixth Schedules; Art. 371", "line": "Tribal areas get their own arrangements: Fifth Schedule (most states), Sixth Schedule (Assam, Meghalaya, Tripura, Mizoram).", "notes": ["14-special-areas-schedules"] },
+    { "id": "ut", "zone": "walls", "name": "Union territories", "where": "Part VIII, Art. 239-242", "line": "Run by the Union through an administrator; Delhi and Puducherry have assemblies.", "notes": ["12-citizenship-union-territory"] },
+
+    { "id": "eci", "zone": "guards", "name": "Election Commission", "where": "Part XV, Art. 324-329", "line": "Runs elections to Parliament, State legislatures, President and Vice-President. Anti-defection: Tenth Schedule.", "notes": ["13-elections-anti-defection"] },
+    { "id": "cbodies", "zone": "guards", "name": "Other constitutional bodies", "where": "CAG Art. 148-151; UPSC Art. 315-323; Finance Commission Art. 280; NCSC/NCST/NCBC Art. 338-338B", "line": "Named in the Constitution itself, so their independence is protected: fixed tenure, removal only like a judge or by special procedure.", "notes": ["08-constitutional-bodies"] },
+    { "id": "sbodies", "zone": "guards", "name": "Statutory bodies", "where": "Made by Acts of Parliament", "line": "NHRC, CVC, CBI, Lokpal, NGT and others: created by law, so Parliament can change them more easily.", "notes": ["09-statutory-bodies"] },
+
+    { "id": "preamble", "zone": "foundation", "name": "Preamble", "where": "Before Part I", "line": "The why of the Constitution: who made it (We the people), what India is (sovereign, socialist, secular, democratic republic) and its goals.", "notes": ["00-making-of-constitution-preamble"] },
+    { "id": "citizen", "zone": "foundation", "name": "Union and citizenship", "where": "Part I Art. 1-4; Part II Art. 5-11", "line": "What India's territory is and who its citizens are; Parliament can form new states (Art. 3).", "notes": ["12-citizenship-union-territory"] },
+    { "id": "fr", "zone": "foundation", "name": "Fundamental Rights", "where": "Part III, Art. 12-35", "line": "Rights you can take straight to court; the State cannot take them away by ordinary law.", "notes": ["01-fundamental-rights"] },
+    { "id": "dpsp", "zone": "foundation", "name": "Directive Principles", "where": "Part IV, Art. 36-51", "line": "Goals for the State (welfare, equality): not enforceable in court but 'fundamental in governance'.", "notes": ["02-dpsp-and-duties"] },
+    { "id": "duties", "zone": "foundation", "name": "Fundamental Duties", "where": "Part IVA, Art. 51A", "line": "Eleven duties of citizens, added by the 42nd Amendment (1976) on the Swaran Singh Committee's advice.", "notes": ["02-dpsp-and-duties"] }
+  ],
+  "links": [
+    { "from": "u-leg", "to": "u-exe", "how": "Lok Sabha keeps the government in office: ministers are collectively responsible to it (Art. 75(3)); a no-confidence vote removes them. Parliament can also impeach the President (Art. 61)." },
+    { "from": "u-exe", "to": "u-leg", "how": "The President summons and prorogues Parliament, can dissolve the Lok Sabha (Art. 85), gives assent to bills (Art. 111) and makes ordinances when it is not sitting (Art. 123)." },
+    { "from": "u-jud", "to": "u-leg", "how": "Judicial review: the Supreme Court can strike down laws, even amendments that break the basic structure (Kesavananda Bharati, 1973)." },
+    { "from": "u-leg", "to": "u-jud", "how": "Parliament can remove a judge by a special majority in both Houses (Art. 124(4))." },
+    { "from": "u-exe", "to": "u-jud", "how": "The President appoints Supreme Court judges (Art. 124(2)); in practice on the collegium's advice." },
+    { "from": "u-exe", "to": "s-exe", "how": "The President appoints the Governor (Art. 155), who holds office during the President's pleasure; Art. 356 lets the Union take over a state's government." },
+    { "from": "u-leg", "to": "s-leg", "how": "Parliament can make laws on State List subjects if the Rajya Sabha says it is in the national interest (Art. 249) or when states ask (Art. 252); on the Concurrent List a Union law wins (Art. 254)." },
+    { "from": "s-leg", "to": "local", "how": "States decide how much power and money panchayats and municipalities get (Art. 243G, Eleventh Schedule with 29 subjects; Twelfth Schedule with 18)." },
+    { "from": "u-jud", "to": "fr", "how": "Guardian of Fundamental Rights: anyone can go straight to the Supreme Court under Art. 32 (writs); High Courts under Art. 226." },
+    { "from": "s-jud", "to": "fr", "how": "High Courts issue writs under Art. 226 for Fundamental Rights and also for other legal rights." },
+    { "from": "cbodies", "to": "u-leg", "how": "The CAG audits government spending and reports to Parliament, where the Public Accounts Committee examines it (Art. 151)." },
+    { "from": "eci", "to": "u-leg", "how": "The Election Commission conducts elections to Parliament and to the offices of President and Vice-President (Art. 324)." },
+    { "from": "eci", "to": "s-leg", "how": "It also conducts elections to State legislatures; local body elections are run by State Election Commissions (Art. 243K)." },
+    { "from": "money", "to": "s-exe", "how": "The Finance Commission (Art. 280) recommends how central taxes are shared with states; the GST Council (Art. 279A) sets GST rates jointly." },
+    { "from": "amend", "to": "fr", "how": "Rights can be amended under Art. 368, but not in a way that destroys the basic structure; the 44th Amendment (1978) removed the right to property from Part III." },
+    { "from": "emergency", "to": "fed", "how": "During a national emergency (Art. 352) Parliament can make laws on State subjects and the Union can direct states: the federation turns unitary." },
+    { "from": "emergency", "to": "fr", "how": "Art. 358 suspends Art. 19 in a war or external-aggression emergency; Art. 359 can suspend enforcement of other rights, but never Art. 20 and 21 (44th Amendment)." },
+    { "from": "dpsp", "to": "fr", "how": "Balance between them is part of the basic structure (Minerva Mills, 1980); Art. 31C protects some laws made for DPSP goals." },
+    { "from": "preamble", "to": "amend", "how": "The Preamble is part of the Constitution and can be amended, as in 1976 (42nd Amendment added socialist, secular, integrity), but not its basic features." },
+    { "from": "fed", "to": "s-leg", "how": "The Seventh Schedule's State List is what State legislatures make laws on: police, public order, agriculture, health and more." },
+    { "from": "special", "to": "s-exe", "how": "In Fifth Schedule areas the Governor can modify laws; Sixth Schedule areas have autonomous district councils." }
+  ],
+  "parts": [
+    { "group": "Who we are", "items": [["I", "The Union and its territory", "1-4"], ["II", "Citizenship", "5-11"]] },
+    { "group": "What we are promised", "items": [["III", "Fundamental Rights", "12-35"], ["IV", "Directive Principles", "36-51"], ["IVA", "Fundamental Duties", "51A"]] },
+    { "group": "Who runs the country", "items": [["V", "The Union", "52-151"], ["VI", "The States", "152-237"], ["VIII", "Union territories", "239-242"]] },
+    { "group": "Power to the grassroots", "items": [["IX", "Panchayats", "243-243O"], ["IXA", "Municipalities", "243P-243ZG"], ["IXB", "Co-operative societies", "243ZH-243ZT"], ["X", "Scheduled and tribal areas", "244-244A"]] },
+    { "group": "How the Union and States share", "items": [["XI", "Relations between Union and States", "245-263"], ["XII", "Finance, property, contracts and suits", "264-300A"], ["XIII", "Trade and commerce within India", "301-307"]] },
+    { "group": "Who keeps it fair", "items": [["XIV", "Services (UPSC, SPSC)", "308-323"], ["XIVA", "Tribunals", "323A-323B"], ["XV", "Elections", "324-329A"], ["XVI", "Special provisions for certain classes", "330-342A"]] },
+    { "group": "Language", "items": [["XVII", "Official language", "343-351"]] },
+    { "group": "When things go wrong", "items": [["XVIII", "Emergency provisions", "352-360"], ["XIX", "Miscellaneous", "361-367"]] },
+    { "group": "How it changes, and the fine print", "items": [["XX", "Amendment of the Constitution", "368"], ["XXI", "Temporary, transitional and special provisions", "369-392"], ["XXII", "Short title, commencement, repeals", "393-395"]] }
+  ]
+}

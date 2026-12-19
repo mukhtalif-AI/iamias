@@ -1,0 +1,35 @@
+/* Owner dashboard (/owner, public site only). Tokens only (DESIGN.md); the pictures here are its own. */
+.own-bars { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--s-2); }
+.own-bars li { display: grid; grid-template-columns: minmax(0, 11rem) 1fr auto; gap: var(--s-3); align-items: center; font-size: var(--t-sm); }
+.own-bar-l { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.own-bar { height: 10px; border-radius: var(--r-sm); background: var(--bg2); overflow: hidden; }
+.own-bar i { display: block; height: 100%; background: var(--accent); border-radius: inherit; }
+.own-bar-v { font-family: var(--font-mono); font-variant-numeric: tabular-nums; }
+.own-bar-v small { color: var(--muted); }
+
+.own-days { margin: var(--s-4) 0 0; }
+.own-days-cols { display: flex; align-items: flex-end; gap: 2px; height: 140px; padding: var(--s-2) 0; border-bottom: 1px solid var(--line); }
+.own-day { position: relative; flex: 1 1 0; height: 100%; display: flex; align-items: flex-end; justify-content: center; }
+.own-day i { position: absolute; bottom: 0; width: 70%; border-radius: 2px 2px 0 0; min-height: 1px; }
+.own-day i.b { background: var(--accent-soft); width: 100%; }
+.own-day i.a { background: var(--accent); }
+.own-days figcaption { margin-top: var(--s-2); font-size: var(--t-xs); }
+.own-key { display: inline-block; width: .8em; height: .8em; border-radius: 2px; vertical-align: -1px; }
+.own-key.a { background: var(--accent); }
+.own-key.b { background: var(--accent-soft); border: 1px solid var(--line); }
+
+.own-table { overflow-x: auto; }
+.own-table table { width: 100%; border-collapse: collapse; font-size: var(--t-sm); }
+.own-table th, .own-table td { padding: var(--s-2) var(--s-3); border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+.own-table th { color: var(--muted); font-weight: 600; white-space: nowrap; }
+.own-table .num { text-align: right; font-family: var(--font-mono); font-variant-numeric: tabular-nums; white-space: nowrap; }
+.own-table td:first-child { max-width: 28rem; overflow-wrap: anywhere; }
+
+.own-funnel { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--s-2); }
+.own-funnel li { display: grid; grid-template-columns: 1fr auto; gap: 0 var(--s-3); }
+.own-funnel b { font-family: var(--font-mono); }
+.own-funnel small { grid-column: 1 / -1; font-size: var(--t-xs); }
+
+@media (max-width: 560px) {
+  .own-bars li { grid-template-columns: minmax(0, 7rem) 1fr auto; }
+}

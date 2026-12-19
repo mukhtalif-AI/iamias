@@ -1,0 +1,1994 @@
+{
+ "subject": "governance",
+ "version": 1,
+ "questions": [
+  {
+   "id": "pyq-2026-83181e",
+   "chapter": "02-e-governance",
+   "kind": "pyq",
+   "upsc": "2026",
+   "stem": "Which one of the following best describes the key objective of India’s ‘Open Network for Digital Commerce’ (ONDC) initiative ?",
+   "options": [
+    "To allow government control over all digital commerce transactions",
+    "To replace private e-commerce players",
+    "To break the dominance of large e-commerce platforms by enabling interoperability across networks",
+    "To mandate UPI-based payments for all online transactions"
+   ],
+   "answer": "To break the dominance of large e-commerce platforms by enabling interoperability across networks",
+   "why": "ONDC is an open protocol that lets buyers and sellers on different apps trade with each other, reducing the pull of a few big platforms.",
+   "key_note": "Unofficial key"
+  },
+  {
+   "id": "pyq-2026-4454e7",
+   "chapter": "03-civil-services",
+   "kind": "pyq",
+   "upsc": "2026",
+   "stem": "Mr. X, a senior officer, was overseeing a critical vaccination programme during a pandemic. He found that a private service provider responsible for vaccine distribution was compromising on quality to make profits. Despite immense pressure to manage the issue due to vested interests, he raised his voice based on the principles of public administration which he learnt during various training programmes attended across his career. He reported the issue to the appropriate vigilance authority and halted the contract to ensure citizen welfare. Which one among the following principles of public administration was most strongly demonstrated by Mr. X’s actions ?",
+   "options": [
+    "Esprit de corps",
+    "Equity",
+    "Accountability",
+    "Delegation"
+   ],
+   "answer": "Accountability",
+   "why": "Reporting the fault to vigilance and stopping the contract shows answerability to citizens, that is, accountability.",
+   "key_note": "Unofficial key"
+  },
+  {
+   "id": "pyq-2026-10516c",
+   "chapter": "01-transparency-accountability",
+   "kind": "pyq",
+   "upsc": "2026",
+   "stem": "Ms. X is a mid-level civil service official working in the urban development department of a major city. Recently, she was involved in approving a contract for a public infrastructure project — a new community park. During the approval process, she received a piece of confidential information indicating that one of the shortlisted contractors had a history of poor workmanship and allegations of corruption in other cities, though nothing had been legally proven. The Head of the Department, Mr. Y, advised her not to disclose this information to the project committee or the public because it could delay the project and damage the city’s reputation. However, Ms. X believed that withholding such information compromised transparency and public trust. What amongst the following should Ms. X do now ?",
+   "statements": [
+    "Immediately disclose the information to the project committee and the public",
+    "Recommend removing the contractor from the shortlist to protect the project’s integrity",
+    "Propose a ‘limited disclosure’ to an oversight committee, while keeping the information confidential from the public for the time being"
+   ],
+   "tail": "Select the answer using the code given below :",
+   "options": [
+    "1 and 2 only",
+    "3 only",
+    "2 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": "3 only",
+   "why": "Quiet disclosure to an oversight body protects both the process and fairness to a contractor against whom nothing is proven.",
+   "key_note": "Unofficial key"
+  },
+  {
+   "id": "pyq-2023-c13982",
+   "chapter": "01-transparency-accountability",
+   "kind": "pyq",
+   "upsc": "2023",
+   "stem": "With reference to India, consider the following pairs : Action        The Act under which it is covered",
+   "statements": [
+    "Unauthorized wearing of police or military uniforms : The Official Secrets Act, 1923",
+    "Knowingly misleading or otherwise interfering with a police officer or military officer when engaged in their duties : The Indian Evidence Act, 1872",
+    "Celebratory gunfire which can endanger the personal safety of others : The Arms (Amendment) Act, 2019"
+   ],
+   "tail": "How many of the above pairs are correctly matched?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "answer": "Only two",
+   "why": "Fake uniforms and obstructing officers both fall under the Official Secrets Act, not the Evidence Act; celebratory firing was made an offence in 2019."
+  },
+  {
+   "id": "pyq-2020-e4f178",
+   "chapter": "03-civil-services",
+   "kind": "pyq",
+   "upsc": "2020",
+   "stem": "In the context of India, which one of the following is the characteristic appropriate for bureaucracy ?",
+   "options": [
+    "An agency for widening the scope of parliamentary democracy",
+    "An agency for strengthening the structure of federalism",
+    "An agency for facilitating political stability and economic growth",
+    "An agency for the implementation of public policy"
+   ],
+   "answer": "An agency for the implementation of public policy",
+   "why": "The civil service exists to carry out the policy chosen by elected governments."
+  },
+  {
+   "id": "pyq-2015-1fb45c",
+   "chapter": "05-service-delivery-dbt-decentralisation",
+   "kind": "pyq",
+   "upsc": "2015",
+   "stem": "The Government of India has established NITI Aayog to replace the",
+   "options": [
+    "Human Rights Commission",
+    "Finance Commission",
+    "Law Commission",
+    "Planning Commission"
+   ],
+   "answer": "Planning Commission",
+   "why": "NITI Aayog replaced the Planning Commission on 1 January 2015."
+  },
+  {
+   "id": "c7099b5394",
+   "chapter": "01-transparency-accountability",
+   "kind": "original",
+   "stem": "The grassroots movement whose public hearings in Rajasthan led the demand for a right to information was",
+   "options": [
+    "Mazdoor Kisan Shakti Sangathan",
+    "Narmada Bachao Andolan",
+    "Chipko Movement",
+    "Self Employed Women's Association"
+   ],
+   "answer": "Mazdoor Kisan Shakti Sangathan",
+   "why": "Its jan sunwais compared muster rolls with real work and exposed ghost names.",
+   "difficulty": "easy"
+  },
+  {
+   "id": "93d0283e39",
+   "chapter": "01-transparency-accountability",
+   "kind": "original",
+   "stem": "The Supreme Court first held the right to know to be part of freedom of speech under Article 19(1)(a) in",
+   "options": [
+    "State of UP v Raj Narain (1975)",
+    "Kesavananda Bharati (1973)",
+    "Indra Sawhney (1992)",
+    "Vishaka (1997)"
+   ],
+   "answer": "State of UP v Raj Narain (1975)",
+   "why": "S P Gupta (1981) carried the idea further for government records.",
+   "difficulty": "hard"
+  },
+  {
+   "id": "fdfd49df24",
+   "chapter": "01-transparency-accountability",
+   "kind": "original",
+   "stem": "The Right to Information Act, 2005 came into force on",
+   "options": [
+    "12 October 2005",
+    "15 June 2005",
+    "26 January 2006",
+    "1 April 2005"
+   ],
+   "answer": "12 October 2005",
+   "why": "It replaced the Freedom of Information Act, 2002, which was never brought into force.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "e058ceca50",
+   "chapter": "01-transparency-accountability",
+   "kind": "original",
+   "stem": "Consider the following statements about the RTI Act, 2005.",
+   "statements": [
+    "Information must normally be given within 30 days.",
+    "Information about the life or liberty of a person must be given within 48 hours.",
+    "Only persons who can show a personal interest may apply."
+   ],
+   "tail": "How many of the above statements are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "answer": "Only two",
+   "why": "Any citizen may apply without giving reasons.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "56b7f4bbc7",
+   "chapter": "01-transparency-accountability",
+   "kind": "original",
+   "stem": "Which section of the RTI Act requires public authorities to publish information on their own, without being asked?",
+   "options": [
+    "Section 4",
+    "Section 8",
+    "Section 24",
+    "Section 2"
+   ],
+   "answer": "Section 4",
+   "why": "Section 8 lists the exemptions.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "fd8668e934",
+   "chapter": "01-transparency-accountability",
+   "kind": "original",
+   "stem": "The maximum penalty an Information Commission can impose on an official for delay or refusal under the RTI Act is",
+   "options": [
+    "Rs 25,000",
+    "Rs 10,000",
+    "Rs 1 lakh",
+    "Rs 5,000"
+   ],
+   "answer": "Rs 25,000",
+   "why": "The fine is Rs 250 a day up to that cap.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "ae601df7af",
+   "chapter": "01-transparency-accountability",
+   "kind": "original",
+   "stem": "The 2nd Administrative Reforms Commission described the right to information as the",
+   "options": [
+    "\"Master Key to Good Governance\"",
+    "\"Soul of the Constitution\"",
+    "\"Steel Frame of India\"",
+    "\"Fourth Pillar of Democracy\""
+   ],
+   "answer": "\"Master Key to Good Governance\"",
+   "why": "That was the title of its first report.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "cfe0339115",
+   "chapter": "01-transparency-accountability",
+   "kind": "original",
+   "stem": "The 2nd Administrative Reforms Commission was first chaired by",
+   "options": [
+    "Veerappa Moily",
+    "Morarji Desai",
+    "K Santhanam",
+    "M N Venkatachaliah"
+   ],
+   "answer": "Veerappa Moily",
+   "why": "Morarji Desai chaired the first ARC of 1966.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "cf99d1de17",
+   "chapter": "01-transparency-accountability",
+   "kind": "original",
+   "stem": "Under the RTI (Amendment) Act, 2019, the tenure and salary of Information Commissioners are",
+   "options": [
+    "set by the Central government",
+    "fixed in the Constitution",
+    "equal by law to those of Election Commissioners",
+    "set by the Supreme Court"
+   ],
+   "answer": "set by the Central government",
+   "why": "Before 2019 the Act tied them to the Election Commissioners; critics say the change weakens independence.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "2370d8d4ee",
+   "chapter": "01-transparency-accountability",
+   "kind": "original",
+   "stem": "The Digital Personal Data Protection Act, 2023 amended which part of the RTI Act?",
+   "options": [
+    "Section 8(1)(j), on personal information",
+    "Section 4, on proactive disclosure",
+    "Section 7, on time limits",
+    "Section 20, on penalties"
+   ],
+   "answer": "Section 8(1)(j), on personal information",
+   "why": "It removed the \"larger public interest\" override for personal information.",
+   "difficulty": "hard"
+  },
+  {
+   "id": "30811793ee",
+   "chapter": "01-transparency-accountability",
+   "kind": "original",
+   "stem": "The Citizens' Charter idea was first launched in 1991 in",
+   "options": [
+    "the United Kingdom",
+    "the United States",
+    "Singapore",
+    "New Zealand"
+   ],
+   "answer": "the United Kingdom",
+   "why": "India adopted it in 1997.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "256c36b12d",
+   "chapter": "01-transparency-accountability",
+   "kind": "original",
+   "stem": "The main weakness of Citizens' Charters in India is that they",
+   "options": [
+    "are not legally enforceable and give no compensation",
+    "are written into the Constitution",
+    "apply only to private firms",
+    "can be enforced only by courts"
+   ],
+   "answer": "are not legally enforceable and give no compensation",
+   "why": "Right-to-services laws were the fix, turning promises into rights.",
+   "difficulty": "easy"
+  },
+  {
+   "id": "7131ad1414",
+   "chapter": "01-transparency-accountability",
+   "kind": "original",
+   "stem": "Sevottam, a model for service delivery excellence, was developed by",
+   "options": [
+    "the Department of Administrative Reforms and Public Grievances",
+    "NITI Aayog",
+    "the CAG",
+    "the Election Commission"
+   ],
+   "answer": "the Department of Administrative Reforms and Public Grievances",
+   "why": "It tied Citizens' Charters to grievance redress and service quality.",
+   "difficulty": "hard"
+  },
+  {
+   "id": "c73218f05d",
+   "chapter": "01-transparency-accountability",
+   "kind": "original",
+   "stem": "The first State to pass a right to public services law with timelines and penalties was",
+   "options": [
+    "Madhya Pradesh",
+    "Karnataka",
+    "Bihar",
+    "Kerala"
+   ],
+   "answer": "Madhya Pradesh",
+   "why": "Its Lok Sewa Guarantee Act came in 2010; Karnataka's Sakala followed.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "6614abe136",
+   "chapter": "01-transparency-accountability",
+   "kind": "original",
+   "stem": "CPGRAMS is",
+   "options": [
+    "an online portal for public grievances against central ministries",
+    "a scheme for rural roads",
+    "a criminal records database",
+    "a pension scheme"
+   ],
+   "answer": "an online portal for public grievances against central ministries",
+   "why": "CPGRAMS is the Centralised Public Grievance Redress and Monitoring System.",
+   "difficulty": "easy"
+  },
+  {
+   "id": "08913a7d64",
+   "chapter": "01-transparency-accountability",
+   "kind": "original",
+   "stem": "Consider the following statements about the Prevention of Corruption (Amendment) Act, 2018.",
+   "statements": [
+    "It made giving a bribe an offence.",
+    "Section 17A requires prior approval before investigating decisions taken in official duty.",
+    "It abolished the Central Vigilance Commission."
+   ],
+   "tail": "How many of the above statements are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "answer": "Only two",
+   "why": "The CVC continues; it has been statutory since 2003.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "1e0d81b43e",
+   "chapter": "01-transparency-accountability",
+   "kind": "original",
+   "stem": "The Central Vigilance Commission got statutory status in",
+   "options": [
+    "2003",
+    "1964",
+    "2013",
+    "1988"
+   ],
+   "answer": "2003",
+   "why": "It was first set up in 1964 by an executive resolution on the Santhanam Committee's advice.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "d3088a7945",
+   "chapter": "01-transparency-accountability",
+   "kind": "original",
+   "stem": "The Lokpal and Lokayuktas Act was passed in",
+   "options": [
+    "2013",
+    "2011",
+    "2019",
+    "2005"
+   ],
+   "answer": "2013",
+   "why": "The first Lokpal was appointed only in 2019.",
+   "difficulty": "easy"
+  },
+  {
+   "id": "ca8a087061",
+   "chapter": "01-transparency-accountability",
+   "kind": "original",
+   "stem": "Which of the following comes under the Lokpal's jurisdiction, subject to safeguards?",
+   "options": [
+    "The Prime Minister",
+    "The President",
+    "Judges of the Supreme Court",
+    "The Chief Election Commissioner"
+   ],
+   "answer": "The Prime Minister",
+   "why": "Some areas such as national security and public order are excluded for the PM.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "363cfab4be",
+   "chapter": "01-transparency-accountability",
+   "kind": "original",
+   "stem": "The Whistle Blowers Protection Act, 2014",
+   "options": [
+    "has not yet been brought into operation",
+    "is enforced by the Lokpal",
+    "applies only to private companies",
+    "was struck down by the Supreme Court"
+   ],
+   "answer": "has not yet been brought into operation",
+   "why": "Weak protection is one reason RTI activists face attacks.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "333637dd5c",
+   "chapter": "01-transparency-accountability",
+   "kind": "original",
+   "stem": "The Corruption Perceptions Index is published by",
+   "options": [
+    "Transparency International",
+    "the World Bank",
+    "the CAG",
+    "the UN Office on Drugs and Crime"
+   ],
+   "answer": "Transparency International",
+   "why": "It ranks countries by experts' and business people's view of public sector corruption.",
+   "difficulty": "easy"
+  },
+  {
+   "id": "f595546b88",
+   "chapter": "01-transparency-accountability",
+   "kind": "original",
+   "stem": "Consider the following statements about the Public Examinations (Prevention of Unfair Means) Act, 2024.",
+   "statements": [
+    "It covers exams conducted by UPSC, SSC, railway boards and NTA.",
+    "Offences under it are cognisable and non-bailable.",
+    "It automatically covers all State board and university exams."
+   ],
+   "tail": "How many of the above statements are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "answer": "Only two",
+   "why": "States must adopt it or pass their own laws to cover their exams.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "faf7796fe4",
+   "chapter": "01-transparency-accountability",
+   "kind": "original",
+   "stem": "Under the Public Examinations Act, 2024, an organised paper leak can attract imprisonment of",
+   "options": [
+    "5 to 10 years and a fine of at least Rs 1 crore",
+    "up to 1 year",
+    "life imprisonment only",
+    "a fine only"
+   ],
+   "answer": "5 to 10 years and a fine of at least Rs 1 crore",
+   "why": "Ordinary unfair means carry 3-5 years and up to Rs 10 lakh.",
+   "difficulty": "hard"
+  },
+  {
+   "id": "f08e2c682e",
+   "chapter": "01-transparency-accountability",
+   "kind": "original",
+   "stem": "The Supreme Court judgment that ordered timely appointments to Information Commissions is",
+   "options": [
+    "Anjali Bhardwaj (2019)",
+    "Vineet Narain (1997)",
+    "Prakash Singh (2006)",
+    "Lily Thomas (2013)"
+   ],
+   "answer": "Anjali Bhardwaj (2019)",
+   "why": "Vineet Narain dealt with the CBI and Prakash Singh with police reform.",
+   "difficulty": "hard"
+  },
+  {
+   "id": "bd3cd129fd",
+   "chapter": "01-transparency-accountability",
+   "kind": "original",
+   "stem": "In 2024 the Supreme Court struck down the Electoral Bond scheme mainly because it",
+   "options": [
+    "violated voters' right to information about political funding",
+    "was passed without a vote",
+    "gave too much money to small parties",
+    "was a State subject"
+   ],
+   "answer": "violated voters' right to information about political funding",
+   "why": "Anonymous donations hid who funded parties.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "5042479323",
+   "chapter": "01-transparency-accountability",
+   "kind": "original",
+   "stem": "Accountability, as distinct from transparency, means that officials",
+   "options": [
+    "must answer for their actions and face consequences",
+    "must publish all files",
+    "must be elected",
+    "must work in public view only"
+   ],
+   "answer": "must answer for their actions and face consequences",
+   "why": "Transparency lets citizens see; accountability makes officials answer.",
+   "difficulty": "easy"
+  },
+  {
+   "id": "e5782d86b1",
+   "chapter": "02-e-governance",
+   "kind": "original",
+   "stem": "Bhoomi, an early e-governance project, computerised",
+   "options": [
+    "land records in Karnataka",
+    "bill payments in Kerala",
+    "village kiosks in Madhya Pradesh",
+    "railway reservations nationwide"
+   ],
+   "answer": "land records in Karnataka",
+   "why": "FRIENDS was Kerala's bill counter and Gyandoot Madhya Pradesh's kiosks.",
+   "difficulty": "easy"
+  },
+  {
+   "id": "86a2419dec",
+   "chapter": "02-e-governance",
+   "kind": "original",
+   "stem": "Consider the following e-governance projects and their States.",
+   "statements": [
+    "e-Seva - Andhra Pradesh",
+    "FRIENDS - Kerala",
+    "Gyandoot - Madhya Pradesh"
+   ],
+   "tail": "How many of the above pairs are correctly matched?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "answer": "All three",
+   "why": "These State pioneers took technology to the citizen's counter.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "6f7e2a5334",
+   "chapter": "02-e-governance",
+   "kind": "original",
+   "stem": "Filing GST returns and registering a company online through MCA21 are examples of",
+   "options": [
+    "G2B e-governance",
+    "G2C e-governance",
+    "G2G e-governance",
+    "G2E e-governance"
+   ],
+   "answer": "G2B e-governance",
+   "why": "G2B is government to business; G2C would be a citizen getting a certificate.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "4f6d6ed9d1",
+   "chapter": "02-e-governance",
+   "kind": "original",
+   "stem": "A pension that starts automatically when a person turns 60, with no application needed, shows which stage of e-governance?",
+   "options": [
+    "Transformation",
+    "Information",
+    "Transaction",
+    "Interaction only"
+   ],
+   "answer": "Transformation",
+   "why": "Transformation redesigns the process around the citizen; transaction only moves the form online.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "b1184ed7c8",
+   "chapter": "02-e-governance",
+   "kind": "original",
+   "stem": "The National Informatics Centre was set up in",
+   "options": [
+    "1976",
+    "1986",
+    "2006",
+    "1991"
+   ],
+   "answer": "1976",
+   "why": "It computerised central ministries; railway booking went online in 1986.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "b600f6362d",
+   "chapter": "02-e-governance",
+   "kind": "original",
+   "stem": "The National e-Governance Plan of 2006 organised its work through",
+   "options": [
+    "Mission Mode Projects",
+    "Five-Year Plans",
+    "Public-private partnerships only",
+    "State finance commissions"
+   ],
+   "answer": "Mission Mode Projects",
+   "why": "There were 27, later 31, such as passports, MCA21, income tax and e-Courts.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "1b1b9c6098",
+   "chapter": "02-e-governance",
+   "kind": "original",
+   "stem": "Common Service Centres are",
+   "options": [
+    "village-level counters where people can get government and digital services",
+    "central ministry offices",
+    "private banks",
+    "courts for consumer cases"
+   ],
+   "answer": "village-level counters where people can get government and digital services",
+   "why": "They give assisted access to people without phones or digital skills.",
+   "difficulty": "easy"
+  },
+  {
+   "id": "fb8dce9338",
+   "chapter": "02-e-governance",
+   "kind": "original",
+   "stem": "Digital India was launched on",
+   "options": [
+    "1 July 2015",
+    "15 August 2014",
+    "1 April 2016",
+    "2 October 2015"
+   ],
+   "answer": "1 July 2015",
+   "why": "Its three pillars are infrastructure, services on demand and digital empowerment.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "e988fcb398",
+   "chapter": "02-e-governance",
+   "kind": "original",
+   "stem": "BharatNet aims to",
+   "options": [
+    "connect gram panchayats with optical fibre broadband",
+    "launch communication satellites",
+    "build 5G towers in cities",
+    "replace post offices"
+   ],
+   "answer": "connect gram panchayats with optical fibre broadband",
+   "why": "It targets about 2.5 lakh gram panchayats.",
+   "difficulty": "easy"
+  },
+  {
+   "id": "e559ff3486",
+   "chapter": "02-e-governance",
+   "kind": "original",
+   "stem": "Consider the following platforms and what they do.",
+   "statements": [
+    "UMANG - one app for many government services",
+    "DigiLocker - storing and sharing official documents digitally",
+    "GeM - online buying of goods and services by government"
+   ],
+   "tail": "How many of the above pairs are correctly matched?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "answer": "All three",
+   "why": "GeM is the Government e-Marketplace, started in 2016.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "93aea44177",
+   "chapter": "02-e-governance",
+   "kind": "original",
+   "stem": "PMGDISHA is a scheme for",
+   "options": [
+    "digital literacy in rural households",
+    "rural roads",
+    "drinking water",
+    "disability pensions"
+   ],
+   "answer": "digital literacy in rural households",
+   "why": "It belongs to the digital empowerment pillar of Digital India.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "7b8f58b84f",
+   "chapter": "02-e-governance",
+   "kind": "original",
+   "stem": "The 2nd ARC's report on e-governance used the word SMART. Which of the following is NOT one of its letters' meanings?",
+   "options": [
+    "Scalable",
+    "Simple",
+    "Accountable",
+    "Transparent"
+   ],
+   "answer": "Scalable",
+   "why": "SMART stood for Simple, Moral, Accountable, Responsive and Transparent.",
+   "difficulty": "hard"
+  },
+  {
+   "id": "e4968bba90",
+   "chapter": "02-e-governance",
+   "kind": "original",
+   "stem": "The JAM trinity refers to",
+   "options": [
+    "Jan Dhan, Aadhaar and Mobile",
+    "Jobs, Agriculture and Manufacturing",
+    "Justice, Accountability and Morality",
+    "Jan Aushadhi, Ayushman and MGNREGA"
+   ],
+   "answer": "Jan Dhan, Aadhaar and Mobile",
+   "why": "Together they make Direct Benefit Transfer possible.",
+   "difficulty": "easy"
+  },
+  {
+   "id": "049e1f6c44",
+   "chapter": "02-e-governance",
+   "kind": "original",
+   "stem": "Aadhaar numbers are issued by",
+   "options": [
+    "the Unique Identification Authority of India",
+    "the Election Commission",
+    "the Registrar General of India",
+    "the Reserve Bank of India"
+   ],
+   "answer": "the Unique Identification Authority of India",
+   "why": "UIDAI was set up in 2009 and got a law in 2016.",
+   "difficulty": "easy"
+  },
+  {
+   "id": "29c7aa56eb",
+   "chapter": "02-e-governance",
+   "kind": "original",
+   "stem": "UPI was developed and is run by",
+   "options": [
+    "the National Payments Corporation of India",
+    "the Reserve Bank of India directly",
+    "the State Bank of India",
+    "NITI Aayog"
+   ],
+   "answer": "the National Payments Corporation of India",
+   "why": "NPCI is promoted by banks under RBI oversight; UPI launched in 2016.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "9799357df3",
+   "chapter": "02-e-governance",
+   "kind": "original",
+   "stem": "The Account Aggregator framework lets a person",
+   "options": [
+    "share their financial data from one institution with another, with consent",
+    "open accounts in many banks at once",
+    "borrow from the RBI",
+    "merge two bank accounts"
+   ],
+   "answer": "share their financial data from one institution with another, with consent",
+   "why": "RBI created it in 2016 and it went live in 2021.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "a9ddd6898d",
+   "chapter": "02-e-governance",
+   "kind": "original",
+   "stem": "In the Aadhaar judgment of 2018, the Supreme Court",
+   "options": [
+    "upheld Aadhaar for welfare and taxes but barred its compulsory use by private companies",
+    "struck down Aadhaar completely",
+    "made Aadhaar compulsory for all bank accounts",
+    "made Aadhaar compulsory for school admission"
+   ],
+   "answer": "upheld Aadhaar for welfare and taxes but barred its compulsory use by private companies",
+   "why": "The 2017 Puttaswamy ruling had earlier made privacy a fundamental right.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "231c37fa60",
+   "chapter": "02-e-governance",
+   "kind": "original",
+   "stem": "Digital public infrastructure (DPI) was made a major theme by India during its presidency of",
+   "options": [
+    "the G20 in 2023",
+    "BRICS in 2021",
+    "the UN Security Council in 2021",
+    "SCO in 2017"
+   ],
+   "answer": "the G20 in 2023",
+   "why": "DPI means shared digital rails such as identity, payments and data exchange.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "82653137b2",
+   "chapter": "02-e-governance",
+   "kind": "original",
+   "stem": "A common reason poor and elderly people are wrongly denied rations under biometric systems is",
+   "options": [
+    "worn or faded fingerprints that fail to match",
+    "lack of ration shops",
+    "high grain prices",
+    "absence of ration cards in English"
+   ],
+   "answer": "worn or faded fingerprints that fail to match",
+   "why": "Tighter checks cut fraud but raise wrongful exclusion.",
+   "difficulty": "easy"
+  },
+  {
+   "id": "d9def63442",
+   "chapter": "02-e-governance",
+   "kind": "original",
+   "stem": "Which of the following best describes \"human-centred design\" in e-governance?",
+   "options": [
+    "Designing services around the needs of the weakest users, with assisted and offline access",
+    "Building the largest possible database first",
+    "Moving every service online only",
+    "Counting the number of transactions"
+   ],
+   "answer": "Designing services around the needs of the weakest users, with assisted and offline access",
+   "why": "Local languages, voice and IVRS helplines are part of it.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "5494016668",
+   "chapter": "02-e-governance",
+   "kind": "original",
+   "stem": "IVRS in e-governance helps most those citizens who",
+   "options": [
+    "have no smartphone or cannot read well",
+    "use only computers",
+    "live abroad",
+    "run large businesses"
+   ],
+   "answer": "have no smartphone or cannot read well",
+   "why": "IVRS means interactive voice response system, used over an ordinary phone call.",
+   "difficulty": "easy"
+  },
+  {
+   "id": "0cf21c0e7b",
+   "chapter": "02-e-governance",
+   "kind": "original",
+   "stem": "Bhashini is a government platform for",
+   "options": [
+    "AI-based translation across Indian languages",
+    "electricity billing",
+    "land records",
+    "tax filing"
+   ],
+   "answer": "AI-based translation across Indian languages",
+   "why": "Local-language access is key to reaching all users.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "1d4d725ffd",
+   "chapter": "02-e-governance",
+   "kind": "original",
+   "stem": "PRAGATI is",
+   "options": [
+    "a platform for the Prime Minister's review of major projects and grievances",
+    "a rural roads scheme",
+    "a credit scheme for MSMEs",
+    "a law on data protection"
+   ],
+   "answer": "a platform for the Prime Minister's review of major projects and grievances",
+   "why": "It is one of the dashboards that let progress be tracked.",
+   "difficulty": "hard"
+  },
+  {
+   "id": "ed5c9d051e",
+   "chapter": "02-e-governance",
+   "kind": "original",
+   "stem": "Open government data is published on",
+   "options": [
+    "data.gov.in",
+    "mygov.in only",
+    "uidai.gov.in",
+    "rbi.org.in"
+   ],
+   "answer": "data.gov.in",
+   "why": "MyGov is the citizen-participation platform.",
+   "difficulty": "easy"
+  },
+  {
+   "id": "45febe5ef8",
+   "chapter": "02-e-governance",
+   "kind": "original",
+   "stem": "The open network that lets buyers and sellers on different apps trade with each other is",
+   "options": [
+    "ONDC",
+    "GeM",
+    "UMANG",
+    "PFMS"
+   ],
+   "answer": "ONDC",
+   "why": "ONDC is the Open Network for Digital Commerce, started in 2022.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "35091cd37a",
+   "chapter": "03-civil-services",
+   "kind": "original",
+   "stem": "The first Indian to join the Indian Civil Service was",
+   "options": [
+    "Satyendranath Tagore",
+    "Surendranath Banerjea",
+    "Romesh Chunder Dutt",
+    "Dadabhai Naoroji"
+   ],
+   "answer": "Satyendranath Tagore",
+   "why": "He entered in 1864.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "457b3d3321",
+   "chapter": "03-civil-services",
+   "kind": "original",
+   "stem": "Who called the All India Services the \"steel frame\" of the administration and defended them in the Constituent Assembly?",
+   "options": [
+    "Sardar Vallabhbhai Patel",
+    "Jawaharlal Nehru",
+    "B R Ambedkar",
+    "C Rajagopalachari"
+   ],
+   "answer": "Sardar Vallabhbhai Patel",
+   "why": "He argued that a united, impartial service would hold the new country together.",
+   "difficulty": "easy"
+  },
+  {
+   "id": "256505a1f7",
+   "chapter": "03-civil-services",
+   "kind": "original",
+   "stem": "Which of the following are All India Services today?",
+   "statements": [
+    "Indian Administrative Service",
+    "Indian Police Service",
+    "Indian Foreign Service"
+   ],
+   "tail": "Select the correct answer using the code given below.",
+   "options": [
+    "1 and 2 only",
+    "1, 2 and 3",
+    "2 and 3 only",
+    "1 and 3 only"
+   ],
+   "answer": "1 and 2 only",
+   "why": "The third All India Service is the Indian Forest Service (1966); the Foreign Service is a Central service.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "0cbc65e51e",
+   "chapter": "03-civil-services",
+   "kind": "original",
+   "stem": "A new All India Service can be created by Parliament after a resolution of",
+   "options": [
+    "the Rajya Sabha supported by two-thirds of members present and voting",
+    "the Lok Sabha by simple majority",
+    "half of the State legislatures",
+    "the UPSC"
+   ],
+   "answer": "the Rajya Sabha supported by two-thirds of members present and voting",
+   "why": "This is under Article 312, because these services serve the States too.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "a11e67ecbe",
+   "chapter": "03-civil-services",
+   "kind": "original",
+   "stem": "Article 311 of the Constitution protects civil servants by providing that",
+   "options": [
+    "they cannot be dismissed by an authority below the one that appointed them, and must get a hearing",
+    "they cannot be transferred",
+    "they cannot be prosecuted",
+    "their pay cannot be cut in an emergency"
+   ],
+   "answer": "they cannot be dismissed by an authority below the one that appointed them, and must get a hearing",
+   "why": "It is one of the safeguards Patel won for the services.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "ad60a59806",
+   "chapter": "03-civil-services",
+   "kind": "original",
+   "stem": "The Union and State Public Service Commissions are provided for in",
+   "options": [
+    "Articles 315 to 323",
+    "Articles 308 to 314",
+    "Articles 324 to 329",
+    "Articles 280 to 281"
+   ],
+   "answer": "Articles 315 to 323",
+   "why": "Articles 308-314 deal with the services themselves.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "37ab5bb059",
+   "chapter": "03-civil-services",
+   "kind": "original",
+   "stem": "The principle that ministers, not civil servants, take public credit and blame for government decisions is called",
+   "options": [
+    "anonymity",
+    "neutrality",
+    "delegation",
+    "esprit de corps"
+   ],
+   "answer": "anonymity",
+   "why": "Neutrality means serving any elected government impartially.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "32de0ba5f4",
+   "chapter": "03-civil-services",
+   "kind": "original",
+   "stem": "The idea of a \"committed bureaucracy\", debated from the 1970s, meant civil servants committed to",
+   "options": [
+    "the ruling party's programme",
+    "the Constitution alone",
+    "their own cadre",
+    "international bodies"
+   ],
+   "answer": "the ruling party's programme",
+   "why": "Critics said it blurred the neutrality the services were built on.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "c2c7509805",
+   "chapter": "03-civil-services",
+   "kind": "original",
+   "stem": "Assigning officers to a domain such as finance or health after 10-15 years of service was recommended by the",
+   "options": [
+    "2nd Administrative Reforms Commission",
+    "Kothari Committee",
+    "Satish Chandra Committee",
+    "Lee Commission"
+   ],
+   "answer": "2nd Administrative Reforms Commission",
+   "why": "It is a middle path between generalists and specialists.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "bdc5576c6e",
+   "chapter": "03-civil-services",
+   "kind": "original",
+   "stem": "Consider the following committees and their focus.",
+   "statements": [
+    "Kothari Committee (1976) - recruitment and selection methods",
+    "Hota Committee (2004) - tenure and performance in the civil services",
+    "Baswan Committee (2016) - age limit and number of attempts in the civil services exam"
+   ],
+   "tail": "How many of the above pairs are correctly matched?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "answer": "All three",
+   "why": "The 2nd ARC's tenth report (2008) covered personnel administration as a whole.",
+   "difficulty": "hard"
+  },
+  {
+   "id": "6c24e4a179",
+   "chapter": "03-civil-services",
+   "kind": "original",
+   "stem": "In the T S R Subramanian case (2013), the Supreme Court directed that",
+   "options": [
+    "Civil Services Boards decide transfers and officers act on written, not oral, instructions",
+    "all IAS officers be elected",
+    "civil servants be allowed to join parties",
+    "lateral entry be banned"
+   ],
+   "answer": "Civil Services Boards decide transfers and officers act on written, not oral, instructions",
+   "why": "It also called for a minimum fixed tenure.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "ab4ddff8d7",
+   "chapter": "03-civil-services",
+   "kind": "original",
+   "stem": "The Prakash Singh judgment of 2006 deals with",
+   "options": [
+    "police reforms",
+    "reservation in promotions",
+    "the right to privacy",
+    "anti-defection"
+   ],
+   "answer": "police reforms",
+   "why": "It ordered fixed tenure for police chiefs, State Security Commissions and separation of investigation from law and order.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "d24f08a97b",
+   "chapter": "03-civil-services",
+   "kind": "original",
+   "stem": "Mission Karmayogi is",
+   "options": [
+    "a national programme for building the capacity of civil servants",
+    "a rural jobs scheme",
+    "a scheme for yoga in schools",
+    "a police modernisation plan"
+   ],
+   "answer": "a national programme for building the capacity of civil servants",
+   "why": "It was approved in September 2020.",
+   "difficulty": "easy"
+  },
+  {
+   "id": "4c0e46e5d6",
+   "chapter": "03-civil-services",
+   "kind": "original",
+   "stem": "Consider the following statements about Mission Karmayogi.",
+   "statements": [
+    "It moves training from rule-based to role-based.",
+    "It uses the iGOT Karmayogi online platform.",
+    "It is overseen by the Union Public Service Commission."
+   ],
+   "tail": "How many of the above statements are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "answer": "Only two",
+   "why": "A separate Capacity Building Commission, set up in 2021, guides it.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "ebf949fe07",
+   "chapter": "03-civil-services",
+   "kind": "original",
+   "stem": "Lateral entry in the Government of India refers to",
+   "options": [
+    "recruiting outside specialists directly into senior posts such as Joint Secretary",
+    "promoting State officers to the IAS",
+    "transferring officers between States",
+    "hiring retired officers as advisers"
+   ],
+   "answer": "recruiting outside specialists directly into senior posts such as Joint Secretary",
+   "why": "The first batch was hired on contract in 2018-19.",
+   "difficulty": "easy"
+  },
+  {
+   "id": "be6badb8f2",
+   "chapter": "03-civil-services",
+   "kind": "original",
+   "stem": "In August 2024 a lateral entry advertisement for 45 posts was withdrawn mainly because",
+   "options": [
+    "it did not provide reservation for SC, ST and OBC candidates",
+    "no one applied",
+    "the courts banned it",
+    "it was meant for foreign citizens"
+   ],
+   "answer": "it did not provide reservation for SC, ST and OBC candidates",
+   "why": "Future lateral entry is expected to include reservation.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "9f5095cbed",
+   "chapter": "03-civil-services",
+   "kind": "original",
+   "stem": "Rule 56(j) of the Fundamental Rules allows the government to",
+   "options": [
+    "retire a non-performing employee early in public interest after a certain age",
+    "give out-of-turn promotion",
+    "extend service beyond 60",
+    "transfer officers abroad"
+   ],
+   "answer": "retire a non-performing employee early in public interest after a certain age",
+   "why": "It applies after age 50 or 55 depending on the service.",
+   "difficulty": "hard"
+  },
+  {
+   "id": "5639ade8c3",
+   "chapter": "03-civil-services",
+   "kind": "original",
+   "stem": "The 2nd Administrative Reforms Commission worked during",
+   "options": [
+    "2005-2009",
+    "1966-1970",
+    "1991-1995",
+    "2014-2018"
+   ],
+   "answer": "2005-2009",
+   "why": "The first ARC worked from 1966.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "de2465961b",
+   "chapter": "03-civil-services",
+   "kind": "original",
+   "stem": "Which of the following is an argument FOR the generalist civil servant?",
+   "options": [
+    "Broad field experience and the ability to coordinate across departments",
+    "Deep expertise in one technical field",
+    "Long tenure in a single ministry",
+    "Freedom from district postings"
+   ],
+   "answer": "Broad field experience and the ability to coordinate across departments",
+   "why": "The case against is shallow expertise and short tenures in technical posts.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "618dfc1f74",
+   "chapter": "03-civil-services",
+   "kind": "original",
+   "stem": "A \"360-degree appraisal\" of an officer means feedback is gathered from",
+   "options": [
+    "seniors, peers, juniors and others who deal with the officer",
+    "only the immediate boss",
+    "only the public",
+    "only the UPSC"
+   ],
+   "answer": "seniors, peers, juniors and others who deal with the officer",
+   "why": "It is used in empanelment for senior posts at the Centre.",
+   "difficulty": "easy"
+  },
+  {
+   "id": "3101ef0c38",
+   "chapter": "03-civil-services",
+   "kind": "original",
+   "stem": "The Indian Forest Service was created as an All India Service in",
+   "options": [
+    "1966",
+    "1951",
+    "1947",
+    "1976"
+   ],
+   "answer": "1966",
+   "why": "The IAS and IPS were the first two.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "0a64597901",
+   "chapter": "03-civil-services",
+   "kind": "original",
+   "stem": "Rules for the recruitment and conditions of service of persons serving the Union and States are made under",
+   "options": [
+    "Article 309",
+    "Article 312",
+    "Article 320",
+    "Article 356"
+   ],
+   "answer": "Article 309",
+   "why": "Article 312 is only for creating All India Services.",
+   "difficulty": "hard"
+  },
+  {
+   "id": "3948dcf963",
+   "chapter": "04-civil-society-shgs-pressure-groups",
+   "kind": "original",
+   "stem": "SEWA, the Self Employed Women's Association, was founded in 1972 by",
+   "options": [
+    "Ela Bhatt",
+    "Medha Patkar",
+    "Aruna Roy",
+    "Sunderlal Bahuguna"
+   ],
+   "answer": "Ela Bhatt",
+   "why": "Aruna Roy co-founded MKSS and Medha Patkar led Narmada Bachao Andolan.",
+   "difficulty": "easy"
+  },
+  {
+   "id": "b805006810",
+   "chapter": "04-civil-society-shgs-pressure-groups",
+   "kind": "original",
+   "stem": "Consider the following movements and their regions.",
+   "statements": [
+    "Chipko - Uttarakhand",
+    "Silent Valley - Kerala",
+    "Narmada Bachao Andolan - Rajasthan"
+   ],
+   "tail": "How many of the above pairs are correctly matched?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "answer": "Only two",
+   "why": "Narmada Bachao Andolan worked in the Narmada valley of Madhya Pradesh, Gujarat and Maharashtra.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "eb44594bf3",
+   "chapter": "04-civil-society-shgs-pressure-groups",
+   "kind": "original",
+   "stem": "The movement that began the campaign leading to the RTI Act was",
+   "options": [
+    "Mazdoor Kisan Shakti Sangathan",
+    "Chipko",
+    "India Against Corruption",
+    "SEWA"
+   ],
+   "answer": "Mazdoor Kisan Shakti Sangathan",
+   "why": "It started in Rajasthan around 1990.",
+   "difficulty": "easy"
+  },
+  {
+   "id": "fd3fd776bb",
+   "chapter": "04-civil-society-shgs-pressure-groups",
+   "kind": "original",
+   "stem": "The SHG-Bank Linkage Programme, which lets banks lend to women's groups on the group's guarantee, was started by",
+   "options": [
+    "NABARD in 1992",
+    "RBI in 1969",
+    "SIDBI in 2000",
+    "NITI Aayog in 2016"
+   ],
+   "answer": "NABARD in 1992",
+   "why": "Groups first save and lend among themselves for some months before a bank lends to them.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "88d7c1f3e7",
+   "chapter": "04-civil-society-shgs-pressure-groups",
+   "kind": "original",
+   "stem": "A typical self-help group has",
+   "options": [
+    "10 to 20 members who save together and borrow from banks",
+    "100 members who run a factory",
+    "2 members who share a loan",
+    "one leader and many employees"
+   ],
+   "answer": "10 to 20 members who save together and borrow from banks",
+   "why": "The group guarantee stands in for the collateral the poor lack.",
+   "difficulty": "easy"
+  },
+  {
+   "id": "b41e9c1de1",
+   "chapter": "04-civil-society-shgs-pressure-groups",
+   "kind": "original",
+   "stem": "Arrange the rural livelihood programmes in order of their start.",
+   "statements": [
+    "DAY-NRLM",
+    "SGSY",
+    "National Rural Livelihoods Mission (Aajeevika)"
+   ],
+   "tail": "Select the correct order.",
+   "options": [
+    "2-3-1",
+    "3-2-1",
+    "2-1-3",
+    "1-2-3"
+   ],
+   "answer": "2-3-1",
+   "why": "SGSY 1999, NRLM 2011, renamed DAY-NRLM in 2016.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "4bb4159e01",
+   "chapter": "04-civil-society-shgs-pressure-groups",
+   "kind": "original",
+   "stem": "Kudumbashree, a women's SHG network linked with panchayats, belongs to",
+   "options": [
+    "Kerala",
+    "Bihar",
+    "Tamil Nadu",
+    "Andhra Pradesh"
+   ],
+   "answer": "Kerala",
+   "why": "Bihar's network is Jeevika.",
+   "difficulty": "easy"
+  },
+  {
+   "id": "8cc99d8d7c",
+   "chapter": "04-civil-society-shgs-pressure-groups",
+   "kind": "original",
+   "stem": "The \"Lakhpati Didi\" goal is for SHG women to earn at least",
+   "options": [
+    "Rs 1 lakh a year",
+    "Rs 1 lakh a month",
+    "Rs 10,000 a year",
+    "Rs 1 crore in a lifetime"
+   ],
+   "answer": "Rs 1 lakh a year",
+   "why": "The target is 3 crore such women.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "4a353da07e",
+   "chapter": "04-civil-society-shgs-pressure-groups",
+   "kind": "original",
+   "stem": "Which of the following is a common criticism of SHG lending?",
+   "options": [
+    "Most loans are used for consumption rather than starting enterprises",
+    "Repayment rates are below 20%",
+    "Men control most groups",
+    "They have no link with banks"
+   ],
+   "answer": "Most loans are used for consumption rather than starting enterprises",
+   "why": "Repayment is in fact above 95%; weak market links are the bigger problem.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "b9c1575122",
+   "chapter": "04-civil-society-shgs-pressure-groups",
+   "kind": "original",
+   "stem": "The right to form cooperative societies was added to Article 19(1)(c) by the",
+   "options": [
+    "97th Amendment, 2011",
+    "73rd Amendment, 1992",
+    "86th Amendment, 2002",
+    "101st Amendment, 2016"
+   ],
+   "answer": "97th Amendment, 2011",
+   "why": "It also added Article 43B and Part IXB.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "5901719b04",
+   "chapter": "04-civil-society-shgs-pressure-groups",
+   "kind": "original",
+   "stem": "In 2021 the Supreme Court struck down Part IXB of the Constitution as it applied to State cooperatives because",
+   "options": [
+    "it had not been ratified by half the State legislatures",
+    "cooperatives are a Union subject",
+    "it violated the right to equality",
+    "it was passed by ordinance"
+   ],
+   "answer": "it had not been ratified by half the State legislatures",
+   "why": "Cooperatives are a State subject, so the change needed State ratification.",
+   "difficulty": "hard"
+  },
+  {
+   "id": "557be2c416",
+   "chapter": "04-civil-society-shgs-pressure-groups",
+   "kind": "original",
+   "stem": "The Union Ministry of Cooperation was created in",
+   "options": [
+    "2021",
+    "2014",
+    "2019",
+    "2011"
+   ],
+   "answer": "2021",
+   "why": "Amul and IFFCO are well-known cooperatives.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "575ded8e40",
+   "chapter": "04-civil-society-shgs-pressure-groups",
+   "kind": "original",
+   "stem": "Under the Companies Act, 2013, a company covered by the CSR rule must spend on CSR at least",
+   "options": [
+    "2% of its average net profit of the preceding three years",
+    "5% of its turnover",
+    "1% of its net worth",
+    "10% of its profit of the current year"
+   ],
+   "answer": "2% of its average net profit of the preceding three years",
+   "why": "This is Section 135.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "28e72c97f5",
+   "chapter": "04-civil-society-shgs-pressure-groups",
+   "kind": "original",
+   "stem": "Which of the following makes a company liable to the CSR rule under Section 135 of the Companies Act, 2013?",
+   "statements": [
+    "Net worth of Rs 500 crore or more",
+    "Turnover of Rs 1,000 crore or more",
+    "Net profit of Rs 5 crore or more"
+   ],
+   "tail": "Select the correct answer using the code given below.",
+   "options": [
+    "Any one of 1, 2 and 3",
+    "All of 1, 2 and 3 together",
+    "1 and 2 together only",
+    "3 only"
+   ],
+   "answer": "Any one of 1, 2 and 3",
+   "why": "Meeting any one of the three thresholds brings a company under the rule.",
+   "difficulty": "hard"
+  },
+  {
+   "id": "67168db000",
+   "chapter": "04-civil-society-shgs-pressure-groups",
+   "kind": "original",
+   "stem": "A pressure group differs from a political party mainly because it",
+   "options": [
+    "tries to influence policy without contesting elections",
+    "always works through violence",
+    "is funded only by the government",
+    "must be registered with the Election Commission"
+   ],
+   "answer": "tries to influence policy without contesting elections",
+   "why": "Farmers' unions, business chambers and trade unions are examples.",
+   "difficulty": "easy"
+  },
+  {
+   "id": "364db20e09",
+   "chapter": "04-civil-society-shgs-pressure-groups",
+   "kind": "original",
+   "stem": "The three farm laws against which farmers protested in 2020-21 were repealed in",
+   "options": [
+    "November 2021",
+    "January 2021",
+    "March 2022",
+    "August 2020"
+   ],
+   "answer": "November 2021",
+   "why": "The demand for a legal MSP guarantee remains unmet.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "bb642f8996",
+   "chapter": "04-civil-society-shgs-pressure-groups",
+   "kind": "original",
+   "stem": "Consider the following statements about the FCRA amendment of 2020.",
+   "statements": [
+    "It banned passing on foreign funds to other NGOs.",
+    "It capped administrative expenses from foreign funds at 20%.",
+    "It removed the need for any bank account in Delhi."
+   ],
+   "tail": "How many of the above statements are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "answer": "Only two",
+   "why": "It made an account at the SBI New Delhi Main Branch compulsory for receiving foreign funds.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "39cb72a66b",
+   "chapter": "04-civil-society-shgs-pressure-groups",
+   "kind": "original",
+   "stem": "NGO Darpan is",
+   "options": [
+    "a NITI Aayog portal where NGOs register and get a unique ID",
+    "a law on charitable trusts",
+    "a CSR fund",
+    "a court for NGO disputes"
+   ],
+   "answer": "a NITI Aayog portal where NGOs register and get a unique ID",
+   "why": "It is needed to apply for many government grants.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "72c7a644f0",
+   "chapter": "04-civil-society-shgs-pressure-groups",
+   "kind": "original",
+   "stem": "Under the Income Tax Act, donations to many charitable trusts and NGOs get a deduction under",
+   "options": [
+    "Section 80G",
+    "Section 80C",
+    "Section 10(10)",
+    "Section 194"
+   ],
+   "answer": "Section 80G",
+   "why": "Registration under 12A/12AB exempts the trust's own income.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "f385af63e1",
+   "chapter": "04-civil-society-shgs-pressure-groups",
+   "kind": "original",
+   "stem": "Which of the following is a pressure group, rather than a social movement or an SHG?",
+   "options": [
+    "Confederation of Indian Industry",
+    "Chipko",
+    "Kudumbashree",
+    "Narmada Bachao Andolan"
+   ],
+   "answer": "Confederation of Indian Industry",
+   "why": "CII lobbies government for business interests.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "58da50bf5f",
+   "chapter": "04-civil-society-shgs-pressure-groups",
+   "kind": "original",
+   "stem": "The Azim Premji Foundation and Tata Trusts are examples of",
+   "options": [
+    "public charitable trusts and foundations",
+    "cooperatives",
+    "pressure groups",
+    "government companies"
+   ],
+   "answer": "public charitable trusts and foundations",
+   "why": "They fund education, health and research with patient capital.",
+   "difficulty": "easy"
+  },
+  {
+   "id": "288a9dc362",
+   "chapter": "04-civil-society-shgs-pressure-groups",
+   "kind": "original",
+   "stem": "The view that SHGs are \"co-production\" of development means that",
+   "options": [
+    "the state builds and funds them while communities run them",
+    "SHGs replace the state entirely",
+    "SHGs are run by private banks alone",
+    "the state forbids SHG lending"
+   ],
+   "answer": "the state builds and funds them while communities run them",
+   "why": "It answers the charge that SHGs show the state withdrawing.",
+   "difficulty": "hard"
+  },
+  {
+   "id": "518e5ba40c",
+   "chapter": "04-civil-society-shgs-pressure-groups",
+   "kind": "original",
+   "stem": "The \"Save Aravalli\" and \"Mollem\" campaigns are examples of",
+   "options": [
+    "environmental pressure groups",
+    "farmers' unions",
+    "trade unions",
+    "SHG federations"
+   ],
+   "answer": "environmental pressure groups",
+   "why": "Mollem is in Goa; such groups use awareness, protests and the courts.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "763b34bb3f",
+   "chapter": "05-service-delivery-dbt-decentralisation",
+   "kind": "original",
+   "stem": "The remark that only about 15 paise of every rupee meant for the poor reached them is associated with",
+   "options": [
+    "Rajiv Gandhi, 1985",
+    "Indira Gandhi, 1971",
+    "Manmohan Singh, 1991",
+    "Atal Bihari Vajpayee, 2001"
+   ],
+   "answer": "Rajiv Gandhi, 1985",
+   "why": "It became the classic statement of leakage in welfare delivery.",
+   "difficulty": "easy"
+  },
+  {
+   "id": "d86ed9e948",
+   "chapter": "05-service-delivery-dbt-decentralisation",
+   "kind": "original",
+   "stem": "Direct Benefit Transfer in India began on",
+   "options": [
+    "1 January 2013",
+    "1 April 2016",
+    "15 August 2014",
+    "1 July 2015"
+   ],
+   "answer": "1 January 2013",
+   "why": "It scaled up after 2014 with Jan Dhan accounts and Aadhaar.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "475cae0069",
+   "chapter": "05-service-delivery-dbt-decentralisation",
+   "kind": "original",
+   "stem": "The term \"JAM trinity\" was popularised by",
+   "options": [
+    "the Economic Survey 2014-15",
+    "the 14th Finance Commission",
+    "the RBI Annual Report 2010",
+    "the 2nd ARC"
+   ],
+   "answer": "the Economic Survey 2014-15",
+   "why": "JAM stands for Jan Dhan, Aadhaar and Mobile.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "e71134c199",
+   "chapter": "05-service-delivery-dbt-decentralisation",
+   "kind": "original",
+   "stem": "PAHAL is the DBT scheme for",
+   "options": [
+    "the LPG cooking gas subsidy",
+    "fertiliser subsidy",
+    "kerosene for fishermen",
+    "scholarships for girls"
+   ],
+   "answer": "the LPG cooking gas subsidy",
+   "why": "The subsidy is paid into the consumer's bank account instead of lowering the cylinder price.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "59d3bf0d2f",
+   "chapter": "05-service-delivery-dbt-decentralisation",
+   "kind": "original",
+   "stem": "Consider the following statements about Direct Benefit Transfer.",
+   "statements": [
+    "It reduces leakage by paying money straight into beneficiaries' bank accounts.",
+    "It can wrongly exclude people when Aadhaar authentication fails.",
+    "It works equally well everywhere, even where markets for food are thin."
+   ],
+   "tail": "How many of the above statements are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "answer": "Only two",
+   "why": "Cash is not food where markets are thin or prices rise, which is why grain PDS continues.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "80c98fe131",
+   "chapter": "05-service-delivery-dbt-decentralisation",
+   "kind": "original",
+   "stem": "The \"3 F's\" that States were expected to devolve to panchayats are",
+   "options": [
+    "funds, functions and functionaries",
+    "food, fuel and fertiliser",
+    "forests, fields and fisheries",
+    "finance, freedom and fairness"
+   ],
+   "answer": "funds, functions and functionaries",
+   "why": "Their incomplete transfer leaves local bodies implementing rather than planning.",
+   "difficulty": "easy"
+  },
+  {
+   "id": "cf364bf29f",
+   "chapter": "05-service-delivery-dbt-decentralisation",
+   "kind": "original",
+   "stem": "District Planning Committees, which combine plans of panchayats and municipalities, are provided for in",
+   "options": [
+    "Article 243ZD",
+    "Article 243ZE",
+    "Article 243G",
+    "Article 280"
+   ],
+   "answer": "Article 243ZD",
+   "why": "Article 243ZE provides for Metropolitan Planning Committees.",
+   "difficulty": "hard"
+  },
+  {
+   "id": "fef4503ef9",
+   "chapter": "05-service-delivery-dbt-decentralisation",
+   "kind": "original",
+   "stem": "The People's Plan Campaign of 1996, which gave panchayats a large share of the State plan, was launched in",
+   "options": [
+    "Kerala",
+    "West Bengal",
+    "Karnataka",
+    "Rajasthan"
+   ],
+   "answer": "Kerala",
+   "why": "It became the model for Gram Panchayat Development Plans in 2015.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "bb9929a84d",
+   "chapter": "05-service-delivery-dbt-decentralisation",
+   "kind": "original",
+   "stem": "Consider the following statements about the Aspirational Districts Programme.",
+   "statements": [
+    "It was launched in January 2018.",
+    "It covers 112 districts.",
+    "It ranks districts only on income per head."
+   ],
+   "tail": "How many of the above statements are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "answer": "Only two",
+   "why": "Districts are ranked on 49 indicators across five themes such as health, education and agriculture.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "14fd73afe2",
+   "chapter": "05-service-delivery-dbt-decentralisation",
+   "kind": "original",
+   "stem": "The method of the Aspirational Districts Programme is summed up as the \"3 C's\". These are",
+   "options": [
+    "convergence, collaboration and competition",
+    "cash, credit and connectivity",
+    "centre, cooperation and control",
+    "capacity, coordination and capital"
+   ],
+   "answer": "convergence, collaboration and competition",
+   "why": "Districts compete on a public dashboard of monthly progress.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "e8cfc02904",
+   "chapter": "05-service-delivery-dbt-decentralisation",
+   "kind": "original",
+   "stem": "The Aspirational Blocks Programme, launched in January 2023, covers about",
+   "options": [
+    "500 blocks",
+    "112 blocks",
+    "1,000 blocks",
+    "250 blocks"
+   ],
+   "answer": "500 blocks",
+   "why": "It carries the district model down to the block level.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "f2e0157549",
+   "chapter": "05-service-delivery-dbt-decentralisation",
+   "kind": "original",
+   "stem": "PM Gati Shakti National Master Plan was launched in",
+   "options": [
+    "October 2021",
+    "January 2015",
+    "September 2022",
+    "July 2019"
+   ],
+   "answer": "October 2021",
+   "why": "The National Logistics Policy followed in September 2022.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "c31b778573",
+   "chapter": "05-service-delivery-dbt-decentralisation",
+   "kind": "original",
+   "stem": "The main tool of PM Gati Shakti is",
+   "options": [
+    "a single GIS map on which many ministries plan infrastructure together",
+    "a new tax on logistics",
+    "a railway freight corridor only",
+    "a fund for State highways"
+   ],
+   "answer": "a single GIS map on which many ministries plan infrastructure together",
+   "why": "BISAG-N in Gandhinagar built the map.",
+   "difficulty": "easy"
+  },
+  {
+   "id": "e303d1f513",
+   "chapter": "05-service-delivery-dbt-decentralisation",
+   "kind": "original",
+   "stem": "The first State to pass a law on social audit was",
+   "options": [
+    "Meghalaya",
+    "Kerala",
+    "Rajasthan",
+    "Andhra Pradesh"
+   ],
+   "answer": "Meghalaya",
+   "why": "It passed the law in 2017; social audit is mandatory under the rural employment law.",
+   "difficulty": "hard"
+  },
+  {
+   "id": "9a0133c671",
+   "chapter": "05-service-delivery-dbt-decentralisation",
+   "kind": "original",
+   "stem": "Citizen report cards on public services were first used in India in",
+   "options": [
+    "Bengaluru in 1993",
+    "Mumbai in 2005",
+    "Delhi in 2010",
+    "Chennai in 1985"
+   ],
+   "answer": "Bengaluru in 1993",
+   "why": "Users rated city services, which pushed agencies to improve.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "f751850314",
+   "chapter": "05-service-delivery-dbt-decentralisation",
+   "kind": "original",
+   "stem": "A gram sabha consists of",
+   "options": [
+    "all persons on the electoral roll of a village panchayat area",
+    "only the elected panchayat members",
+    "the sarpanch and the village accountant",
+    "all government employees of the village"
+   ],
+   "answer": "all persons on the electoral roll of a village panchayat area",
+   "why": "It is the base for social audit and local planning.",
+   "difficulty": "easy"
+  },
+  {
+   "id": "dc18caaf81",
+   "chapter": "05-service-delivery-dbt-decentralisation",
+   "kind": "original",
+   "stem": "The Kelkar Committee of 2015 studied",
+   "options": [
+    "revisiting and reviving the public-private partnership model",
+    "police reforms",
+    "poverty estimation",
+    "civil services examination"
+   ],
+   "answer": "revisiting and reviving the public-private partnership model",
+   "why": "It looked at why many infrastructure PPPs had failed.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "7d1fb5b23b",
+   "chapter": "05-service-delivery-dbt-decentralisation",
+   "kind": "original",
+   "stem": "Which of the following are independent regulators created after economic liberalisation?",
+   "statements": [
+    "SEBI",
+    "TRAI",
+    "CERC"
+   ],
+   "tail": "Select the correct answer using the code given below.",
+   "options": [
+    "1, 2 and 3",
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 only"
+   ],
+   "answer": "1, 2 and 3",
+   "why": "They mark the state's shift from controller to regulator and facilitator.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "c6ede14b5b",
+   "chapter": "05-service-delivery-dbt-decentralisation",
+   "kind": "original",
+   "stem": "NITI Aayog came into being on",
+   "options": [
+    "1 January 2015",
+    "15 August 2014",
+    "1 April 2015",
+    "26 January 2016"
+   ],
+   "answer": "1 January 2015",
+   "why": "It replaced the Planning Commission with a focus on cooperative federalism.",
+   "difficulty": "easy"
+  },
+  {
+   "id": "9dad1512cc",
+   "chapter": "05-service-delivery-dbt-decentralisation",
+   "kind": "original",
+   "stem": "Cooperative federalism means",
+   "options": [
+    "the Centre and the States working together as partners",
+    "States paying all central taxes",
+    "the Centre running all State subjects",
+    "cooperatives running local government"
+   ],
+   "answer": "the Centre and the States working together as partners",
+   "why": "NITI Aayog's Governing Council of Chief Ministers is one forum for it.",
+   "difficulty": "easy"
+  },
+  {
+   "id": "3134d66580",
+   "chapter": "05-service-delivery-dbt-decentralisation",
+   "kind": "original",
+   "stem": "Finance Commission grants to local bodies help mainly because they",
+   "options": [
+    "send untied money straight to panchayats and municipalities",
+    "replace State budgets",
+    "are paid only to the private sector",
+    "fund only defence"
+   ],
+   "answer": "send untied money straight to panchayats and municipalities",
+   "why": "Most other money reaches local bodies as tied central schemes.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "70f6d16c40",
+   "chapter": "05-service-delivery-dbt-decentralisation",
+   "kind": "original",
+   "stem": "\"Cumulative impact assessment\" in environmental clearance means",
+   "options": [
+    "judging the combined effect of many projects in a region, not one project at a time",
+    "assessing a project only after it is built",
+    "counting only carbon emissions",
+    "letting each ministry clear its own projects"
+   ],
+   "answer": "judging the combined effect of many projects in a region, not one project at a time",
+   "why": "It answers the problem of sectors pulling in opposite directions.",
+   "difficulty": "hard"
+  },
+  {
+   "id": "pyq-2026-e1089b",
+   "chapter": "04-civil-society-shgs-pressure-groups",
+   "kind": "pyq",
+   "upsc": "2026",
+   "stem": "In a multi-ethnic district where both economic competition and historical grievances frequently led to community tensions, a flashpoint has arisen with a Government decision to allocate land for a waste management facility near a tribal hamlet, sparking protests by the tribal community, which claimed that the land was sacred and critical to their cultural identity. At the same time, urban residents and local industries supported the project, citing severe solid waste challenges and health concerns due to lack of a proper disposal site. The conflict has escalated with road blockades, social media campaigns, and allegations of police excesses. As a responsible Government official, you are tasked with resolving the situation through mediation, ensuring a sustainable outcome that balances environmental needs, tribal rights, and urban public health. Consider the following statements with reference to the above :",
+   "statements": [
+    "A successful conflict resolution process must begin with acknowledging the cultural concerns of the protesting tribal community before discussing technical alternatives.",
+    "The Government should move ahead with the project without delay to address urban health concerns, which outweigh the sentiments of a small group.",
+    "Creating a multi-stakeholder dialogue platform — including tribal leaders, environmental experts, and municipal representatives — to build mutual understanding and help de-escalate tensions.",
+    "Conducting an independent Environmental and Social Impact Assessment (ESIA) and sharing findings transparently with both sides to facilitate evidence-based decision-making."
+   ],
+   "tail": "Which of the statements given above would contribute to the resolution process ?",
+   "options": [
+    "1, 3 and 4 only",
+    "2, 3 and 4 only",
+    "1 and 2 only",
+    "1, 2, 3 and 4"
+   ],
+   "answer": "1, 3 and 4 only",
+   "why": "Acknowledging tribal concerns, a multi-stakeholder dialogue and an open impact study help; pushing ahead regardless would deepen the conflict.",
+   "key_note": "Unofficial key"
+  }
+ ]
+}

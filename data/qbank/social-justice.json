@@ -1,0 +1,1947 @@
+{
+ "subject": "social-justice",
+ "version": 1,
+ "questions": [
+  {
+   "id": "pyq-2026-d4dcdb",
+   "chapter": "01-welfare-vulnerable-sections",
+   "kind": "pyq",
+   "upsc": "2026",
+   "stem": "Which of the following statements with regard to the persons with disabilities in India is/are correct ?",
+   "statements": [
+    "The Rights of Persons with Disabilities Act, an Act passed by the Parliament of India in 2018, mandates reservation in education and employment, places a legal duty on Governments to ensure accessibility and non-discrimination.",
+    "The Sugamya Bharat Abhiyan focuses on achieving universal accessibility for Persons with Disabilities across three key domains — built infrastructure, transport systems and information and communication technology.",
+    "The National Divyangjan Finance and Development Corporation (NDFDC) is a public sector organisation set up by the Ministry of Corporate Affairs as a not-for-profit company to promote entrepreneurship among Persons with Disabilities (PwDs)."
+   ],
+   "tail": "Select the answer using the code given below :",
+   "options": [
+    "1 and 2",
+    "2 only",
+    "1 and 3",
+    "1 only"
+   ],
+   "answer": "2 only",
+   "why": "The disability rights law dates from 2016, not 2018, and NDFDC was set up under the Social Justice ministry; Sugamya Bharat does cover buildings, transport and ICT.",
+   "key_note": "Unofficial key"
+  },
+  {
+   "id": "pyq-2023-f7cc5a",
+   "chapter": "02-health",
+   "kind": "pyq",
+   "upsc": "2023",
+   "stem": "Consider the following statements in relation to Janani Suraksha Yojana :",
+   "statements": [
+    "It is a safe motherhood intervention of the State Health Departments.",
+    "Its objective is to reduce maternal and neonatal mortality among poor pregnant women.",
+    "It aims to promote institutional delivery among poor pregnant women.",
+    "Its objective includes providing public health facilities to sick infants up to one year of age."
+   ],
+   "tail": "How many of the statements given above are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "Only three",
+    "All four"
+   ],
+   "answer": "Only two",
+   "why": "JSY is a centrally sponsored scheme under the National Health Mission that pays for hospital births to cut maternal and newborn deaths; it does not run care for sick infants."
+  },
+  {
+   "id": "pyq-2023-abd88a",
+   "chapter": "04-poverty-hunger-malnutrition",
+   "kind": "pyq",
+   "upsc": "2023",
+   "stem": "Consider the following statements in the context of interventions being undertaken under Anaemia Mukt Bharat Strategy :",
+   "statements": [
+    "It provides prophylactic calcium supplementation for pre-school children, adolescents and pregnant women.",
+    "It runs a campaign for delayed cord clamping at the time of child-birth.",
+    "It provides for periodic deworming to children and adolescents.",
+    "It addresses non-nutritional causes of anaemia in endemic pockets with special focus on malaria, hemoglobinopathies and fluorosis."
+   ],
+   "tail": "How many of the statements given above are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "Only three",
+    "All four"
+   ],
+   "answer": "Only three",
+   "why": "Anaemia Mukt Bharat gives iron-folic acid, not calcium; cord-clamping, deworming and non-nutritional causes are all in it."
+  },
+  {
+   "id": "pyq-2023-6b167e",
+   "chapter": "02-health",
+   "kind": "pyq",
+   "upsc": "2023",
+   "stem": "Consider the following statements :\nStatement–I : India’s public sector health care system largely focuses on curative care with limited preventive, promotive and rehabilitative care.\nStatement–II : Under India’s decentralized approach to health care delivery, the States are primarily responsible for organizing health services.\nWhich one of the following is correct in respect of the above statements?",
+   "options": [
+    "Both Statement–I and Statement–II are correct and Statement–II is the correct explanation for Statement–I",
+    "Both Statement–I and Statement–II are correct and Statement–II is not the correct explanation for Statement–I",
+    "Statement–I is correct but Statement–II is incorrect",
+    "Statement–I is incorrect but Statement–II is correct"
+   ],
+   "answer": "Both Statement–I and Statement–II are correct and Statement–II is not the correct explanation for Statement–I",
+   "why": "Public care in India leans on cure over prevention, and health is a State subject, but the second fact does not explain the first."
+  },
+  {
+   "id": "pyq-2018-6edc03",
+   "chapter": "03-education-skills",
+   "kind": "pyq",
+   "upsc": "2018",
+   "stem": "Consider the following statements :",
+   "statements": [
+    "As per the Right to Education (RTE) Act, to be eligible for appointment as a teacher in a State, a person would be required to possess the minimum qualification laid down by the concerned State Council of Teacher Education.",
+    "As per the RTE Act, for teaching primary classes, a candidate is required to pass a Teacher Eligibility Test conducted in accordance with the National Council of Teacher Education guidelines.",
+    "In India, more than 90% of teacher education institutions are directly under the State Governments."
+   ],
+   "tail": "Which of the statements given above is/are correct ?",
+   "options": [
+    "1 and 2",
+    "2 only",
+    "1 and 3",
+    "3 only"
+   ],
+   "answer": "2 only",
+   "why": "Teacher qualifications are set by the NCTE, the TET follows NCTE rules, and most teacher-training colleges are private."
+  },
+  {
+   "id": "pyq-2017-011aff",
+   "chapter": "03-education-skills",
+   "kind": "pyq",
+   "upsc": "2017",
+   "stem": "With reference to 'National Skills Qualification Framework (NSQF)', which of the statements given below is/are correct ?",
+   "statements": [
+    "Under NSQF, a learner can acquire the certification for competency only through formal learning.",
+    "An outcome expected from the implementation of NSQF is the mobility between vocational and general education."
+   ],
+   "tail": "Select the correct answer using the code given below :",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "2 only",
+   "why": "NSQF certifies skills learnt formally or informally and lets learners move between vocational and general education."
+  },
+  {
+   "id": "pyq-2012-c0ec75",
+   "chapter": "02-health",
+   "kind": "pyq",
+   "upsc": "2012",
+   "stem": "The endeavour of 'Janani Suraksha Yojana' Programme is",
+   "statements": [
+    "to promote institutional deliveries",
+    "to provide monetary assistance to the mother to meet the cost of delivery",
+    "to provide for wage loss due to pregnancy and confinement"
+   ],
+   "tail": "Which of the statements given above is/are correct?",
+   "options": [
+    "1 and 2 only",
+    "2 only",
+    "3 only",
+    "1, 2 and 3"
+   ],
+   "answer": "1 and 2 only",
+   "why": "JSY promotes hospital births and gives cash to meet delivery costs; wage-loss support is a different scheme."
+  },
+  {
+   "id": "pyq-2012-14ad9b",
+   "chapter": "02-health",
+   "kind": "pyq",
+   "upsc": "2012",
+   "stem": "Consider the following :",
+   "statements": [
+    "Hotels and restaurants",
+    "Motor transport undertakings",
+    "Newspaper establishments",
+    "Private medical institutions The employees of which of the above can have the 'Social Security' coverage under Employees' State Insurance Scheme?"
+   ],
+   "options": [
+    "1, 2 and 3 only",
+    "4 only",
+    "1, 3 and 4 only",
+    "1, 2, 3 and 4"
+   ],
+   "answer": "1, 2, 3 and 4",
+   "why": "ESI cover has been extended by notification to hotels, road transport, newspapers and private medical institutions."
+  },
+  {
+   "id": "pyq-2011-f326e6",
+   "chapter": "01-welfare-vulnerable-sections",
+   "kind": "pyq",
+   "upsc": "2011",
+   "stem": "India is home to lakhs of persons with disabilities. What are the benefits available to them under the law?",
+   "statements": [
+    "Free schooling till the age of 18 years in government-run schools.",
+    "Preferential allotment of land for setting up business.",
+    "Ramps in public buildings."
+   ],
+   "tail": "Which of the statements given above is/are correct?",
+   "options": [
+    "1 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": "1, 2 and 3",
+   "why": "Disability law promises free schooling up to 18, preference in land for business and barrier-free public buildings."
+  },
+  {
+   "id": "pyq-2011-2b9ac9",
+   "chapter": "04-poverty-hunger-malnutrition",
+   "kind": "pyq",
+   "upsc": "2011",
+   "stem": "Among the following who are eligible to benefit from the “Mahatma Gandhi National Rural Employment Guarantee Act”?",
+   "options": [
+    "Adult members of only the scheduled caste and scheduled tribe households",
+    "Adult members of below poverty line (BPL) households",
+    "Adult members of households of all backward communities",
+    "Adult members of any household"
+   ],
+   "answer": "Adult members of any household",
+   "why": "Any rural household whose adult members will do unskilled manual work can register under MGNREGA."
+  },
+  {
+   "id": "pyq-2010-049616",
+   "chapter": "01-welfare-vulnerable-sections",
+   "kind": "pyq",
+   "upsc": "2010",
+   "stem": "With reference to the National Rehabilitation and Resettlement Policy, 2007, consider the following statements:",
+   "statements": [
+    "This policy is applicable only to the persons affected by the acquisition of land for projects and not to the involuntary displacement due to any other reason.",
+    "This policy has been formulated by the Ministry of Social Justice and Empowerment."
+   ],
+   "tail": "Which of the statements given above is/are correct?",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "Neither 1 nor 2",
+   "why": "The 2007 rehabilitation policy also covers displacement for other reasons, and it came from the Rural Development ministry."
+  },
+  {
+   "id": "pyq-2009-c774d1",
+   "chapter": "02-health",
+   "kind": "pyq",
+   "upsc": "2009",
+   "stem": "Consider the following statements :",
+   "statements": [
+    "Infant mortality rate takes into account the death of infants within a month after birth.",
+    "Infant mortality rate is the number of infant deaths in a particular year, per 100 live births during that year."
+   ],
+   "tail": "Which of the above statements is/are correct ?",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "Neither 1 nor 2",
+   "why": "Infant mortality counts deaths before age one, per 1,000 live births, so both statements are wrong."
+  },
+  {
+   "id": "pyq-2006-fc897d",
+   "chapter": "03-education-skills",
+   "kind": "pyq",
+   "upsc": "2006",
+   "stem": "Consider the following statements:",
+   "statements": [
+    "Free and compulsory education to the children of 6-14 years age group by the State was made a Fundamental Right by the 76th Amendment to the Constitution of India.",
+    "Sarva Shiksha Abhiyan seeks to provide computer education even in rural areas.",
+    "Education was included in the Concurrent List by the 42nd Amendment, 1976 to the Constitution of India."
+   ],
+   "tail": "Which of the statements given above are correct?",
+   "options": [
+    "1, 2 and 3",
+    "1 and 2, only",
+    "2 and 3, only",
+    "1 and 3, only"
+   ],
+   "answer": "2 and 3, only",
+   "why": "The right to education came by the 86th Amendment (2002); education moved to the Concurrent List in 1976."
+  },
+  {
+   "id": "be95b98284",
+   "chapter": "01-welfare-vulnerable-sections",
+   "kind": "original",
+   "stem": "Which Article of the Constitution directs the State to promote the educational and economic interests of Scheduled Castes, Scheduled Tribes and other weaker sections?",
+   "options": [
+    "Article 46",
+    "Article 39",
+    "Article 17",
+    "Article 41"
+   ],
+   "answer": "Article 46",
+   "why": "It is a Directive Principle; Article 17 abolishes untouchability, Article 41 covers public help in old age, sickness and disability.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "8512fb6a14",
+   "chapter": "01-welfare-vulnerable-sections",
+   "kind": "original",
+   "stem": "In the Indra Sawhney case (1992), the Supreme Court",
+   "options": [
+    "upheld OBC reservation with a 50% ceiling and creamy-layer exclusion",
+    "struck down all reservation in promotions for ever",
+    "upheld the 10% EWS quota",
+    "allowed sub-classification of Scheduled Castes"
+   ],
+   "answer": "upheld OBC reservation with a 50% ceiling and creamy-layer exclusion",
+   "why": "That was the Mandal case; EWS came in Janhit Abhiyan (2022) and SC sub-classification in Davinder Singh (2024).",
+   "difficulty": "medium"
+  },
+  {
+   "id": "6e46337078",
+   "chapter": "01-welfare-vulnerable-sections",
+   "kind": "original",
+   "stem": "Consider the following statements about the 10% quota for economically weaker sections (EWS).",
+   "statements": [
+    "It was introduced by the 103rd Constitutional Amendment.",
+    "The Supreme Court upheld it in Janhit Abhiyan (2022).",
+    "It is open only to Scheduled Castes and Scheduled Tribes below an income limit."
+   ],
+   "tail": "How many of the above statements are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "answer": "Only two",
+   "why": "The EWS quota is for those not already covered by SC, ST or OBC reservation, so statement 3 is wrong.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "355a5da428",
+   "chapter": "01-welfare-vulnerable-sections",
+   "kind": "original",
+   "stem": "The Supreme Court judgment that allowed States to sub-classify Scheduled Castes for reservation is",
+   "options": [
+    "State of Punjab v Davinder Singh (2024)",
+    "Indra Sawhney (1992)",
+    "E V Chinnaiah (2004)",
+    "NALSA (2014)"
+   ],
+   "answer": "State of Punjab v Davinder Singh (2024)",
+   "why": "It reversed the 2004 Chinnaiah view that SCs form one block that cannot be split.",
+   "difficulty": "hard"
+  },
+  {
+   "id": "08b8ca3351",
+   "chapter": "01-welfare-vulnerable-sections",
+   "kind": "original",
+   "stem": "The NALSA judgment of 2014 is known for",
+   "options": [
+    "recognising transgender persons as a third gender",
+    "creating the National Legal Services Authority",
+    "banning manual scavenging",
+    "setting the 50% reservation ceiling"
+   ],
+   "answer": "recognising transgender persons as a third gender",
+   "why": "The Transgender Persons (Protection of Rights) Act followed in 2019.",
+   "difficulty": "easy"
+  },
+  {
+   "id": "cde1ac9412",
+   "chapter": "01-welfare-vulnerable-sections",
+   "kind": "original",
+   "stem": "Match the commission with its constitutional Article.",
+   "statements": [
+    "National Commission for Scheduled Castes - Article 338",
+    "National Commission for Scheduled Tribes - Article 338A",
+    "National Commission for Backward Classes - Article 338B"
+   ],
+   "tail": "How many of the above pairs are correctly matched?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "answer": "All three",
+   "why": "338A came with the 89th Amendment (2003) and 338B with the 102nd Amendment (2018).",
+   "difficulty": "medium"
+  },
+  {
+   "id": "f7014b4bc2",
+   "chapter": "01-welfare-vulnerable-sections",
+   "kind": "original",
+   "stem": "Constitutional status was given to the National Commission for Backward Classes by the",
+   "options": [
+    "102nd Amendment, 2018",
+    "89th Amendment, 2003",
+    "103rd Amendment, 2019",
+    "73rd Amendment, 1992"
+   ],
+   "answer": "102nd Amendment, 2018",
+   "why": "It inserted Article 338B; the 89th split the SC and ST commission.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "51d90b794e",
+   "chapter": "01-welfare-vulnerable-sections",
+   "kind": "original",
+   "stem": "Consider the following statements about the National Commission for Women.",
+   "statements": [
+    "It was set up under an Act of Parliament of 1990.",
+    "It is a constitutional body like the NCSC.",
+    "It can punish persons found guilty of harassing women."
+   ],
+   "tail": "How many of the above statements are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "answer": "Only one",
+   "why": "The NCW is a statutory body that investigates and recommends; it has no power to punish.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "2483107704",
+   "chapter": "01-welfare-vulnerable-sections",
+   "kind": "original",
+   "stem": "The 73rd and 74th Amendments reserve for women at least",
+   "options": [
+    "one-third of seats in panchayats and municipalities",
+    "half of all seats in Parliament",
+    "one-fourth of panchayat seats",
+    "one-third of Rajya Sabha seats"
+   ],
+   "answer": "one-third of seats in panchayats and municipalities",
+   "why": "Articles 243D and 243T; about 21 States have raised it to 50%.",
+   "difficulty": "easy"
+  },
+  {
+   "id": "7fa8a72853",
+   "chapter": "01-welfare-vulnerable-sections",
+   "kind": "original",
+   "stem": "Consider the following statements about the Constitution (106th Amendment) Act, 2023.",
+   "statements": [
+    "It reserves one-third of seats in the Lok Sabha and State Assemblies for women.",
+    "The women's quota also applies within the seats reserved for SCs and STs.",
+    "It reserves one-third of seats in the Rajya Sabha for women."
+   ],
+   "tail": "How many of the above statements are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "answer": "Only two",
+   "why": "The Rajya Sabha and State Legislative Councils are not covered.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "daaa9ae1f5",
+   "chapter": "01-welfare-vulnerable-sections",
+   "kind": "original",
+   "stem": "The women's reservation law of 2023 is to remain in force for",
+   "options": [
+    "15 years",
+    "10 years",
+    "25 years",
+    "an unlimited period"
+   ],
+   "answer": "15 years",
+   "why": "Parliament can extend it by law.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "b185e2ab60",
+   "chapter": "01-welfare-vulnerable-sections",
+   "kind": "original",
+   "stem": "The term \"sarpanch-pati\" refers to",
+   "options": [
+    "husbands exercising power in place of elected women sarpanches",
+    "a sarpanch elected unopposed",
+    "the head of a panchayat samiti",
+    "a sarpanch removed by the gram sabha"
+   ],
+   "answer": "husbands exercising power in place of elected women sarpanches",
+   "why": "It shows that a reserved seat alone does not hand over real power.",
+   "difficulty": "easy"
+  },
+  {
+   "id": "9c106cd6d9",
+   "chapter": "01-welfare-vulnerable-sections",
+   "kind": "original",
+   "stem": "Under the National Policy for Children, 2013, a child is any person below the age of",
+   "options": [
+    "18 years",
+    "14 years",
+    "16 years",
+    "21 years"
+   ],
+   "answer": "18 years",
+   "why": "The policy replaced the 1974 one and lists survival, health, education, protection and participation as priorities.",
+   "difficulty": "easy"
+  },
+  {
+   "id": "11fc3d9bff",
+   "chapter": "01-welfare-vulnerable-sections",
+   "kind": "original",
+   "stem": "The National Commission for Protection of Child Rights was set up under an Act of",
+   "options": [
+    "2005",
+    "2012",
+    "2000",
+    "2015"
+   ],
+   "answer": "2005",
+   "why": "The Commission began work in 2007; POCSO is 2012 and the Juvenile Justice Act 2015.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "84c928f631",
+   "chapter": "01-welfare-vulnerable-sections",
+   "kind": "original",
+   "stem": "Under the Digital Personal Data Protection Act, 2023, processing the personal data of a child requires",
+   "options": [
+    "verifiable consent of a parent or lawful guardian",
+    "consent of the child alone",
+    "a court order",
+    "only a notice on the website"
+   ],
+   "answer": "verifiable consent of a parent or lawful guardian",
+   "why": "The Act treats anyone under 18 as a child and bars tracking and targeted ads aimed at children.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "508d48dc3c",
+   "chapter": "01-welfare-vulnerable-sections",
+   "kind": "original",
+   "stem": "Which law deals specifically with sexual offences against children, including those committed online?",
+   "options": [
+    "POCSO Act, 2012",
+    "Juvenile Justice Act, 2015",
+    "Right to Education Act, 2009",
+    "Child Labour Amendment Act, 2016"
+   ],
+   "answer": "POCSO Act, 2012",
+   "why": "POCSO stands for Protection of Children from Sexual Offences.",
+   "difficulty": "easy"
+  },
+  {
+   "id": "a24aa5e79e",
+   "chapter": "01-welfare-vulnerable-sections",
+   "kind": "original",
+   "stem": "Under PESA, 1996, the gram sabha in Fifth Schedule areas has a say over",
+   "options": [
+    "minor forest produce, land alienation and mining consultation",
+    "appointment of the District Collector",
+    "collection of income tax",
+    "election of the State Governor"
+   ],
+   "answer": "minor forest produce, land alienation and mining consultation",
+   "why": "PESA extends panchayats to Scheduled Areas with stronger powers for the gram sabha.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "c7390cddea",
+   "chapter": "01-welfare-vulnerable-sections",
+   "kind": "original",
+   "stem": "The Forest Rights Act, 2006 is notable because its preamble",
+   "options": [
+    "speaks of a historical injustice done to forest dwellers",
+    "declares all forests to be State property",
+    "bans tribal people from forests",
+    "transfers forests to private companies"
+   ],
+   "answer": "speaks of a historical injustice done to forest dwellers",
+   "why": "It recognises individual and community forest rights.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "46745d9bcb",
+   "chapter": "01-welfare-vulnerable-sections",
+   "kind": "original",
+   "stem": "\"Panchsheel\" for tribal development in 1958 was set out by",
+   "options": [
+    "Jawaharlal Nehru",
+    "B R Ambedkar",
+    "Verrier Elwin alone",
+    "the Dhebar Commission"
+   ],
+   "answer": "Jawaharlal Nehru",
+   "why": "It asked that tribals develop along their own genius, with respect for their land and institutions.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "f47b9b73db",
+   "chapter": "01-welfare-vulnerable-sections",
+   "kind": "original",
+   "stem": "The Xaxa Committee (2014) studied",
+   "options": [
+    "the socio-economic, health and educational status of tribal communities",
+    "reservation in promotions",
+    "the creamy layer among OBCs",
+    "police reforms"
+   ],
+   "answer": "the socio-economic, health and educational status of tribal communities",
+   "why": "It found tribals the most deprived group on health and education.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "8ab2caf9e6",
+   "chapter": "01-welfare-vulnerable-sections",
+   "kind": "original",
+   "stem": "Consider the following statements about the Rights of Persons with Disabilities Act, 2016.",
+   "statements": [
+    "It raised the number of recognised disabilities from 7 to 21.",
+    "It provides 4% reservation in government jobs for persons with benchmark disabilities.",
+    "Benchmark disability means at least 60% disability."
+   ],
+   "tail": "How many of the above statements are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "answer": "Only two",
+   "why": "Benchmark disability is at least 40%.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "b5137631bc",
+   "chapter": "01-welfare-vulnerable-sections",
+   "kind": "original",
+   "stem": "Under the RPwD Act, 2016, the reservation for persons with benchmark disabilities in seats of government higher education institutions is",
+   "options": [
+    "5%",
+    "3%",
+    "4%",
+    "10%"
+   ],
+   "answer": "5%",
+   "why": "Jobs get 4% and higher education seats 5%.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "208fbb3f7a",
+   "chapter": "01-welfare-vulnerable-sections",
+   "kind": "original",
+   "stem": "The RPwD Act, 2016 was framed to bring Indian law in line with",
+   "options": [
+    "the UN Convention on the Rights of Persons with Disabilities",
+    "the Marrakesh Treaty",
+    "the Sustainable Development Goals",
+    "the Universal Declaration of Human Rights"
+   ],
+   "answer": "the UN Convention on the Rights of Persons with Disabilities",
+   "why": "India ratified that 2006 convention; the 1995 Act it replaced was narrower.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "78df017c16",
+   "chapter": "01-welfare-vulnerable-sections",
+   "kind": "original",
+   "stem": "In Rajive Raturi (2024), the Supreme Court held that accessibility standards for persons with disabilities must be",
+   "options": [
+    "mandatory, not merely advisory",
+    "left to each State's choice",
+    "applied only to new buildings after 2030",
+    "applied only to government offices"
+   ],
+   "answer": "mandatory, not merely advisory",
+   "why": "Guidelines without force had left most public places inaccessible.",
+   "difficulty": "hard"
+  },
+  {
+   "id": "af7cbea744",
+   "chapter": "01-welfare-vulnerable-sections",
+   "kind": "original",
+   "stem": "The law that requires children to maintain their aged parents and lets tribunals order maintenance is the",
+   "options": [
+    "Maintenance and Welfare of Parents and Senior Citizens Act, 2007",
+    "National Social Assistance Programme",
+    "Hindu Adoptions and Maintenance Act, 1956 only",
+    "Integrated Programme for Older Persons"
+   ],
+   "answer": "Maintenance and Welfare of Parents and Senior Citizens Act, 2007",
+   "why": "NSAP is a pension scheme, not a law on family maintenance.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "d11f6f3ddf",
+   "chapter": "01-welfare-vulnerable-sections",
+   "kind": "original",
+   "stem": "Which body is the watchdog for the rights of transgender persons under the 2019 Act?",
+   "options": [
+    "National Council for Transgender Persons",
+    "National Commission for Women",
+    "National Human Rights Commission only",
+    "Chief Commissioner for Persons with Disabilities"
+   ],
+   "answer": "National Council for Transgender Persons",
+   "why": "The SMILE scheme supports livelihoods and shelter for transgender persons.",
+   "difficulty": "hard"
+  },
+  {
+   "id": "7add6d2ee8",
+   "chapter": "01-welfare-vulnerable-sections",
+   "kind": "original",
+   "stem": "Which of the following schemes is aimed at Particularly Vulnerable Tribal Groups?",
+   "options": [
+    "PM-JANMAN",
+    "PM-YASASVI",
+    "SMILE",
+    "Mission Vatsalya"
+   ],
+   "answer": "PM-JANMAN",
+   "why": "PM-YASASVI is for OBC students, SMILE for transgender persons and Mission Vatsalya for child protection.",
+   "difficulty": "easy"
+  },
+  {
+   "id": "8b7bf5e745",
+   "chapter": "01-welfare-vulnerable-sections",
+   "kind": "original",
+   "stem": "The chairpersons of which national commissions are deemed members of the National Human Rights Commission?",
+   "options": [
+    "The commissions for SCs, STs, women, minorities and backward classes, among others",
+    "Only the Election Commission",
+    "Only the Finance Commission",
+    "None, the NHRC has no deemed members"
+   ],
+   "answer": "The commissions for SCs, STs, women, minorities and backward classes, among others",
+   "why": "This is the existing link among the overlapping watchdogs; the child rights and disability bodies are included too.",
+   "difficulty": "hard"
+  },
+  {
+   "id": "73486ec854",
+   "chapter": "02-health",
+   "kind": "original",
+   "stem": "The Bhore Committee of 1946 is remembered for recommending",
+   "options": [
+    "a tax-funded public health system built on primary health centres",
+    "private health insurance for all",
+    "the creation of AIIMS only",
+    "the abolition of district hospitals"
+   ],
+   "answer": "a tax-funded public health system built on primary health centres",
+   "why": "India adopted the PHC structure from 1952 but never funded it at the scale proposed.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "343c3b8f61",
+   "chapter": "02-health",
+   "kind": "original",
+   "stem": "The Alma-Ata Declaration of 1978 set the goal of",
+   "options": [
+    "Health for All by 2000",
+    "polio eradication by 1990",
+    "universal insurance by 2010",
+    "halving malaria by 2015"
+   ],
+   "answer": "Health for All by 2000",
+   "why": "It put primary health care at the centre of health policy worldwide.",
+   "difficulty": "easy"
+  },
+  {
+   "id": "88e376f46f",
+   "chapter": "02-health",
+   "kind": "original",
+   "stem": "Under the Constitution, \"public health and sanitation\" falls in",
+   "options": [
+    "the State List",
+    "the Union List",
+    "the Concurrent List",
+    "the Eleventh Schedule only"
+   ],
+   "answer": "the State List",
+   "why": "It is Entry 6 of List II, which is why outcomes vary so much between States.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "373c2ab984",
+   "chapter": "02-health",
+   "kind": "original",
+   "stem": "Which Directive Principle asks the State to raise the level of nutrition and improve public health?",
+   "options": [
+    "Article 47",
+    "Article 45",
+    "Article 39A",
+    "Article 48A"
+   ],
+   "answer": "Article 47",
+   "why": "The courts have also read a right to health into Article 21.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "a0f57935e9",
+   "chapter": "02-health",
+   "kind": "original",
+   "stem": "The Supreme Court case that held that failure to give timely emergency medical care violates Article 21 is",
+   "options": [
+    "Paschim Banga Khet Mazdoor Samity (1996)",
+    "Indra Sawhney (1992)",
+    "Olga Tellis (1985)",
+    "Maneka Gandhi (1978)"
+   ],
+   "answer": "Paschim Banga Khet Mazdoor Samity (1996)",
+   "why": "An injured farm worker was turned away by several government hospitals.",
+   "difficulty": "hard"
+  },
+  {
+   "id": "9a015c5037",
+   "chapter": "02-health",
+   "kind": "original",
+   "stem": "Consider the following levels of health care and where they are given.",
+   "statements": [
+    "Primary care - sub-centres and primary health centres",
+    "Secondary care - community health centres and district hospitals",
+    "Tertiary care - medical colleges and super-speciality hospitals"
+   ],
+   "tail": "How many of the above pairs are correctly matched?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "answer": "All three",
+   "why": "Most health needs, about 70-80%, can be met cheaply at the primary level.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "4f6568b462",
+   "chapter": "02-health",
+   "kind": "original",
+   "stem": "ASHA workers were introduced under the",
+   "options": [
+    "National Rural Health Mission, 2005",
+    "Ayushman Bharat, 2018",
+    "ICDS, 1975",
+    "Swachh Bharat Mission, 2014"
+   ],
+   "answer": "National Rural Health Mission, 2005",
+   "why": "ASHA stands for Accredited Social Health Activist, a woman from the village who links families to the health system.",
+   "difficulty": "easy"
+  },
+  {
+   "id": "58ca2885da",
+   "chapter": "02-health",
+   "kind": "original",
+   "stem": "The National Rural Health Mission and the National Urban Health Mission were brought together in 2013 as the",
+   "options": [
+    "National Health Mission",
+    "Ayushman Bharat",
+    "National Health Policy",
+    "Mission Indradhanush"
+   ],
+   "answer": "National Health Mission",
+   "why": "JSY and ASHAs run under it.",
+   "difficulty": "easy"
+  },
+  {
+   "id": "ad508ad29d",
+   "chapter": "02-health",
+   "kind": "original",
+   "stem": "India was certified free of polio in",
+   "options": [
+    "2014",
+    "2011",
+    "2005",
+    "2019"
+   ],
+   "answer": "2014",
+   "why": "The last wild polio case was recorded in 2011; certification needs three years without a case.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "bed847a6d8",
+   "chapter": "02-health",
+   "kind": "original",
+   "stem": "Consider the following statements about Ayushman Bharat.",
+   "statements": [
+    "It has two parts: primary care centres and a hospital insurance scheme.",
+    "The insurance part covers up to Rs 5 lakh per family per year.",
+    "The insurance part mainly pays for outpatient visits and medicines."
+   ],
+   "tail": "How many of the above statements are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "answer": "Only two",
+   "why": "PM-JAY pays for hospital stays (secondary and tertiary care), which is why out-of-pocket spending on medicines stays high.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "f8dc18b2e6",
+   "chapter": "02-health",
+   "kind": "original",
+   "stem": "The renamed Health and Wellness Centres under Ayushman Bharat are now called",
+   "options": [
+    "Ayushman Arogya Mandirs",
+    "Jan Aushadhi Kendras",
+    "Mohalla Clinics",
+    "Community Health Centres"
+   ],
+   "answer": "Ayushman Arogya Mandirs",
+   "why": "They offer 12 packages of primary care, run by Community Health Officers.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "1c5dda65ce",
+   "chapter": "02-health",
+   "kind": "original",
+   "stem": "In 2024, PM-JAY coverage was extended to",
+   "options": [
+    "all citizens aged 70 and above, whatever their income",
+    "all government employees",
+    "all children under 5",
+    "all residents of aspirational districts only"
+   ],
+   "answer": "all citizens aged 70 and above, whatever their income",
+   "why": "They get the Ayushman Vay Vandana card.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "de05a56c6c",
+   "chapter": "02-health",
+   "kind": "original",
+   "stem": "The ABHA number, a digital health ID, belongs to the",
+   "options": [
+    "Ayushman Bharat Digital Mission",
+    "National Health Mission",
+    "PM-JAY insurance card",
+    "Jan Dhan Yojana"
+   ],
+   "answer": "Ayushman Bharat Digital Mission",
+   "why": "The mission, launched in 2021, links digital health records across providers.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "e98ab537b5",
+   "chapter": "02-health",
+   "kind": "original",
+   "stem": "The National Health Policy, 2017 set a target for public health spending of",
+   "options": [
+    "2.5% of GDP by 2025",
+    "5% of GDP by 2020",
+    "1% of GDP by 2030",
+    "10% of the Union Budget"
+   ],
+   "answer": "2.5% of GDP by 2025",
+   "why": "Actual public spending has stayed well below that, around 1.8%.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "24df2137b9",
+   "chapter": "02-health",
+   "kind": "original",
+   "stem": "Out-of-pocket health spending in India stays high even after PM-JAY mainly because",
+   "options": [
+    "most of it goes on outpatient care and medicines",
+    "PM-JAY covers only urban residents",
+    "insurance premiums are paid by patients",
+    "hospital care is free everywhere"
+   ],
+   "answer": "most of it goes on outpatient care and medicines",
+   "why": "Insurance pays for the hospital stay; strong primary care keeps people from needing it.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "1a1c8510c6",
+   "chapter": "02-health",
+   "kind": "original",
+   "stem": "Which body fixes ceiling prices of essential medicines and devices such as cardiac stents?",
+   "options": [
+    "National Pharmaceutical Pricing Authority",
+    "Central Drugs Standard Control Organisation",
+    "Indian Council of Medical Research",
+    "National Medical Commission"
+   ],
+   "answer": "National Pharmaceutical Pricing Authority",
+   "why": "CDSCO approves drugs; NPPA controls their prices.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "16f2a48f5b",
+   "chapter": "02-health",
+   "kind": "original",
+   "stem": "The first State to pass a Right to Health Act was",
+   "options": [
+    "Rajasthan",
+    "Kerala",
+    "Tamil Nadu",
+    "Delhi"
+   ],
+   "answer": "Rajasthan",
+   "why": "It passed the law in 2023.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "cb573885e8",
+   "chapter": "02-health",
+   "kind": "original",
+   "stem": "Jan Aushadhi stores are meant to",
+   "options": [
+    "sell quality generic medicines at low prices",
+    "give free hospital care",
+    "train ASHA workers",
+    "register private hospitals"
+   ],
+   "answer": "sell quality generic medicines at low prices",
+   "why": "Generics cut the medicine bill, the largest part of out-of-pocket spending.",
+   "difficulty": "easy"
+  },
+  {
+   "id": "ee0c2f31a5",
+   "chapter": "02-health",
+   "kind": "original",
+   "stem": "Amartya Sen used Kerala, Sri Lanka and Cuba as examples of",
+   "options": [
+    "good health at low incomes through public primary care and education",
+    "growth that came before any health spending",
+    "private health insurance success",
+    "population control by law"
+   ],
+   "answer": "good health at low incomes through public primary care and education",
+   "why": "He called it \"support-led\" security, as opposed to waiting for growth.",
+   "difficulty": "hard"
+  },
+  {
+   "id": "ffda285516",
+   "chapter": "02-health",
+   "kind": "original",
+   "stem": "Under the Pradhan Mantri Surakshit Matritva Abhiyan, pregnant women get a free check-up",
+   "options": [
+    "on the 9th of every month",
+    "on the first Monday of every month",
+    "once in each trimester at home",
+    "only at the time of delivery"
+   ],
+   "answer": "on the 9th of every month",
+   "why": "Doctors, including private ones, volunteer at government facilities on that day.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "626027a6ee",
+   "chapter": "02-health",
+   "kind": "original",
+   "stem": "Consider the following maternal health schemes.",
+   "statements": [
+    "Janani Suraksha Yojana - cash for delivering in a health facility",
+    "PMMVY - cash support for the first child, and for a second child if a girl",
+    "LaQshya - quality of labour rooms and maternity operation theatres"
+   ],
+   "tail": "How many of the above pairs are correctly matched?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "answer": "All three",
+   "why": "Each scheme has one job; UPSC traps swap these jobs between schemes.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "600b4b437a",
+   "chapter": "02-health",
+   "kind": "original",
+   "stem": "Under PMMVY, the cash support for the first child is",
+   "options": [
+    "Rs 5,000",
+    "Rs 6,000",
+    "Rs 1,400",
+    "Rs 10,000"
+   ],
+   "answer": "Rs 5,000",
+   "why": "A second child who is a girl gets Rs 6,000.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "a21938dd2e",
+   "chapter": "02-health",
+   "kind": "original",
+   "stem": "Anaemia is a condition in which the blood has too little",
+   "options": [
+    "haemoglobin",
+    "calcium",
+    "vitamin A",
+    "glucose"
+   ],
+   "answer": "haemoglobin",
+   "why": "It is usually caused by lack of iron; NFHS-5 found it in about 57% of women.",
+   "difficulty": "easy"
+  },
+  {
+   "id": "d6656d985b",
+   "chapter": "02-health",
+   "kind": "original",
+   "stem": "The LASI survey studies",
+   "options": [
+    "the health and well-being of India's ageing population",
+    "child stunting",
+    "learning outcomes in schools",
+    "maternal mortality only"
+   ],
+   "answer": "the health and well-being of India's ageing population",
+   "why": "LASI is the Longitudinal Ageing Study in India; the share over 60 is projected near 20% by 2050.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "95f3302307",
+   "chapter": "02-health",
+   "kind": "original",
+   "stem": "Rural India was declared open-defecation free under the Swachh Bharat Mission on",
+   "options": [
+    "2 October 2019",
+    "15 August 2014",
+    "26 January 2020",
+    "2 October 2014"
+   ],
+   "answer": "2 October 2019",
+   "why": "The mission began on 2 October 2014; ODF Plus now aims to keep villages clean.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "d922570633",
+   "chapter": "02-health",
+   "kind": "original",
+   "stem": "Jal Jeevan Mission, launched in 2019, aims to provide",
+   "options": [
+    "a functional tap water connection to every rural household",
+    "a toilet in every school",
+    "irrigation to every farm",
+    "bottled water at railway stations"
+   ],
+   "answer": "a functional tap water connection to every rural household",
+   "why": "Clean water cuts diarrhoea, a cause of child stunting.",
+   "difficulty": "easy"
+  },
+  {
+   "id": "835be60b43",
+   "chapter": "02-health",
+   "kind": "original",
+   "stem": "The maternal mortality ratio is measured as maternal deaths per",
+   "options": [
+    "1,00,000 live births",
+    "1,000 live births",
+    "1,000 women",
+    "100 pregnancies"
+   ],
+   "answer": "1,00,000 live births",
+   "why": "India's MMR fell to 93 in SRS 2019-21; the SDG target is below 70.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "cc99c17ef0",
+   "chapter": "03-education-skills",
+   "kind": "original",
+   "stem": "Before 2002, free and compulsory education for children up to 14 years was found in",
+   "options": [
+    "Article 45, a Directive Principle",
+    "Article 21A, a Fundamental Right",
+    "Article 51A, a Fundamental Duty",
+    "the Seventh Schedule only"
+   ],
+   "answer": "Article 45, a Directive Principle",
+   "why": "It was a promise the State could not be sued for breaking.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "1a087ff55f",
+   "chapter": "03-education-skills",
+   "kind": "original",
+   "stem": "Education was moved from the State List to the Concurrent List by the",
+   "options": [
+    "42nd Amendment, 1976",
+    "86th Amendment, 2002",
+    "44th Amendment, 1978",
+    "73rd Amendment, 1992"
+   ],
+   "answer": "42nd Amendment, 1976",
+   "why": "That lets both the Centre and the States make laws on it.",
+   "difficulty": "easy"
+  },
+  {
+   "id": "2413803b9e",
+   "chapter": "03-education-skills",
+   "kind": "original",
+   "stem": "Consider the following changes made by the 86th Constitutional Amendment, 2002.",
+   "statements": [
+    "It inserted Article 21A making education for ages 6-14 a Fundamental Right.",
+    "It changed Article 45 to cover early childhood care and education.",
+    "It added a Fundamental Duty for parents to give their children opportunities for education."
+   ],
+   "tail": "How many of the above statements are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "answer": "All three",
+   "why": "The duty is Article 51A(k); the RTE Act of 2009 gave Article 21A its working rules.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "2ddb747e6f",
+   "chapter": "03-education-skills",
+   "kind": "original",
+   "stem": "The Supreme Court judgment that held education up to the age of 14 to be part of the right to life is",
+   "options": [
+    "Unni Krishnan (1993)",
+    "Mohini Jain (1992) only for higher education",
+    "Kesavananda Bharati (1973)",
+    "T M A Pai (2002)"
+   ],
+   "answer": "Unni Krishnan (1993)",
+   "why": "It paved the way for the 86th Amendment.",
+   "difficulty": "hard"
+  },
+  {
+   "id": "9ed59cb33f",
+   "chapter": "03-education-skills",
+   "kind": "original",
+   "stem": "The RTE Act, 2009 came into force on",
+   "options": [
+    "1 April 2010",
+    "15 August 2009",
+    "26 January 2010",
+    "1 April 2009"
+   ],
+   "answer": "1 April 2010",
+   "why": "It set norms for teachers, buildings and the pupil-teacher ratio.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "9775d7e88c",
+   "chapter": "03-education-skills",
+   "kind": "original",
+   "stem": "Under the RTE Act, private unaided schools must reserve, at the entry class, a share of seats for disadvantaged children equal to",
+   "options": [
+    "25%",
+    "10%",
+    "33%",
+    "15%"
+   ],
+   "answer": "25%",
+   "why": "The government is to reimburse the schools for these seats.",
+   "difficulty": "easy"
+  },
+  {
+   "id": "e9b959ded9",
+   "chapter": "03-education-skills",
+   "kind": "original",
+   "stem": "The pupil-teacher ratio prescribed for primary classes under the RTE Act is",
+   "options": [
+    "30 : 1",
+    "40 : 1",
+    "20 : 1",
+    "45 : 1"
+   ],
+   "answer": "30 : 1",
+   "why": "The Act measures inputs like teachers and buildings, not learning itself.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "5c8b048d8f",
+   "chapter": "03-education-skills",
+   "kind": "original",
+   "stem": "Which of the following are prohibited under the RTE Act?",
+   "statements": [
+    "Capitation fees",
+    "Screening tests for admission of children",
+    "A minimum qualification for teachers"
+   ],
+   "tail": "Select the correct answer using the code given below.",
+   "options": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": "1 and 2 only",
+   "why": "The Act requires trained teachers; it bans charging capitation fees and testing children to admit them.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "845b6616ff",
+   "chapter": "03-education-skills",
+   "kind": "original",
+   "stem": "The 2019 amendment to the RTE Act allowed States to",
+   "options": [
+    "hold back children who fail in Classes 5 and 8",
+    "end the 25% quota",
+    "lower the age limit to 12",
+    "close government schools"
+   ],
+   "answer": "hold back children who fail in Classes 5 and 8",
+   "why": "It diluted the no-detention policy after surveys showed weak learning.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "5e428e7917",
+   "chapter": "03-education-skills",
+   "kind": "original",
+   "stem": "The Mid-Day Meal scheme, now called PM POSHAN, covers children in",
+   "options": [
+    "Classes 1 to 8 in government and aided schools",
+    "only Class 1",
+    "Classes 9 to 12",
+    "private unaided schools only"
+   ],
+   "answer": "Classes 1 to 8 in government and aided schools",
+   "why": "It began nationally in 1995 to raise attendance and nutrition.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "849d10465c",
+   "chapter": "03-education-skills",
+   "kind": "original",
+   "stem": "ASER, which tests whether children can read and do sums, is",
+   "options": [
+    "a survey led by a civil society organisation, reported every year or two",
+    "an official census of schools",
+    "a board examination",
+    "a teacher eligibility test"
+   ],
+   "answer": "a survey led by a civil society organisation, reported every year or two",
+   "why": "ASER stands for Annual Status of Education Report; UDISE+ is the official school data system.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "03d3a9af50",
+   "chapter": "03-education-skills",
+   "kind": "original",
+   "stem": "The National Education Policy, 2020 was drafted by a committee chaired by",
+   "options": [
+    "K Kasturirangan",
+    "T S R Subramanian",
+    "D S Kothari",
+    "Yash Pal"
+   ],
+   "answer": "K Kasturirangan",
+   "why": "The Kothari Commission shaped the 1968 policy.",
+   "difficulty": "easy"
+  },
+  {
+   "id": "68f4a549a5",
+   "chapter": "03-education-skills",
+   "kind": "original",
+   "stem": "Under NEP 2020, the school structure of 10+2 is replaced by",
+   "options": [
+    "5+3+3+4",
+    "4+4+4",
+    "6+3+3",
+    "5+5+2"
+   ],
+   "answer": "5+3+3+4",
+   "why": "It brings ages 3-6 into the foundational stage.",
+   "difficulty": "easy"
+  },
+  {
+   "id": "2775ad6a45",
+   "chapter": "03-education-skills",
+   "kind": "original",
+   "stem": "Consider the following statements about NEP 2020.",
+   "statements": [
+    "It aims for a gross enrolment ratio of 50% in higher education by 2035.",
+    "It allows multiple entry and exit in degree programmes.",
+    "It makes English compulsory as the medium of instruction till Class 5."
+   ],
+   "tail": "How many of the above statements are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "answer": "Only two",
+   "why": "NEP prefers the mother tongue or regional language as the medium at least till Class 5.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "7efc3fa070",
+   "chapter": "03-education-skills",
+   "kind": "original",
+   "stem": "NIPUN Bharat (2021) is a mission for",
+   "options": [
+    "foundational literacy and numeracy by Class 3",
+    "free laptops for college students",
+    "teacher transfers",
+    "vocational training from Class 9"
+   ],
+   "answer": "foundational literacy and numeracy by Class 3",
+   "why": "NIPUN stands for National Initiative for Proficiency in Reading with Understanding and Numeracy.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "13755be11d",
+   "chapter": "03-education-skills",
+   "kind": "original",
+   "stem": "The Academic Bank of Credits, proposed in NEP 2020, is meant to",
+   "options": [
+    "store credits a student earns so they can move between institutions and courses",
+    "lend money to students",
+    "rank colleges",
+    "fund research projects"
+   ],
+   "answer": "store credits a student earns so they can move between institutions and courses",
+   "why": "It makes multiple entry and exit practical.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "0ed2b06478",
+   "chapter": "03-education-skills",
+   "kind": "original",
+   "stem": "NEP 2020 recommends that public spending on education reach",
+   "options": [
+    "6% of GDP",
+    "2.5% of GDP",
+    "10% of GDP",
+    "3% of GDP"
+   ],
+   "answer": "6% of GDP",
+   "why": "Actual spending is around 4-4.6%.",
+   "difficulty": "easy"
+  },
+  {
+   "id": "200fb0f61a",
+   "chapter": "03-education-skills",
+   "kind": "original",
+   "stem": "NEP 2020 is aligned with which Sustainable Development Goal?",
+   "options": [
+    "SDG 4",
+    "SDG 3",
+    "SDG 8",
+    "SDG 10"
+   ],
+   "answer": "SDG 4",
+   "why": "SDG 4 is inclusive and equitable quality education by 2030.",
+   "difficulty": "easy"
+  },
+  {
+   "id": "08b108110a",
+   "chapter": "03-education-skills",
+   "kind": "original",
+   "stem": "Gross enrolment ratio in higher education means",
+   "options": [
+    "students enrolled in higher education as a share of the population of that age group",
+    "the share of students who pass their final exams",
+    "the number of colleges per lakh people",
+    "students per teacher"
+   ],
+   "answer": "students enrolled in higher education as a share of the population of that age group",
+   "why": "AISHE 2021-22 put it at about 28%.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "6b726c4930",
+   "chapter": "03-education-skills",
+   "kind": "original",
+   "stem": "The share of India's workforce with formal vocational training is roughly",
+   "options": [
+    "about 4%",
+    "about 40%",
+    "about 75%",
+    "about 25%"
+   ],
+   "answer": "about 4%",
+   "why": "Germany, Japan and Korea are at 50-90%.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "4f1178b44f",
+   "chapter": "03-education-skills",
+   "kind": "original",
+   "stem": "Consider the following skill bodies and schemes with their year of start.",
+   "statements": [
+    "National Skill Development Corporation - 2008",
+    "PMKVY - 2015",
+    "National Apprenticeship Promotion Scheme - 2016"
+   ],
+   "tail": "How many of the above pairs are correctly matched?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "answer": "All three",
+   "why": "The NSQF, the national ladder of skill levels, came in 2013.",
+   "difficulty": "hard"
+  },
+  {
+   "id": "45ab1afdb1",
+   "chapter": "03-education-skills",
+   "kind": "original",
+   "stem": "Under the National Skills Qualification Framework, skills can be certified",
+   "options": [
+    "whether learnt in formal or informal settings",
+    "only through a university degree",
+    "only through ITIs",
+    "only for government employees"
+   ],
+   "answer": "whether learnt in formal or informal settings",
+   "why": "Recognition of prior learning certifies workers who learnt on the job.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "c72c577e3e",
+   "chapter": "03-education-skills",
+   "kind": "original",
+   "stem": "The PM Internship Scheme (2024) targets",
+   "options": [
+    "1 crore internships in top companies over five years",
+    "10 lakh government jobs",
+    "free coaching for engineering exams",
+    "apprenticeships only in railways"
+   ],
+   "answer": "1 crore internships in top companies over five years",
+   "why": "Interns receive a monthly stipend.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "ec1db1edbd",
+   "chapter": "03-education-skills",
+   "kind": "original",
+   "stem": "The \"dual system\" of vocational training, often held up as a model for \"earn while you learn\", is associated with",
+   "options": [
+    "Germany",
+    "Brazil",
+    "Russia",
+    "Nigeria"
+   ],
+   "answer": "Germany",
+   "why": "Trainees split time between classroom learning and paid work at a firm.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "84f9ad8411",
+   "chapter": "03-education-skills",
+   "kind": "original",
+   "stem": "The Anusandhan National Research Foundation was set up by a law of",
+   "options": [
+    "2023",
+    "2015",
+    "2019",
+    "2010"
+   ],
+   "answer": "2023",
+   "why": "It funds research in universities and colleges.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "dda78557a7",
+   "chapter": "03-education-skills",
+   "kind": "original",
+   "stem": "India's median age is roughly",
+   "options": [
+    "28 years",
+    "38 years",
+    "18 years",
+    "45 years"
+   ],
+   "answer": "28 years",
+   "why": "The working-age share is expected to peak around the 2040s, so the dividend window is limited.",
+   "difficulty": "easy"
+  },
+  {
+   "id": "c9844f3869",
+   "chapter": "04-poverty-hunger-malnutrition",
+   "kind": "original",
+   "stem": "The committee that estimated 21.9% of Indians as poor in 2011-12 was the",
+   "options": [
+    "Tendulkar Committee",
+    "Rangarajan Committee",
+    "Lakdawala Committee",
+    "Alagh Committee"
+   ],
+   "answer": "Tendulkar Committee",
+   "why": "Rangarajan's line gave 29.5% for the same year but was never adopted.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "51eea14b39",
+   "chapter": "04-poverty-hunger-malnutrition",
+   "kind": "original",
+   "stem": "Consider the following statements about poverty lines in India.",
+   "statements": [
+    "The Lakdawala method of 1993 was based on calorie norms.",
+    "The Tendulkar method added health and education spending to the consumption basket.",
+    "The Rangarajan line of 2014 is the official poverty line in use today."
+   ],
+   "tail": "How many of the above statements are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "answer": "Only two",
+   "why": "The Rangarajan line was never adopted, and no official line has been fixed since 2011-12.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "510f4c314a",
+   "chapter": "04-poverty-hunger-malnutrition",
+   "kind": "original",
+   "stem": "NITI Aayog's National Multidimensional Poverty Index measures deprivation in",
+   "options": [
+    "health, education and living standards",
+    "income, wealth and land",
+    "caste, religion and region",
+    "jobs, wages and prices"
+   ],
+   "answer": "health, education and living standards",
+   "why": "It uses 12 indicators across these three dimensions, drawing on NFHS data.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "c36c94b29f",
+   "chapter": "04-poverty-hunger-malnutrition",
+   "kind": "original",
+   "stem": "In a multidimensional poverty index, \"intensity\" means",
+   "options": [
+    "the average share of indicators in which poor people are deprived",
+    "the share of people who are poor",
+    "the speed of poverty reduction",
+    "the poverty line in rupees"
+   ],
+   "answer": "the average share of indicators in which poor people are deprived",
+   "why": "Incidence tells how many are poor; intensity tells how poor they are.",
+   "difficulty": "hard"
+  },
+  {
+   "id": "2b8027b3f7",
+   "chapter": "04-poverty-hunger-malnutrition",
+   "kind": "original",
+   "stem": "According to NITI Aayog, India's multidimensional poverty fell between 2013-14 and 2022-23 from about",
+   "options": [
+    "29% to 11%",
+    "50% to 30%",
+    "11% to 5%",
+    "37% to 22%"
+   ],
+   "answer": "29% to 11%",
+   "why": "About 24.8 crore people escaped multidimensional poverty in that period.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "320cd8f458",
+   "chapter": "04-poverty-hunger-malnutrition",
+   "kind": "original",
+   "stem": "The Global Multidimensional Poverty Index is published by",
+   "options": [
+    "UNDP and the Oxford Poverty and Human Development Initiative",
+    "the World Bank and IMF",
+    "NITI Aayog alone",
+    "the FAO and WFP"
+   ],
+   "answer": "UNDP and the Oxford Poverty and Human Development Initiative",
+   "why": "NITI Aayog's national index follows the same method.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "bea8f0f09c",
+   "chapter": "04-poverty-hunger-malnutrition",
+   "kind": "original",
+   "stem": "The \"calorie puzzle\" in India refers to",
+   "options": [
+    "average calorie intake falling even as incomes rose",
+    "calories rising faster than incomes",
+    "grain stocks falling during droughts",
+    "obesity rising in villages only"
+   ],
+   "answer": "average calorie intake falling even as incomes rose",
+   "why": "Deaton and Dreze linked it partly to lighter physical work and rising non-food spending.",
+   "difficulty": "hard"
+  },
+  {
+   "id": "cf357e99aa",
+   "chapter": "04-poverty-hunger-malnutrition",
+   "kind": "original",
+   "stem": "Consider the following indicators of child undernutrition.",
+   "statements": [
+    "Stunting - low height for age",
+    "Wasting - low weight for height",
+    "Underweight - low weight for age"
+   ],
+   "tail": "How many of the above pairs are correctly matched?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "answer": "All three",
+   "why": "Stunting shows long-term deprivation; wasting shows recent, acute hunger.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "02027026bf",
+   "chapter": "04-poverty-hunger-malnutrition",
+   "kind": "original",
+   "stem": "Which of the following is NOT one of the four indicators of the Global Hunger Index?",
+   "options": [
+    "Adult obesity",
+    "Undernourishment",
+    "Child wasting",
+    "Child mortality"
+   ],
+   "answer": "Adult obesity",
+   "why": "The fourth indicator is child stunting.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "4ff13b313f",
+   "chapter": "04-poverty-hunger-malnutrition",
+   "kind": "original",
+   "stem": "According to NFHS-5 (2019-21), the share of children under five who are stunted is about",
+   "options": [
+    "35%",
+    "15%",
+    "55%",
+    "25%"
+   ],
+   "answer": "35%",
+   "why": "Wasting was about 19% and underweight about 32%.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "664499bdd2",
+   "chapter": "04-poverty-hunger-malnutrition",
+   "kind": "original",
+   "stem": "POSHAN Abhiyaan was launched in",
+   "options": [
+    "2018",
+    "2013",
+    "2005",
+    "2021"
+   ],
+   "answer": "2018",
+   "why": "It was merged into Mission Saksham Anganwadi and Poshan 2.0 in 2021.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "f85249148a",
+   "chapter": "04-poverty-hunger-malnutrition",
+   "kind": "original",
+   "stem": "Fortified rice distributed through PDS and school meals is enriched with",
+   "options": [
+    "iron, folic acid and vitamin B12",
+    "calcium and vitamin D",
+    "iodine and zinc only",
+    "vitamin A and protein"
+   ],
+   "answer": "iron, folic acid and vitamin B12",
+   "why": "These fight anaemia, which affects most Indian children and women.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "c8d450d18e",
+   "chapter": "04-poverty-hunger-malnutrition",
+   "kind": "original",
+   "stem": "The International Year of Millets was",
+   "options": [
+    "2023",
+    "2021",
+    "2018",
+    "2025"
+   ],
+   "answer": "2023",
+   "why": "India proposed it at the UN.",
+   "difficulty": "easy"
+  },
+  {
+   "id": "12d06957a0",
+   "chapter": "04-poverty-hunger-malnutrition",
+   "kind": "original",
+   "stem": "Consider the following statements about the National Food Security Act, 2013.",
+   "statements": [
+    "It covers up to 75% of the rural and 50% of the urban population.",
+    "Eligible persons get 5 kg of grain per person per month.",
+    "Antyodaya households get 35 kg per household per month."
+   ],
+   "tail": "How many of the above statements are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "answer": "All three",
+   "why": "It also gives a maternity benefit of at least Rs 6,000 and meals for children.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "fab3b71925",
+   "chapter": "04-poverty-hunger-malnutrition",
+   "kind": "original",
+   "stem": "Under the National Food Security Act, pregnant women and lactating mothers are entitled to a maternity benefit of not less than",
+   "options": [
+    "Rs 6,000",
+    "Rs 5,000",
+    "Rs 10,000",
+    "Rs 1,000"
+   ],
+   "answer": "Rs 6,000",
+   "why": "PMMVY is the scheme that delivers this benefit.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "db828cc444",
+   "chapter": "04-poverty-hunger-malnutrition",
+   "kind": "original",
+   "stem": "One Nation One Ration Card helps mainly",
+   "options": [
+    "migrant workers draw their ration anywhere in India",
+    "farmers sell grain anywhere",
+    "shops sell rice at market prices",
+    "States print their own cards"
+   ],
+   "answer": "migrant workers draw their ration anywhere in India",
+   "why": "Ration cards seeded with Aadhaar and ePoS machines make the portability possible.",
+   "difficulty": "easy"
+  },
+  {
+   "id": "d9077e047a",
+   "chapter": "04-poverty-hunger-malnutrition",
+   "kind": "original",
+   "stem": "A common criticism of NFSA coverage is that",
+   "options": [
+    "it is based on Census 2011 population and misses newer poor households",
+    "it covers the whole population",
+    "it gives only pulses and no cereals",
+    "it excludes Antyodaya families"
+   ],
+   "answer": "it is based on Census 2011 population and misses newer poor households",
+   "why": "The basket is also heavy on cereals and light on pulses, oil and eggs.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "542738a1a6",
+   "chapter": "04-poverty-hunger-malnutrition",
+   "kind": "original",
+   "stem": "Under MGNREGA as enacted in 2005, every rural household had a legal right to",
+   "options": [
+    "100 days of wage work a year on demand",
+    "200 days of work a year",
+    "a monthly cash grant",
+    "free grain"
+   ],
+   "answer": "100 days of wage work a year on demand",
+   "why": "Funding rose with demand, which made it a safety net in droughts and the Covid year.",
+   "difficulty": "easy"
+  },
+  {
+   "id": "f09166c646",
+   "chapter": "04-poverty-hunger-malnutrition",
+   "kind": "original",
+   "stem": "The work under MGNREGA was meant to be",
+   "options": [
+    "unskilled manual work by adult members of rural households",
+    "skilled factory work",
+    "only for BPL card holders",
+    "only for urban youth"
+   ],
+   "answer": "unskilled manual work by adult members of rural households",
+   "why": "Any rural household could register, not only the poorest.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "1623544465",
+   "chapter": "04-poverty-hunger-malnutrition",
+   "kind": "original",
+   "stem": "The \"resource curse\" in States such as Jharkhand and Odisha means",
+   "options": [
+    "mineral-rich regions often stay poor because the benefits flow out",
+    "minerals run out quickly",
+    "mining always raises local incomes",
+    "minerals are owned by local people"
+   ],
+   "answer": "mineral-rich regions often stay poor because the benefits flow out",
+   "why": "Weak land records and displacement add to it.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "cec0dc73f3",
+   "chapter": "04-poverty-hunger-malnutrition",
+   "kind": "original",
+   "stem": "District Mineral Foundations are funded by",
+   "options": [
+    "a contribution from mining lease holders for people affected by mining",
+    "the Finance Commission",
+    "a cess on petrol",
+    "World Bank loans"
+   ],
+   "answer": "a contribution from mining lease holders for people affected by mining",
+   "why": "They keep part of the mining wealth in the district.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "a5ff4095d4",
+   "chapter": "04-poverty-hunger-malnutrition",
+   "kind": "original",
+   "stem": "The SVAMITVA scheme gives",
+   "options": [
+    "property cards for rural homes mapped by drones",
+    "free seeds to farmers",
+    "houses to the urban poor",
+    "pensions to the elderly"
+   ],
+   "answer": "property cards for rural homes mapped by drones",
+   "why": "A clear title lets households use their home as collateral for credit.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "9442dbabcb",
+   "chapter": "04-poverty-hunger-malnutrition",
+   "kind": "original",
+   "stem": "The \"first 1,000 days\" in nutrition policy refers to",
+   "options": [
+    "the period from pregnancy to a child's second birthday",
+    "the first three years of school",
+    "the first 1,000 days after a famine",
+    "a government's first term"
+   ],
+   "answer": "the period from pregnancy to a child's second birthday",
+   "why": "Damage from undernutrition in this window, like stunting, is hard to reverse.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "31cb43a458",
+   "chapter": "04-poverty-hunger-malnutrition",
+   "kind": "original",
+   "stem": "Which scheme provides free foodgrain under NFSA from 1 January 2024 for five years?",
+   "options": [
+    "PMGKAY",
+    "PM-KISAN",
+    "PM POSHAN",
+    "PMAY"
+   ],
+   "answer": "PMGKAY",
+   "why": "PMGKAY is the Pradhan Mantri Garib Kalyan Anna Yojana.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "fa0bad1f04",
+   "chapter": "04-poverty-hunger-malnutrition",
+   "kind": "original",
+   "stem": "Which of the following directly addresses the \"income\" break point in the poverty-malnutrition cycle?",
+   "options": [
+    "Wage employment and direct cash transfers",
+    "Rice fortification",
+    "Swachh Bharat toilets",
+    "Delayed marriage of girls"
+   ],
+   "answer": "Wage employment and direct cash transfers",
+   "why": "The other options act on diet quality, sanitation and women's status.",
+   "difficulty": "medium"
+  }
+ ]
+}

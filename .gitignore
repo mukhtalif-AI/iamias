@@ -1,0 +1,12 @@
+node_modules
+.next
+public/vendor
+
+# secrets and deploy link
+.env*
+.vercel
+
+# notes and private study data (bundled at publish time from UPSC_Calude)
+content/
+_data/
+my-notes/

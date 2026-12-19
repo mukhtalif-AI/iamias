@@ -1,0 +1,5533 @@
+{
+ "version": 1,
+ "kinds": {
+  "river": "River",
+  "current": "Ocean current",
+  "range": "Mountain range",
+  "peak": "Peak",
+  "plateau": "Plateau",
+  "region": "Region",
+  "desert": "Desert",
+  "pass": "Mountain pass",
+  "lake": "Lake",
+  "wetland": "Wetland",
+  "park": "Protected area",
+  "island": "Island",
+  "sea": "Sea / ocean",
+  "strait": "Strait / chokepoint",
+  "port": "Port",
+  "dam": "Dam",
+  "site": "Science site",
+  "heritage": "Heritage site",
+  "species": "Species",
+  "idea": "Landform / idea",
+  "thing": "Mission / technology",
+  "history": "Historic place"
+ },
+ "places": [
+  {
+   "id": "ganga",
+   "name": "Ganga",
+   "kind": "river",
+   "aliases": [
+    "Ganges",
+    "Bhagirathi",
+    "Hooghly"
+   ],
+   "wiki": "Ganges",
+   "line": [
+    [
+     30.99,
+     78.94
+    ],
+    [
+     29.95,
+     78.16
+    ],
+    [
+     27.6,
+     79.9
+    ],
+    [
+     26.45,
+     80.33
+    ],
+    [
+     25.43,
+     81.88
+    ],
+    [
+     25.32,
+     83.01
+    ],
+    [
+     25.6,
+     85.1
+    ],
+    [
+     25.3,
+     87.2
+    ],
+    [
+     24.8,
+     87.9
+    ],
+    [
+     23,
+     88.3
+    ],
+    [
+     21.65,
+     88.05
+    ]
+   ],
+   "lat": 25.32,
+   "lng": 83.01
+  },
+  {
+   "id": "yamuna",
+   "name": "Yamuna",
+   "kind": "river",
+   "wiki": "Yamuna",
+   "line": [
+    [
+     31.01,
+     78.46
+    ],
+    [
+     30.3,
+     77.6
+    ],
+    [
+     28.61,
+     77.25
+    ],
+    [
+     27.18,
+     78.02
+    ],
+    [
+     26.78,
+     79.03
+    ],
+    [
+     25.42,
+     81.89
+    ]
+   ],
+   "lat": 27.18,
+   "lng": 78.02
+  },
+  {
+   "id": "brahmaputra",
+   "name": "Brahmaputra",
+   "kind": "river",
+   "aliases": [
+    "Tsangpo",
+    "Yarlung Tsangpo",
+    "Siang",
+    "Dihang",
+    "Jamuna river"
+   ],
+   "wiki": "Brahmaputra River",
+   "line": [
+    [
+     30.4,
+     82
+    ],
+    [
+     29.27,
+     88.88
+    ],
+    [
+     29.3,
+     91
+    ],
+    [
+     29.6,
+     94.9
+    ],
+    [
+     28.6,
+     95.2
+    ],
+    [
+     27.48,
+     94.9
+    ],
+    [
+     26.75,
+     93
+    ],
+    [
+     26.18,
+     91.75
+    ],
+    [
+     26.02,
+     89.98
+    ],
+    [
+     24.5,
+     89.7
+    ],
+    [
+     23.8,
+     89.7
+    ]
+   ],
+   "lat": 27.48,
+   "lng": 94.9
+  },
+  {
+   "id": "indus",
+   "name": "Indus",
+   "kind": "river",
+   "wiki": "Indus River",
+   "line": [
+    [
+     31.1,
+     81.3
+    ],
+    [
+     32.5,
+     79.7
+    ],
+    [
+     34.15,
+     77.58
+    ],
+    [
+     35.3,
+     75.6
+    ],
+    [
+     33.9,
+     72.25
+    ],
+    [
+     30.5,
+     71
+    ],
+    [
+     27.7,
+     68.86
+    ],
+    [
+     25.4,
+     68.4
+    ],
+    [
+     24,
+     67.5
+    ]
+   ],
+   "lat": 33.9,
+   "lng": 72.25
+  },
+  {
+   "id": "sutlej",
+   "name": "Sutlej",
+   "kind": "river",
+   "aliases": [
+    "Satluj"
+   ],
+   "wiki": "Sutlej",
+   "line": [
+    [
+     30.7,
+     81.2
+    ],
+    [
+     31.82,
+     78.75
+    ],
+    [
+     31.41,
+     76.43
+    ],
+    [
+     30.97,
+     76.53
+    ],
+    [
+     31.17,
+     75.2
+    ],
+    [
+     30,
+     73.9
+    ],
+    [
+     29.35,
+     71.05
+    ]
+   ],
+   "lat": 30.97,
+   "lng": 76.53
+  },
+  {
+   "id": "beas",
+   "name": "Beas",
+   "kind": "river",
+   "wiki": "Beas River",
+   "line": [
+    [
+     32.36,
+     77.08
+    ],
+    [
+     31.7,
+     76.93
+    ],
+    [
+     32,
+     75.95
+    ],
+    [
+     31.15,
+     75
+    ]
+   ],
+   "lat": 32,
+   "lng": 75.95
+  },
+  {
+   "id": "jhelum",
+   "name": "Jhelum",
+   "kind": "river",
+   "wiki": "Jhelum River",
+   "line": [
+    [
+     33.54,
+     75.25
+    ],
+    [
+     34.08,
+     74.8
+    ],
+    [
+     34.36,
+     74.6
+    ],
+    [
+     34.2,
+     74.35
+    ],
+    [
+     34.37,
+     73.47
+    ],
+    [
+     33,
+     73.6
+    ],
+    [
+     31.15,
+     72.15
+    ]
+   ],
+   "lat": 34.2,
+   "lng": 74.35
+  },
+  {
+   "id": "chenab",
+   "name": "Chenab",
+   "kind": "river",
+   "wiki": "Chenab River",
+   "line": [
+    [
+     32.55,
+     76.97
+    ],
+    [
+     33.3,
+     75.77
+    ],
+    [
+     32.87,
+     74.73
+    ],
+    [
+     32.2,
+     73.9
+    ],
+    [
+     31.15,
+     72.15
+    ],
+    [
+     29.35,
+     71.05
+    ]
+   ],
+   "lat": 32.2,
+   "lng": 73.9
+  },
+  {
+   "id": "ravi",
+   "name": "Ravi",
+   "kind": "river",
+   "wiki": "Ravi River",
+   "line": [
+    [
+     32.35,
+     76.75
+    ],
+    [
+     32.55,
+     76.13
+    ],
+    [
+     32.37,
+     75.6
+    ],
+    [
+     31.6,
+     74.3
+    ],
+    [
+     30.65,
+     71.85
+    ]
+   ],
+   "lat": 32.37,
+   "lng": 75.6
+  },
+  {
+   "id": "narmada",
+   "name": "Narmada",
+   "kind": "river",
+   "wiki": "Narmada River",
+   "line": [
+    [
+     22.67,
+     81.75
+    ],
+    [
+     23.13,
+     79.9
+    ],
+    [
+     22.75,
+     77.72
+    ],
+    [
+     22.24,
+     76.15
+    ],
+    [
+     21.83,
+     73.75
+    ],
+    [
+     21.7,
+     72.98
+    ],
+    [
+     21.6,
+     72.6
+    ]
+   ],
+   "lat": 22.24,
+   "lng": 76.15
+  },
+  {
+   "id": "tapi",
+   "name": "Tapi",
+   "kind": "river",
+   "aliases": [
+    "Tapti"
+   ],
+   "wiki": "Tapti River",
+   "line": [
+    [
+     21.77,
+     78.25
+    ],
+    [
+     21.3,
+     76.23
+    ],
+    [
+     21.05,
+     75.78
+    ],
+    [
+     21.25,
+     73.6
+    ],
+    [
+     21.17,
+     72.8
+    ],
+    [
+     21.07,
+     72.65
+    ]
+   ],
+   "lat": 21.25,
+   "lng": 73.6
+  },
+  {
+   "id": "godavari",
+   "name": "Godavari",
+   "kind": "river",
+   "wiki": "Godavari River",
+   "line": [
+    [
+     19.93,
+     73.53
+    ],
+    [
+     20,
+     73.79
+    ],
+    [
+     19.15,
+     77.3
+    ],
+    [
+     18.9,
+     79.9
+    ],
+    [
+     17.67,
+     80.89
+    ],
+    [
+     17,
+     81.8
+    ],
+    [
+     16.6,
+     82.3
+    ]
+   ],
+   "lat": 18.9,
+   "lng": 79.9
+  },
+  {
+   "id": "krishna",
+   "name": "Krishna",
+   "kind": "river",
+   "wiki": "Krishna River",
+   "line": [
+    [
+     17.92,
+     73.66
+    ],
+    [
+     16.85,
+     74.57
+    ],
+    [
+     16.33,
+     75.88
+    ],
+    [
+     16.09,
+     78.9
+    ],
+    [
+     16.57,
+     79.31
+    ],
+    [
+     16.51,
+     80.6
+    ],
+    [
+     15.75,
+     80.95
+    ]
+   ],
+   "lat": 16.09,
+   "lng": 78.9
+  },
+  {
+   "id": "kaveri",
+   "name": "Kaveri",
+   "kind": "river",
+   "aliases": [
+    "Cauvery"
+   ],
+   "wiki": "Kaveri",
+   "line": [
+    [
+     12.39,
+     75.49
+    ],
+    [
+     12.42,
+     76.57
+    ],
+    [
+     12.3,
+     77.17
+    ],
+    [
+     11.8,
+     77.8
+    ],
+    [
+     10.86,
+     78.69
+    ],
+    [
+     11.14,
+     79.86
+    ]
+   ],
+   "lat": 11.8,
+   "lng": 77.8
+  },
+  {
+   "id": "mahanadi",
+   "name": "Mahanadi",
+   "kind": "river",
+   "wiki": "Mahanadi",
+   "line": [
+    [
+     20.32,
+     81.93
+    ],
+    [
+     21.72,
+     82.6
+    ],
+    [
+     21.53,
+     83.87
+    ],
+    [
+     20.85,
+     85.1
+    ],
+    [
+     20.47,
+     85.88
+    ],
+    [
+     20.3,
+     86.7
+    ]
+   ],
+   "lat": 20.85,
+   "lng": 85.1
+  },
+  {
+   "id": "chambal",
+   "name": "Chambal",
+   "kind": "river",
+   "wiki": "Chambal River",
+   "line": [
+    [
+     22.45,
+     75.75
+    ],
+    [
+     24.7,
+     75.55
+    ],
+    [
+     25.18,
+     75.83
+    ],
+    [
+     26.7,
+     77.9
+    ],
+    [
+     26.48,
+     79.28
+    ]
+   ],
+   "lat": 25.18,
+   "lng": 75.83
+  },
+  {
+   "id": "son",
+   "name": "Son",
+   "kind": "river",
+   "aliases": [
+    "Son river"
+   ],
+   "wiki": "Son River",
+   "line": [
+    [
+     22.67,
+     81.78
+    ],
+    [
+     23.3,
+     81.36
+    ],
+    [
+     24.19,
+     81.29
+    ],
+    [
+     24.9,
+     84.18
+    ],
+    [
+     25.65,
+     84.9
+    ]
+   ],
+   "lat": 24.19,
+   "lng": 81.29
+  },
+  {
+   "id": "kosi",
+   "name": "Kosi",
+   "kind": "river",
+   "wiki": "Koshi River",
+   "line": [
+    [
+     26.9,
+     87.15
+    ],
+    [
+     26.53,
+     87
+    ],
+    [
+     25.9,
+     86.6
+    ],
+    [
+     25.45,
+     87.25
+    ]
+   ],
+   "lat": 25.9,
+   "lng": 86.6
+  },
+  {
+   "id": "damodar",
+   "name": "Damodar",
+   "kind": "river",
+   "wiki": "Damodar River",
+   "line": [
+    [
+     23.7,
+     84.8
+    ],
+    [
+     23.68,
+     86.75
+    ],
+    [
+     23.5,
+     87.3
+    ],
+    [
+     22.2,
+     88.08
+    ]
+   ],
+   "lat": 23.5,
+   "lng": 87.3
+  },
+  {
+   "id": "luni",
+   "name": "Luni",
+   "kind": "river",
+   "wiki": "Luni River",
+   "line": [
+    [
+     26.45,
+     74.6
+    ],
+    [
+     25.83,
+     72.24
+    ],
+    [
+     24.4,
+     71.2
+    ]
+   ],
+   "lat": 25.83,
+   "lng": 72.24
+  },
+  {
+   "id": "mahi",
+   "name": "Mahi",
+   "kind": "river",
+   "wiki": "Mahi River",
+   "line": [
+    [
+     22.8,
+     74.9
+    ],
+    [
+     23.5,
+     74.3
+    ],
+    [
+     22.6,
+     73.3
+    ],
+    [
+     22.25,
+     72.6
+    ]
+   ],
+   "lat": 22.6,
+   "lng": 73.3
+  },
+  {
+   "id": "teesta",
+   "name": "Teesta",
+   "kind": "river",
+   "wiki": "Teesta River",
+   "line": [
+    [
+     27.9,
+     88.6
+    ],
+    [
+     27.33,
+     88.6
+    ],
+    [
+     26.7,
+     88.45
+    ],
+    [
+     26,
+     89
+    ],
+    [
+     25.6,
+     89.65
+    ]
+   ],
+   "lat": 26.7,
+   "lng": 88.45
+  },
+  {
+   "id": "mekong",
+   "name": "Mekong",
+   "kind": "river",
+   "wiki": "Mekong",
+   "line": [
+    [
+     33,
+     94.6
+    ],
+    [
+     22,
+     100.8
+    ],
+    [
+     17.97,
+     102.6
+    ],
+    [
+     11.56,
+     104.92
+    ],
+    [
+     9.6,
+     106.5
+    ]
+   ],
+   "lat": 17.97,
+   "lng": 102.6
+  },
+  {
+   "id": "nile",
+   "name": "Nile",
+   "kind": "river",
+   "wiki": "Nile",
+   "line": [
+    [
+     0.43,
+     33.2
+    ],
+    [
+     9.5,
+     31.6
+    ],
+    [
+     15.6,
+     32.5
+    ],
+    [
+     24.09,
+     32.9
+    ],
+    [
+     30.04,
+     31.23
+    ],
+    [
+     31.5,
+     31
+    ]
+   ],
+   "lat": 24.09,
+   "lng": 32.9
+  },
+  {
+   "id": "amazon",
+   "name": "Amazon",
+   "kind": "river",
+   "wiki": "Amazon River",
+   "line": [
+    [
+     -10.5,
+     -73.5
+    ],
+    [
+     -3.7,
+     -73.2
+    ],
+    [
+     -3.1,
+     -60
+    ],
+    [
+     -1.9,
+     -55.5
+    ],
+    [
+     -0.2,
+     -49.5
+    ]
+   ],
+   "lat": -3.1,
+   "lng": -60
+  },
+  {
+   "id": "gulf-stream",
+   "name": "Gulf Stream",
+   "kind": "current",
+   "wiki": "Gulf Stream",
+   "line": [
+    [
+     25,
+     -80
+    ],
+    [
+     35.2,
+     -75
+    ],
+    [
+     40,
+     -60
+    ],
+    [
+     45,
+     -40
+    ],
+    [
+     52,
+     -25
+    ],
+    [
+     62,
+     0
+    ]
+   ],
+   "lat": 45,
+   "lng": -40
+  },
+  {
+   "id": "kuroshio",
+   "name": "Kuroshio",
+   "kind": "current",
+   "aliases": [
+    "Kuroshio Current"
+   ],
+   "wiki": "Kuroshio Current",
+   "line": [
+    [
+     15,
+     125
+    ],
+    [
+     25,
+     123
+    ],
+    [
+     33,
+     135
+    ],
+    [
+     36,
+     145
+    ],
+    [
+     40,
+     160
+    ]
+   ],
+   "lat": 33,
+   "lng": 135
+  },
+  {
+   "id": "humboldt-current",
+   "name": "Humboldt Current",
+   "kind": "current",
+   "aliases": [
+    "Peru Current"
+   ],
+   "wiki": "Humboldt Current",
+   "line": [
+    [
+     -45,
+     -76
+    ],
+    [
+     -30,
+     -73
+    ],
+    [
+     -15,
+     -77
+    ],
+    [
+     -5,
+     -82
+    ]
+   ],
+   "lat": -15,
+   "lng": -77
+  },
+  {
+   "id": "agulhas-current",
+   "name": "Agulhas Current",
+   "kind": "current",
+   "wiki": "Agulhas Current",
+   "line": [
+    [
+     -24,
+     36
+    ],
+    [
+     -30,
+     32
+    ],
+    [
+     -34,
+     27
+    ],
+    [
+     -38,
+     22
+    ]
+   ],
+   "lat": -34,
+   "lng": 27
+  },
+  {
+   "id": "labrador-current",
+   "name": "Labrador Current",
+   "kind": "current",
+   "wiki": "Labrador Current",
+   "line": [
+    [
+     65,
+     -60
+    ],
+    [
+     55,
+     -55
+    ],
+    [
+     47,
+     -50
+    ],
+    [
+     42,
+     -52
+    ]
+   ],
+   "lat": 47,
+   "lng": -50
+  },
+  {
+   "id": "somali-current",
+   "name": "Somali Current",
+   "kind": "current",
+   "wiki": "Somali Current",
+   "line": [
+    [
+     -2,
+     42
+    ],
+    [
+     4,
+     50
+    ],
+    [
+     10,
+     53
+    ]
+   ],
+   "lat": 4,
+   "lng": 50
+  },
+  {
+   "id": "himalaya",
+   "name": "Himalaya",
+   "kind": "range",
+   "aliases": [
+    "Himalayas",
+    "Great Himalaya",
+    "Himadri"
+   ],
+   "wiki": "Himalayas",
+   "line": [
+    [
+     35.5,
+     74.5
+    ],
+    [
+     33.5,
+     76.5
+    ],
+    [
+     31,
+     79
+    ],
+    [
+     28.6,
+     83.9
+    ],
+    [
+     27.9,
+     86.9
+    ],
+    [
+     27.7,
+     88.2
+    ],
+    [
+     27.8,
+     91.5
+    ],
+    [
+     28.2,
+     95
+    ]
+   ],
+   "lat": 27.9,
+   "lng": 86.9
+  },
+  {
+   "id": "karakoram",
+   "name": "Karakoram",
+   "kind": "range",
+   "wiki": "Karakoram",
+   "line": [
+    [
+     36.8,
+     73.5
+    ],
+    [
+     35.8,
+     76.5
+    ],
+    [
+     35,
+     78
+    ]
+   ],
+   "lat": 35.8,
+   "lng": 76.5
+  },
+  {
+   "id": "western-ghats",
+   "name": "Western Ghats",
+   "kind": "range",
+   "aliases": [
+    "Sahyadri",
+    "Sahyadris"
+   ],
+   "wiki": "Western Ghats",
+   "line": [
+    [
+     21.1,
+     73.9
+    ],
+    [
+     18.5,
+     73.6
+    ],
+    [
+     15.5,
+     74.2
+    ],
+    [
+     12.5,
+     75.6
+    ],
+    [
+     10.2,
+     77
+    ],
+    [
+     8.3,
+     77.3
+    ]
+   ],
+   "lat": 12.5,
+   "lng": 75.6
+  },
+  {
+   "id": "eastern-ghats",
+   "name": "Eastern Ghats",
+   "kind": "range",
+   "wiki": "Eastern Ghats",
+   "line": [
+    [
+     20.5,
+     84
+    ],
+    [
+     18.5,
+     83
+    ],
+    [
+     16.5,
+     80.5
+    ],
+    [
+     14.5,
+     79.2
+    ],
+    [
+     12.8,
+     78.8
+    ],
+    [
+     11.5,
+     76.9
+    ]
+   ],
+   "lat": 14.5,
+   "lng": 79.2
+  },
+  {
+   "id": "aravalli",
+   "name": "Aravalli",
+   "kind": "range",
+   "aliases": [
+    "Aravallis",
+    "Aravali"
+   ],
+   "wiki": "Aravalli Range",
+   "line": [
+    [
+     28.5,
+     77.2
+    ],
+    [
+     27.3,
+     76.2
+    ],
+    [
+     25.9,
+     74.6
+    ],
+    [
+     24.6,
+     72.7
+    ],
+    [
+     24.2,
+     72.4
+    ]
+   ],
+   "lat": 25.9,
+   "lng": 74.6
+  },
+  {
+   "id": "vindhya",
+   "name": "Vindhya",
+   "kind": "range",
+   "aliases": [
+    "Vindhyas",
+    "Vindhyan"
+   ],
+   "wiki": "Vindhya Range",
+   "line": [
+    [
+     23,
+     74
+    ],
+    [
+     23.6,
+     76.5
+    ],
+    [
+     24,
+     79
+    ],
+    [
+     24.8,
+     81.5
+    ],
+    [
+     24.9,
+     83
+    ]
+   ],
+   "lat": 24,
+   "lng": 79
+  },
+  {
+   "id": "satpura",
+   "name": "Satpura",
+   "kind": "range",
+   "aliases": [
+    "Satpuras"
+   ],
+   "wiki": "Satpura Range",
+   "line": [
+    [
+     21.6,
+     74.5
+    ],
+    [
+     21.8,
+     76.5
+    ],
+    [
+     22.3,
+     78
+    ],
+    [
+     22.5,
+     80.5
+    ],
+    [
+     22.6,
+     81.7
+    ]
+   ],
+   "lat": 22.3,
+   "lng": 78
+  },
+  {
+   "id": "siwalik",
+   "name": "Siwalik",
+   "kind": "range",
+   "aliases": [
+    "Shivalik",
+    "Siwaliks",
+    "Shivaliks"
+   ],
+   "wiki": "Sivalik Hills",
+   "line": [
+    [
+     32.5,
+     75.5
+    ],
+    [
+     30.9,
+     77
+    ],
+    [
+     30,
+     78.5
+    ],
+    [
+     28.8,
+     80.5
+    ]
+   ],
+   "lat": 30,
+   "lng": 78.5
+  },
+  {
+   "id": "pir-panjal",
+   "name": "Pir Panjal",
+   "kind": "range",
+   "wiki": "Pir Panjal Range",
+   "line": [
+    [
+     33.8,
+     74.5
+    ],
+    [
+     33,
+     75.5
+    ],
+    [
+     32.4,
+     76.8
+    ]
+   ],
+   "lat": 33,
+   "lng": 75.5
+  },
+  {
+   "id": "zanskar",
+   "name": "Zanskar",
+   "kind": "range",
+   "wiki": "Zanskar Range",
+   "line": [
+    [
+     34,
+     76.5
+    ],
+    [
+     33,
+     77.5
+    ],
+    [
+     32,
+     78.5
+    ]
+   ],
+   "lat": 33,
+   "lng": 77.5
+  },
+  {
+   "id": "purvanchal",
+   "name": "Purvanchal",
+   "kind": "range",
+   "aliases": [
+    "Patkai",
+    "Naga Hills",
+    "Mizo Hills"
+   ],
+   "wiki": "Purvanchal Range",
+   "line": [
+    [
+     27.3,
+     96
+    ],
+    [
+     26,
+     94.5
+    ],
+    [
+     24.5,
+     93.8
+    ],
+    [
+     23,
+     92.8
+    ]
+   ],
+   "lat": 24.5,
+   "lng": 93.8
+  },
+  {
+   "id": "nilgiri-hills",
+   "name": "Nilgiri Hills",
+   "kind": "range",
+   "aliases": [
+    "Nilgiris",
+    "Nilgiri"
+   ],
+   "wiki": "Nilgiri Mountains",
+   "ci": true,
+   "lat": 11.4,
+   "lng": 76.7
+  },
+  {
+   "id": "cardamom-hills",
+   "name": "Cardamom Hills",
+   "kind": "range",
+   "wiki": "Cardamom Hills",
+   "lat": 9.75,
+   "lng": 77.15
+  },
+  {
+   "id": "garo-khasi-jaintia-hills",
+   "name": "Garo Khasi Jaintia Hills",
+   "kind": "range",
+   "aliases": [
+    "Khasi Hills",
+    "Garo Hills",
+    "Jaintia Hills"
+   ],
+   "wiki": "Khasi Hills",
+   "lat": 25.5,
+   "lng": 91.5
+  },
+  {
+   "id": "mount-everest",
+   "name": "Mount Everest",
+   "kind": "peak",
+   "aliases": [
+    "Everest"
+   ],
+   "wiki": "Mount Everest",
+   "lat": 27.988,
+   "lng": 86.925
+  },
+  {
+   "id": "k2",
+   "name": "K2",
+   "kind": "peak",
+   "aliases": [
+    "Godwin-Austen"
+   ],
+   "wiki": "K2",
+   "lat": 35.88,
+   "lng": 76.51
+  },
+  {
+   "id": "kangchenjunga",
+   "name": "Kangchenjunga",
+   "kind": "peak",
+   "aliases": [
+    "Kanchenjunga"
+   ],
+   "wiki": "Kangchenjunga",
+   "lat": 27.7,
+   "lng": 88.15
+  },
+  {
+   "id": "nanda-devi",
+   "name": "Nanda Devi",
+   "kind": "peak",
+   "aliases": [
+    "Nanda Devi peak"
+   ],
+   "wiki": "Nanda Devi",
+   "lat": 30.38,
+   "lng": 79.97
+  },
+  {
+   "id": "anaimudi",
+   "name": "Anaimudi",
+   "kind": "peak",
+   "wiki": "Anamudi",
+   "lat": 10.17,
+   "lng": 77.06
+  },
+  {
+   "id": "doddabetta",
+   "name": "Doddabetta",
+   "kind": "peak",
+   "wiki": "Doddabetta",
+   "lat": 11.4,
+   "lng": 76.74
+  },
+  {
+   "id": "guru-shikhar",
+   "name": "Guru Shikhar",
+   "kind": "peak",
+   "aliases": [
+    "Mount Abu"
+   ],
+   "wiki": "Mount Abu",
+   "lat": 24.65,
+   "lng": 72.78
+  },
+  {
+   "id": "deccan-plateau",
+   "name": "Deccan Plateau",
+   "kind": "plateau",
+   "aliases": [
+    "Deccan"
+   ],
+   "wiki": "Deccan Plateau",
+   "lat": 17,
+   "lng": 77
+  },
+  {
+   "id": "deccan-traps",
+   "name": "Deccan Traps",
+   "kind": "plateau",
+   "wiki": "Deccan Traps",
+   "lat": 19,
+   "lng": 75
+  },
+  {
+   "id": "chota-nagpur-plateau",
+   "name": "Chota Nagpur Plateau",
+   "kind": "plateau",
+   "aliases": [
+    "Chota Nagpur",
+    "Chhota Nagpur"
+   ],
+   "wiki": "Chota Nagpur Plateau",
+   "lat": 23.5,
+   "lng": 85
+  },
+  {
+   "id": "malwa-plateau",
+   "name": "Malwa Plateau",
+   "kind": "plateau",
+   "aliases": [
+    "Malwa"
+   ],
+   "wiki": "Malwa",
+   "lat": 23.5,
+   "lng": 76
+  },
+  {
+   "id": "shillong-plateau",
+   "name": "Shillong Plateau",
+   "kind": "plateau",
+   "aliases": [
+    "Meghalaya Plateau"
+   ],
+   "wiki": "Shillong Plateau",
+   "lat": 25.5,
+   "lng": 91.6
+  },
+  {
+   "id": "bundelkhand",
+   "name": "Bundelkhand",
+   "kind": "plateau",
+   "wiki": "Bundelkhand",
+   "lat": 25,
+   "lng": 79.5
+  },
+  {
+   "id": "tibetan-plateau",
+   "name": "Tibetan Plateau",
+   "kind": "plateau",
+   "aliases": [
+    "Tibet"
+   ],
+   "wiki": "Tibetan Plateau",
+   "lat": 32,
+   "lng": 88
+  },
+  {
+   "id": "ladakh",
+   "name": "Ladakh",
+   "kind": "plateau",
+   "wiki": "Ladakh",
+   "lat": 34.2,
+   "lng": 77.6
+  },
+  {
+   "id": "indo-gangetic-plain",
+   "name": "Indo-Gangetic Plain",
+   "kind": "region",
+   "aliases": [
+    "Northern Plains",
+    "Gangetic plains",
+    "Ganga plains",
+    "Indo-Gangetic plains"
+   ],
+   "wiki": "Indo-Gangetic Plain",
+   "lat": 26.5,
+   "lng": 81
+  },
+  {
+   "id": "rann-of-kachchh",
+   "name": "Rann of Kachchh",
+   "kind": "region",
+   "aliases": [
+    "Rann of Kutch",
+    "Kachchh",
+    "Kutch",
+    "Great Rann"
+   ],
+   "wiki": "Rann of Kutch",
+   "lat": 23.9,
+   "lng": 70
+  },
+  {
+   "id": "sundarbans",
+   "name": "Sundarbans",
+   "kind": "region",
+   "aliases": [
+    "Sunderbans"
+   ],
+   "wiki": "Sundarbans",
+   "lat": 21.95,
+   "lng": 88.9
+  },
+  {
+   "id": "malabar-coast",
+   "name": "Malabar Coast",
+   "kind": "region",
+   "aliases": [
+    "Malabar"
+   ],
+   "wiki": "Malabar Coast",
+   "lat": 11,
+   "lng": 75.8
+  },
+  {
+   "id": "coromandel-coast",
+   "name": "Coromandel Coast",
+   "kind": "region",
+   "aliases": [
+    "Coromandel"
+   ],
+   "wiki": "Coromandel Coast",
+   "lat": 12,
+   "lng": 79.9
+  },
+  {
+   "id": "konkan",
+   "name": "Konkan",
+   "kind": "region",
+   "aliases": [
+    "Konkan coast"
+   ],
+   "wiki": "Konkan",
+   "lat": 17.5,
+   "lng": 73.3
+  },
+  {
+   "id": "kashmir-valley",
+   "name": "Kashmir Valley",
+   "kind": "region",
+   "aliases": [
+    "Vale of Kashmir"
+   ],
+   "wiki": "Kashmir Valley",
+   "lat": 34,
+   "lng": 74.8
+  },
+  {
+   "id": "majuli",
+   "name": "Majuli",
+   "kind": "region",
+   "wiki": "Majuli",
+   "lat": 26.95,
+   "lng": 94.17
+  },
+  {
+   "id": "siachen",
+   "name": "Siachen",
+   "kind": "region",
+   "aliases": [
+    "Siachen Glacier"
+   ],
+   "wiki": "Siachen Glacier",
+   "lat": 35.4,
+   "lng": 77.1
+  },
+  {
+   "id": "gangotri-glacier",
+   "name": "Gangotri Glacier",
+   "kind": "region",
+   "aliases": [
+    "Gangotri"
+   ],
+   "wiki": "Gangotri Glacier",
+   "lat": 30.93,
+   "lng": 79.08
+  },
+  {
+   "id": "great-rift-valley",
+   "name": "Great Rift Valley",
+   "kind": "region",
+   "aliases": [
+    "East African Rift"
+   ],
+   "wiki": "Great Rift Valley",
+   "lat": 0,
+   "lng": 36.5
+  },
+  {
+   "id": "horn-of-africa",
+   "name": "Horn of Africa",
+   "kind": "region",
+   "wiki": "Horn of Africa",
+   "lat": 8,
+   "lng": 46
+  },
+  {
+   "id": "sahel",
+   "name": "Sahel",
+   "kind": "region",
+   "wiki": "Sahel",
+   "lat": 14,
+   "lng": 5
+  },
+  {
+   "id": "amazon-rainforest",
+   "name": "Amazon rainforest",
+   "kind": "region",
+   "aliases": [
+    "Amazon basin",
+    "Amazonia"
+   ],
+   "wiki": "Amazon rainforest",
+   "lat": -3.5,
+   "lng": -62
+  },
+  {
+   "id": "congo-basin",
+   "name": "Congo Basin",
+   "kind": "region",
+   "wiki": "Congo Basin",
+   "lat": -1,
+   "lng": 22
+  },
+  {
+   "id": "great-barrier-reef",
+   "name": "Great Barrier Reef",
+   "kind": "region",
+   "wiki": "Great Barrier Reef",
+   "lat": -18.3,
+   "lng": 147.7
+  },
+  {
+   "id": "arctic",
+   "name": "Arctic",
+   "kind": "region",
+   "wiki": "Arctic",
+   "lat": 80,
+   "lng": 0
+  },
+  {
+   "id": "antarctica",
+   "name": "Antarctica",
+   "kind": "region",
+   "wiki": "Antarctica",
+   "lat": -80,
+   "lng": 0
+  },
+  {
+   "id": "greenland",
+   "name": "Greenland",
+   "kind": "region",
+   "wiki": "Greenland",
+   "lat": 72,
+   "lng": -40
+  },
+  {
+   "id": "thar-desert",
+   "name": "Thar Desert",
+   "kind": "desert",
+   "aliases": [
+    "Thar",
+    "Great Indian Desert"
+   ],
+   "wiki": "Thar Desert",
+   "lat": 27,
+   "lng": 71
+  },
+  {
+   "id": "sahara",
+   "name": "Sahara",
+   "kind": "desert",
+   "wiki": "Sahara",
+   "lat": 23,
+   "lng": 13
+  },
+  {
+   "id": "gobi",
+   "name": "Gobi",
+   "kind": "desert",
+   "wiki": "Gobi Desert",
+   "lat": 42.5,
+   "lng": 103
+  },
+  {
+   "id": "atacama",
+   "name": "Atacama",
+   "kind": "desert",
+   "wiki": "Atacama Desert",
+   "lat": -24,
+   "lng": -69.5
+  },
+  {
+   "id": "kalahari",
+   "name": "Kalahari",
+   "kind": "desert",
+   "wiki": "Kalahari Desert",
+   "lat": -23,
+   "lng": 22
+  },
+  {
+   "id": "zoji-la",
+   "name": "Zoji La",
+   "kind": "pass",
+   "aliases": [
+    "Zojila"
+   ],
+   "wiki": "Zoji La",
+   "lat": 34.28,
+   "lng": 75.48
+  },
+  {
+   "id": "khardung-la",
+   "name": "Khardung La",
+   "kind": "pass",
+   "wiki": "Khardung La",
+   "lat": 34.28,
+   "lng": 77.6
+  },
+  {
+   "id": "banihal-pass",
+   "name": "Banihal Pass",
+   "kind": "pass",
+   "aliases": [
+    "Banihal",
+    "Jawahar Tunnel"
+   ],
+   "wiki": "Banihal Pass",
+   "lat": 33.43,
+   "lng": 75.19
+  },
+  {
+   "id": "rohtang-pass",
+   "name": "Rohtang Pass",
+   "kind": "pass",
+   "aliases": [
+    "Rohtang",
+    "Atal Tunnel"
+   ],
+   "wiki": "Rohtang Pass",
+   "lat": 32.37,
+   "lng": 77.25
+  },
+  {
+   "id": "bara-lacha-la",
+   "name": "Bara-lacha La",
+   "kind": "pass",
+   "aliases": [
+    "Baralacha La"
+   ],
+   "wiki": "Bara-lacha la",
+   "lat": 32.76,
+   "lng": 77.42
+  },
+  {
+   "id": "shipki-la",
+   "name": "Shipki La",
+   "kind": "pass",
+   "wiki": "Shipki La",
+   "lat": 31.82,
+   "lng": 78.75
+  },
+  {
+   "id": "lipulekh",
+   "name": "Lipulekh",
+   "kind": "pass",
+   "aliases": [
+    "Lipulekh Pass"
+   ],
+   "wiki": "Lipulekh Pass",
+   "lat": 30.23,
+   "lng": 81.03
+  },
+  {
+   "id": "mana-pass",
+   "name": "Mana Pass",
+   "kind": "pass",
+   "wiki": "Mana Pass",
+   "lat": 31.07,
+   "lng": 79.42
+  },
+  {
+   "id": "nathu-la",
+   "name": "Nathu La",
+   "kind": "pass",
+   "aliases": [
+    "Nathula"
+   ],
+   "wiki": "Nathu La",
+   "lat": 27.39,
+   "lng": 88.83
+  },
+  {
+   "id": "jelep-la",
+   "name": "Jelep La",
+   "kind": "pass",
+   "wiki": "Jelep La",
+   "lat": 27.37,
+   "lng": 88.87
+  },
+  {
+   "id": "bomdi-la",
+   "name": "Bomdi La",
+   "kind": "pass",
+   "aliases": [
+    "Bomdila"
+   ],
+   "wiki": "Bomdila",
+   "lat": 27.26,
+   "lng": 92.4
+  },
+  {
+   "id": "sela-pass",
+   "name": "Sela Pass",
+   "kind": "pass",
+   "aliases": [
+    "Se La"
+   ],
+   "wiki": "Sela Pass",
+   "lat": 27.5,
+   "lng": 92.1
+  },
+  {
+   "id": "karakoram-pass",
+   "name": "Karakoram Pass",
+   "kind": "pass",
+   "wiki": "Karakoram Pass",
+   "lat": 35.51,
+   "lng": 77.82
+  },
+  {
+   "id": "diphu-pass",
+   "name": "Diphu Pass",
+   "kind": "pass",
+   "wiki": "Diphu Pass",
+   "lat": 28.17,
+   "lng": 97.35
+  },
+  {
+   "id": "palghat-gap",
+   "name": "Palghat Gap",
+   "kind": "pass",
+   "aliases": [
+    "Palakkad Gap"
+   ],
+   "wiki": "Palakkad Gap",
+   "lat": 10.75,
+   "lng": 76.65
+  },
+  {
+   "id": "thal-ghat",
+   "name": "Thal Ghat",
+   "kind": "pass",
+   "aliases": [
+    "Kasara Ghat"
+   ],
+   "wiki": "Kasara Ghat",
+   "lat": 19.68,
+   "lng": 73.53
+  },
+  {
+   "id": "bhor-ghat",
+   "name": "Bhor Ghat",
+   "kind": "pass",
+   "wiki": "Bhor Ghat",
+   "lat": 18.78,
+   "lng": 73.37
+  },
+  {
+   "id": "wular-lake",
+   "name": "Wular Lake",
+   "kind": "lake",
+   "aliases": [
+    "Wular"
+   ],
+   "wiki": "Wular Lake",
+   "lat": 34.35,
+   "lng": 74.6
+  },
+  {
+   "id": "dal-lake",
+   "name": "Dal Lake",
+   "kind": "lake",
+   "wiki": "Dal Lake",
+   "lat": 34.11,
+   "lng": 74.87
+  },
+  {
+   "id": "pangong-tso",
+   "name": "Pangong Tso",
+   "kind": "lake",
+   "aliases": [
+    "Pangong"
+   ],
+   "wiki": "Pangong Tso",
+   "lat": 33.75,
+   "lng": 78.66
+  },
+  {
+   "id": "tso-moriri",
+   "name": "Tso Moriri",
+   "kind": "lake",
+   "wiki": "Tso Moriri",
+   "lat": 32.9,
+   "lng": 78.3
+  },
+  {
+   "id": "sambhar-lake",
+   "name": "Sambhar Lake",
+   "kind": "lake",
+   "aliases": [
+    "Sambhar"
+   ],
+   "wiki": "Sambhar Salt Lake",
+   "lat": 26.95,
+   "lng": 75.1
+  },
+  {
+   "id": "loktak-lake",
+   "name": "Loktak Lake",
+   "kind": "lake",
+   "aliases": [
+    "Loktak"
+   ],
+   "wiki": "Loktak Lake",
+   "lat": 24.55,
+   "lng": 93.8
+  },
+  {
+   "id": "chilika-lake",
+   "name": "Chilika Lake",
+   "kind": "lake",
+   "aliases": [
+    "Chilika",
+    "Chilka"
+   ],
+   "wiki": "Chilika Lake",
+   "lat": 19.7,
+   "lng": 85.35
+  },
+  {
+   "id": "pulicat-lake",
+   "name": "Pulicat Lake",
+   "kind": "lake",
+   "aliases": [
+    "Pulicat"
+   ],
+   "wiki": "Pulicat Lake",
+   "lat": 13.6,
+   "lng": 80.2
+  },
+  {
+   "id": "kolleru-lake",
+   "name": "Kolleru Lake",
+   "kind": "lake",
+   "aliases": [
+    "Kolleru"
+   ],
+   "wiki": "Kolleru Lake",
+   "lat": 16.65,
+   "lng": 81.2
+  },
+  {
+   "id": "vembanad-lake",
+   "name": "Vembanad Lake",
+   "kind": "lake",
+   "aliases": [
+    "Vembanad"
+   ],
+   "wiki": "Vembanad",
+   "lat": 9.6,
+   "lng": 76.4
+  },
+  {
+   "id": "lonar-lake",
+   "name": "Lonar Lake",
+   "kind": "lake",
+   "aliases": [
+    "Lonar"
+   ],
+   "wiki": "Lonar crater lake",
+   "lat": 19.98,
+   "lng": 76.51
+  },
+  {
+   "id": "dead-sea",
+   "name": "Dead Sea",
+   "kind": "lake",
+   "wiki": "Dead Sea",
+   "lat": 31.5,
+   "lng": 35.5
+  },
+  {
+   "id": "aral-sea",
+   "name": "Aral Sea",
+   "kind": "lake",
+   "wiki": "Aral Sea",
+   "lat": 45,
+   "lng": 60
+  },
+  {
+   "id": "lake-victoria",
+   "name": "Lake Victoria",
+   "kind": "lake",
+   "wiki": "Lake Victoria",
+   "lat": -1,
+   "lng": 33
+  },
+  {
+   "id": "keoladeo-national-park",
+   "name": "Keoladeo National Park",
+   "kind": "wetland",
+   "aliases": [
+    "Keoladeo",
+    "Bharatpur bird sanctuary"
+   ],
+   "wiki": "Keoladeo National Park",
+   "lat": 27.17,
+   "lng": 77.52
+  },
+  {
+   "id": "harike-wetland",
+   "name": "Harike Wetland",
+   "kind": "wetland",
+   "aliases": [
+    "Harike"
+   ],
+   "wiki": "Harike Wetland",
+   "lat": 31.17,
+   "lng": 75.2
+  },
+  {
+   "id": "ashtamudi-lake",
+   "name": "Ashtamudi Lake",
+   "kind": "wetland",
+   "aliases": [
+    "Ashtamudi"
+   ],
+   "wiki": "Ashtamudi Lake",
+   "lat": 8.98,
+   "lng": 76.6
+  },
+  {
+   "id": "point-calimere",
+   "name": "Point Calimere",
+   "kind": "wetland",
+   "wiki": "Point Calimere Wildlife and Bird Sanctuary",
+   "lat": 10.3,
+   "lng": 79.85
+  },
+  {
+   "id": "bhitarkanika",
+   "name": "Bhitarkanika",
+   "kind": "wetland",
+   "wiki": "Bhitarkanika National Park",
+   "lat": 20.7,
+   "lng": 86.9
+  },
+  {
+   "id": "east-kolkata-wetlands",
+   "name": "East Kolkata Wetlands",
+   "kind": "wetland",
+   "wiki": "East Kolkata Wetlands",
+   "lat": 22.55,
+   "lng": 88.45
+  },
+  {
+   "id": "deepor-beel",
+   "name": "Deepor Beel",
+   "kind": "wetland",
+   "wiki": "Deepor Beel",
+   "lat": 26.12,
+   "lng": 91.65
+  },
+  {
+   "id": "rudrasagar-lake",
+   "name": "Rudrasagar Lake",
+   "kind": "wetland",
+   "aliases": [
+    "Rudrasagar"
+   ],
+   "wiki": "Rudrasagar Lake",
+   "lat": 23.5,
+   "lng": 91.32
+  },
+  {
+   "id": "nal-sarovar",
+   "name": "Nal Sarovar",
+   "kind": "wetland",
+   "wiki": "Nal Sarovar Bird Sanctuary",
+   "lat": 22.8,
+   "lng": 72.04
+  },
+  {
+   "id": "kaziranga",
+   "name": "Kaziranga",
+   "kind": "park",
+   "aliases": [
+    "Kaziranga National Park"
+   ],
+   "wiki": "Kaziranga National Park",
+   "lat": 26.58,
+   "lng": 93.17
+  },
+  {
+   "id": "jim-corbett",
+   "name": "Jim Corbett",
+   "kind": "park",
+   "aliases": [
+    "Corbett National Park",
+    "Jim Corbett National Park"
+   ],
+   "wiki": "Jim Corbett National Park",
+   "lat": 29.53,
+   "lng": 78.77
+  },
+  {
+   "id": "gir",
+   "name": "Gir",
+   "kind": "park",
+   "aliases": [
+    "Gir National Park",
+    "Gir forest",
+    "Gir Forest"
+   ],
+   "wiki": "Gir National Park",
+   "lat": 21.13,
+   "lng": 70.8
+  },
+  {
+   "id": "kuno",
+   "name": "Kuno",
+   "kind": "park",
+   "aliases": [
+    "Kuno National Park",
+    "Kuno-Palpur"
+   ],
+   "wiki": "Kuno National Park",
+   "lat": 25.65,
+   "lng": 77.35
+  },
+  {
+   "id": "ranthambore",
+   "name": "Ranthambore",
+   "kind": "park",
+   "aliases": [
+    "Ranthambhore"
+   ],
+   "wiki": "Ranthambore National Park",
+   "lat": 26.02,
+   "lng": 76.5
+  },
+  {
+   "id": "periyar",
+   "name": "Periyar",
+   "kind": "park",
+   "aliases": [
+    "Periyar Tiger Reserve"
+   ],
+   "wiki": "Periyar National Park",
+   "lat": 9.47,
+   "lng": 77.15
+  },
+  {
+   "id": "silent-valley",
+   "name": "Silent Valley",
+   "kind": "park",
+   "aliases": [
+    "Silent Valley National Park"
+   ],
+   "wiki": "Silent Valley National Park",
+   "lat": 11.08,
+   "lng": 76.45
+  },
+  {
+   "id": "keibul-lamjao",
+   "name": "Keibul Lamjao",
+   "kind": "park",
+   "aliases": [
+    "Keibul Lamjao National Park"
+   ],
+   "wiki": "Keibul Lamjao National Park",
+   "lat": 24.5,
+   "lng": 93.82
+  },
+  {
+   "id": "hemis-national-park",
+   "name": "Hemis National Park",
+   "kind": "park",
+   "aliases": [
+    "Hemis"
+   ],
+   "wiki": "Hemis National Park",
+   "lat": 33.9,
+   "lng": 77.3
+  },
+  {
+   "id": "great-himalayan-national-park",
+   "name": "Great Himalayan National Park",
+   "kind": "park",
+   "wiki": "Great Himalayan National Park",
+   "lat": 31.75,
+   "lng": 77.5
+  },
+  {
+   "id": "bandipur",
+   "name": "Bandipur",
+   "kind": "park",
+   "aliases": [
+    "Bandipur National Park"
+   ],
+   "wiki": "Bandipur National Park",
+   "lat": 11.67,
+   "lng": 76.63
+  },
+  {
+   "id": "nagarhole",
+   "name": "Nagarhole",
+   "kind": "park",
+   "aliases": [
+    "Nagarhole National Park"
+   ],
+   "wiki": "Nagarhole National Park",
+   "lat": 12.05,
+   "lng": 76.15
+  },
+  {
+   "id": "kanha",
+   "name": "Kanha",
+   "kind": "park",
+   "aliases": [
+    "Kanha National Park"
+   ],
+   "wiki": "Kanha Tiger Reserve",
+   "lat": 22.33,
+   "lng": 80.6
+  },
+  {
+   "id": "bandhavgarh",
+   "name": "Bandhavgarh",
+   "kind": "park",
+   "wiki": "Bandhavgarh National Park",
+   "lat": 23.7,
+   "lng": 81
+  },
+  {
+   "id": "manas",
+   "name": "Manas",
+   "kind": "park",
+   "aliases": [
+    "Manas National Park"
+   ],
+   "wiki": "Manas National Park",
+   "lat": 26.72,
+   "lng": 90.95
+  },
+  {
+   "id": "desert-national-park",
+   "name": "Desert National Park",
+   "kind": "park",
+   "wiki": "Desert National Park",
+   "lat": 26.4,
+   "lng": 70.5
+  },
+  {
+   "id": "valley-of-flowers",
+   "name": "Valley of Flowers",
+   "kind": "park",
+   "wiki": "Valley of Flowers National Park",
+   "lat": 30.73,
+   "lng": 79.6
+  },
+  {
+   "id": "nanda-devi-national-park",
+   "name": "Nanda Devi National Park",
+   "kind": "park",
+   "aliases": [
+    "Nanda Devi Biosphere Reserve"
+   ],
+   "wiki": "Nanda Devi National Park",
+   "lat": 30.4,
+   "lng": 79.85
+  },
+  {
+   "id": "simlipal",
+   "name": "Simlipal",
+   "kind": "park",
+   "aliases": [
+    "Similipal"
+   ],
+   "wiki": "Similipal National Park",
+   "lat": 21.85,
+   "lng": 86.33
+  },
+  {
+   "id": "namdapha",
+   "name": "Namdapha",
+   "kind": "park",
+   "wiki": "Namdapha National Park",
+   "lat": 27.5,
+   "lng": 96.4
+  },
+  {
+   "id": "sariska",
+   "name": "Sariska",
+   "kind": "park",
+   "wiki": "Sariska Tiger Reserve",
+   "lat": 27.33,
+   "lng": 76.43
+  },
+  {
+   "id": "dachigam",
+   "name": "Dachigam",
+   "kind": "park",
+   "wiki": "Dachigam National Park",
+   "lat": 34.13,
+   "lng": 75.05
+  },
+  {
+   "id": "panna",
+   "name": "Panna",
+   "kind": "park",
+   "aliases": [
+    "Panna Tiger Reserve"
+   ],
+   "wiki": "Panna National Park",
+   "lat": 24.72,
+   "lng": 80
+  },
+  {
+   "id": "pench",
+   "name": "Pench",
+   "kind": "park",
+   "aliases": [
+    "Pench Tiger Reserve"
+   ],
+   "wiki": "Pench National Park",
+   "lat": 21.7,
+   "lng": 79.3
+  },
+  {
+   "id": "tadoba",
+   "name": "Tadoba",
+   "kind": "park",
+   "aliases": [
+    "Tadoba-Andhari"
+   ],
+   "wiki": "Tadoba Andhari Tiger Reserve",
+   "lat": 20.25,
+   "lng": 79.35
+  },
+  {
+   "id": "eravikulam",
+   "name": "Eravikulam",
+   "kind": "park",
+   "wiki": "Eravikulam National Park",
+   "lat": 10.17,
+   "lng": 77.08
+  },
+  {
+   "id": "dudhwa",
+   "name": "Dudhwa",
+   "kind": "park",
+   "wiki": "Dudhwa National Park",
+   "lat": 28.5,
+   "lng": 80.65
+  },
+  {
+   "id": "valmiki",
+   "name": "Valmiki",
+   "kind": "park",
+   "aliases": [
+    "Valmiki Tiger Reserve"
+   ],
+   "wiki": "Valmiki National Park",
+   "lat": 27.35,
+   "lng": 84.1
+  },
+  {
+   "id": "nameri",
+   "name": "Nameri",
+   "kind": "park",
+   "wiki": "Nameri National Park",
+   "lat": 26.95,
+   "lng": 92.85
+  },
+  {
+   "id": "gulf-of-mannar-marine-national-park",
+   "name": "Gulf of Mannar Marine National Park",
+   "kind": "park",
+   "aliases": [
+    "Gulf of Mannar Biosphere Reserve"
+   ],
+   "wiki": "Gulf of Mannar Marine National Park",
+   "lat": 9.15,
+   "lng": 79.1
+  },
+  {
+   "id": "nilgiri-biosphere-reserve",
+   "name": "Nilgiri Biosphere Reserve",
+   "kind": "park",
+   "wiki": "Nilgiri Biosphere Reserve",
+   "lat": 11.5,
+   "lng": 76.5
+  },
+  {
+   "id": "kudremukh",
+   "name": "Kudremukh",
+   "kind": "park",
+   "wiki": "Kudremukh National Park",
+   "lat": 13.2,
+   "lng": 75.25
+  },
+  {
+   "id": "mudumalai",
+   "name": "Mudumalai",
+   "kind": "park",
+   "wiki": "Mudumalai National Park",
+   "lat": 11.6,
+   "lng": 76.55
+  },
+  {
+   "id": "andaman-islands",
+   "name": "Andaman Islands",
+   "kind": "island",
+   "aliases": [
+    "Andaman",
+    "Andamans",
+    "Andaman and Nicobar"
+   ],
+   "wiki": "Andaman Islands",
+   "lat": 12,
+   "lng": 92.8
+  },
+  {
+   "id": "nicobar-islands",
+   "name": "Nicobar Islands",
+   "kind": "island",
+   "aliases": [
+    "Nicobar"
+   ],
+   "wiki": "Nicobar Islands",
+   "lat": 8,
+   "lng": 93.5
+  },
+  {
+   "id": "great-nicobar",
+   "name": "Great Nicobar",
+   "kind": "island",
+   "aliases": [
+    "Great Nicobar Island",
+    "Galathea Bay"
+   ],
+   "wiki": "Great Nicobar",
+   "lat": 7,
+   "lng": 93.8
+  },
+  {
+   "id": "lakshadweep",
+   "name": "Lakshadweep",
+   "kind": "island",
+   "wiki": "Lakshadweep",
+   "lat": 10.57,
+   "lng": 72.64
+  },
+  {
+   "id": "barren-island",
+   "name": "Barren Island",
+   "kind": "island",
+   "wiki": "Barren Island (Andaman Islands)",
+   "lat": 12.28,
+   "lng": 93.86
+  },
+  {
+   "id": "narcondam",
+   "name": "Narcondam",
+   "kind": "island",
+   "wiki": "Narcondam Island",
+   "lat": 13.43,
+   "lng": 94.27
+  },
+  {
+   "id": "sumatra",
+   "name": "Sumatra",
+   "kind": "island",
+   "wiki": "Sumatra",
+   "lat": 0.5,
+   "lng": 101.5
+  },
+  {
+   "id": "sri-lanka",
+   "name": "Sri Lanka",
+   "kind": "island",
+   "wiki": "Sri Lanka",
+   "lat": 7.9,
+   "lng": 80.7
+  },
+  {
+   "id": "diego-garcia",
+   "name": "Diego Garcia",
+   "kind": "island",
+   "wiki": "Diego Garcia",
+   "lat": -7.3,
+   "lng": 72.4
+  },
+  {
+   "id": "maldives",
+   "name": "Maldives",
+   "kind": "island",
+   "wiki": "Maldives",
+   "lat": 3.2,
+   "lng": 73.2
+  },
+  {
+   "id": "madagascar",
+   "name": "Madagascar",
+   "kind": "island",
+   "wiki": "Madagascar",
+   "lat": -19,
+   "lng": 46.7
+  },
+  {
+   "id": "agalega",
+   "name": "Agalega",
+   "kind": "island",
+   "wiki": "Agaléga",
+   "lat": -10.4,
+   "lng": 56.6
+  },
+  {
+   "id": "arabian-sea",
+   "name": "Arabian Sea",
+   "kind": "sea",
+   "wiki": "Arabian Sea",
+   "lat": 15,
+   "lng": 65
+  },
+  {
+   "id": "bay-of-bengal",
+   "name": "Bay of Bengal",
+   "kind": "sea",
+   "wiki": "Bay of Bengal",
+   "lat": 15,
+   "lng": 88
+  },
+  {
+   "id": "indian-ocean",
+   "name": "Indian Ocean",
+   "kind": "sea",
+   "wiki": "Indian Ocean",
+   "lat": -10,
+   "lng": 75
+  },
+  {
+   "id": "pacific-ocean",
+   "name": "Pacific Ocean",
+   "kind": "sea",
+   "aliases": [
+    "Pacific"
+   ],
+   "wiki": "Pacific Ocean",
+   "lat": 0,
+   "lng": -160
+  },
+  {
+   "id": "atlantic-ocean",
+   "name": "Atlantic Ocean",
+   "kind": "sea",
+   "aliases": [
+    "Atlantic",
+    "North Atlantic"
+   ],
+   "wiki": "Atlantic Ocean",
+   "lat": 25,
+   "lng": -40
+  },
+  {
+   "id": "arctic-ocean",
+   "name": "Arctic Ocean",
+   "kind": "sea",
+   "wiki": "Arctic Ocean",
+   "lat": 85,
+   "lng": 0
+  },
+  {
+   "id": "southern-ocean",
+   "name": "Southern Ocean",
+   "kind": "sea",
+   "wiki": "Southern Ocean",
+   "lat": -60,
+   "lng": 90
+  },
+  {
+   "id": "red-sea",
+   "name": "Red Sea",
+   "kind": "sea",
+   "wiki": "Red Sea",
+   "lat": 20,
+   "lng": 38.5
+  },
+  {
+   "id": "mediterranean-sea",
+   "name": "Mediterranean Sea",
+   "kind": "sea",
+   "aliases": [
+    "Mediterranean"
+   ],
+   "wiki": "Mediterranean Sea",
+   "lat": 35,
+   "lng": 18
+  },
+  {
+   "id": "black-sea",
+   "name": "Black Sea",
+   "kind": "sea",
+   "wiki": "Black Sea",
+   "lat": 43.2,
+   "lng": 34.5
+  },
+  {
+   "id": "caspian-sea",
+   "name": "Caspian Sea",
+   "kind": "sea",
+   "aliases": [
+    "Caspian"
+   ],
+   "wiki": "Caspian Sea",
+   "lat": 41.7,
+   "lng": 50.5
+  },
+  {
+   "id": "south-china-sea",
+   "name": "South China Sea",
+   "kind": "sea",
+   "wiki": "South China Sea",
+   "lat": 12,
+   "lng": 114
+  },
+  {
+   "id": "persian-gulf",
+   "name": "Persian Gulf",
+   "kind": "sea",
+   "wiki": "Persian Gulf",
+   "lat": 26.5,
+   "lng": 52
+  },
+  {
+   "id": "gulf-of-aden",
+   "name": "Gulf of Aden",
+   "kind": "sea",
+   "wiki": "Gulf of Aden",
+   "lat": 12.5,
+   "lng": 48
+  },
+  {
+   "id": "gulf-of-oman",
+   "name": "Gulf of Oman",
+   "kind": "sea",
+   "wiki": "Gulf of Oman",
+   "lat": 24.5,
+   "lng": 58.5
+  },
+  {
+   "id": "andaman-sea",
+   "name": "Andaman Sea",
+   "kind": "sea",
+   "wiki": "Andaman Sea",
+   "lat": 10,
+   "lng": 96
+  },
+  {
+   "id": "gulf-of-kachchh",
+   "name": "Gulf of Kachchh",
+   "kind": "sea",
+   "aliases": [
+    "Gulf of Kutch"
+   ],
+   "wiki": "Gulf of Kutch",
+   "lat": 22.6,
+   "lng": 69.6
+  },
+  {
+   "id": "gulf-of-khambhat",
+   "name": "Gulf of Khambhat",
+   "kind": "sea",
+   "aliases": [
+    "Gulf of Cambay"
+   ],
+   "wiki": "Gulf of Khambhat",
+   "lat": 21.5,
+   "lng": 72.5
+  },
+  {
+   "id": "gulf-of-mannar",
+   "name": "Gulf of Mannar",
+   "kind": "sea",
+   "wiki": "Gulf of Mannar",
+   "lat": 8.7,
+   "lng": 79
+  },
+  {
+   "id": "palk-bay",
+   "name": "Palk Bay",
+   "kind": "sea",
+   "wiki": "Palk Bay",
+   "lat": 9.8,
+   "lng": 79.4
+  },
+  {
+   "id": "gulf-of-mexico",
+   "name": "Gulf of Mexico",
+   "kind": "sea",
+   "wiki": "Gulf of Mexico",
+   "lat": 25,
+   "lng": -90
+  },
+  {
+   "id": "baltic-sea",
+   "name": "Baltic Sea",
+   "kind": "sea",
+   "wiki": "Baltic Sea",
+   "lat": 58,
+   "lng": 20
+  },
+  {
+   "id": "sea-of-azov",
+   "name": "Sea of Azov",
+   "kind": "sea",
+   "wiki": "Sea of Azov",
+   "lat": 46,
+   "lng": 36.5
+  },
+  {
+   "id": "strait-of-hormuz",
+   "name": "Strait of Hormuz",
+   "kind": "strait",
+   "aliases": [
+    "Hormuz"
+   ],
+   "wiki": "Strait of Hormuz",
+   "lat": 26.57,
+   "lng": 56.25
+  },
+  {
+   "id": "strait-of-malacca",
+   "name": "Strait of Malacca",
+   "kind": "strait",
+   "aliases": [
+    "Malacca"
+   ],
+   "wiki": "Strait of Malacca",
+   "lat": 3.5,
+   "lng": 100.5
+  },
+  {
+   "id": "bab-el-mandeb",
+   "name": "Bab-el-Mandeb",
+   "kind": "strait",
+   "aliases": [
+    "Bab el-Mandeb",
+    "Bab al-Mandab"
+   ],
+   "wiki": "Bab-el-Mandeb",
+   "lat": 12.58,
+   "lng": 43.33
+  },
+  {
+   "id": "suez-canal",
+   "name": "Suez Canal",
+   "kind": "strait",
+   "aliases": [
+    "Suez"
+   ],
+   "wiki": "Suez Canal",
+   "lat": 30.5,
+   "lng": 32.35
+  },
+  {
+   "id": "strait-of-gibraltar",
+   "name": "Strait of Gibraltar",
+   "kind": "strait",
+   "aliases": [
+    "Gibraltar"
+   ],
+   "wiki": "Strait of Gibraltar",
+   "lat": 35.95,
+   "lng": -5.6
+  },
+  {
+   "id": "bosphorus",
+   "name": "Bosphorus",
+   "kind": "strait",
+   "aliases": [
+    "Bosporus",
+    "Turkish Straits"
+   ],
+   "wiki": "Bosporus",
+   "lat": 41.1,
+   "lng": 29.05
+  },
+  {
+   "id": "taiwan-strait",
+   "name": "Taiwan Strait",
+   "kind": "strait",
+   "wiki": "Taiwan Strait",
+   "lat": 24.5,
+   "lng": 119.5
+  },
+  {
+   "id": "lombok-strait",
+   "name": "Lombok Strait",
+   "kind": "strait",
+   "wiki": "Lombok Strait",
+   "lat": -8.7,
+   "lng": 115.7
+  },
+  {
+   "id": "sunda-strait",
+   "name": "Sunda Strait",
+   "kind": "strait",
+   "wiki": "Sunda Strait",
+   "lat": -6,
+   "lng": 105.8
+  },
+  {
+   "id": "panama-canal",
+   "name": "Panama Canal",
+   "kind": "strait",
+   "wiki": "Panama Canal",
+   "lat": 9.1,
+   "lng": -79.68
+  },
+  {
+   "id": "palk-strait",
+   "name": "Palk Strait",
+   "kind": "strait",
+   "wiki": "Palk Strait",
+   "lat": 10,
+   "lng": 79.75
+  },
+  {
+   "id": "ten-degree-channel",
+   "name": "Ten Degree Channel",
+   "kind": "strait",
+   "wiki": "Ten Degree Channel",
+   "lat": 10,
+   "lng": 92.6
+  },
+  {
+   "id": "six-degree-channel",
+   "name": "Six Degree Channel",
+   "kind": "strait",
+   "wiki": "Six Degree Channel",
+   "lat": 6,
+   "lng": 94.5
+  },
+  {
+   "id": "nine-degree-channel",
+   "name": "Nine Degree Channel",
+   "kind": "strait",
+   "wiki": "Nine Degree Channel",
+   "lat": 9,
+   "lng": 73
+  },
+  {
+   "id": "kerch-strait",
+   "name": "Kerch Strait",
+   "kind": "strait",
+   "wiki": "Kerch Strait",
+   "lat": 45.3,
+   "lng": 36.5
+  },
+  {
+   "id": "strait-of-dover",
+   "name": "Strait of Dover",
+   "kind": "strait",
+   "aliases": [
+    "Dover Strait"
+   ],
+   "wiki": "Strait of Dover",
+   "lat": 51,
+   "lng": 1.45
+  },
+  {
+   "id": "mumbai-port",
+   "name": "Mumbai Port",
+   "kind": "port",
+   "aliases": [
+    "Mumbai port"
+   ],
+   "wiki": "Mumbai Port Trust",
+   "lat": 18.95,
+   "lng": 72.85
+  },
+  {
+   "id": "jawaharlal-nehru-port",
+   "name": "Jawaharlal Nehru Port",
+   "kind": "port",
+   "aliases": [
+    "JNPT",
+    "Nhava Sheva",
+    "JNPA"
+   ],
+   "wiki": "Jawaharlal Nehru Port",
+   "lat": 18.95,
+   "lng": 72.95
+  },
+  {
+   "id": "deendayal-port",
+   "name": "Deendayal Port",
+   "kind": "port",
+   "aliases": [
+    "Kandla",
+    "Kandla Port",
+    "Deendayal"
+   ],
+   "wiki": "Deendayal Port",
+   "lat": 23.02,
+   "lng": 70.22
+  },
+  {
+   "id": "mundra",
+   "name": "Mundra",
+   "kind": "port",
+   "wiki": "Mundra Port",
+   "lat": 22.74,
+   "lng": 69.7
+  },
+  {
+   "id": "kochi-port",
+   "name": "Kochi Port",
+   "kind": "port",
+   "aliases": [
+    "Cochin Port"
+   ],
+   "wiki": "Cochin Port",
+   "lat": 9.97,
+   "lng": 76.25
+  },
+  {
+   "id": "vizhinjam",
+   "name": "Vizhinjam",
+   "kind": "port",
+   "aliases": [
+    "Vizhinjam port"
+   ],
+   "wiki": "Vizhinjam International Seaport",
+   "lat": 8.38,
+   "lng": 76.99
+  },
+  {
+   "id": "chennai-port",
+   "name": "Chennai Port",
+   "kind": "port",
+   "wiki": "Chennai Port",
+   "lat": 13.1,
+   "lng": 80.3
+  },
+  {
+   "id": "kamarajar-port",
+   "name": "Kamarajar Port",
+   "kind": "port",
+   "aliases": [
+    "Ennore"
+   ],
+   "wiki": "Kamarajar Port",
+   "lat": 13.25,
+   "lng": 80.33
+  },
+  {
+   "id": "v-o-chidambaranar-port",
+   "name": "V.O. Chidambaranar Port",
+   "kind": "port",
+   "aliases": [
+    "Tuticorin",
+    "Thoothukudi"
+   ],
+   "wiki": "V. O. Chidambaranar Port",
+   "lat": 8.75,
+   "lng": 78.2
+  },
+  {
+   "id": "visakhapatnam",
+   "name": "Visakhapatnam",
+   "kind": "port",
+   "aliases": [
+    "Vizag",
+    "Visakhapatnam Port"
+   ],
+   "wiki": "Visakhapatnam Port",
+   "lat": 17.69,
+   "lng": 83.29
+  },
+  {
+   "id": "paradip",
+   "name": "Paradip",
+   "kind": "port",
+   "aliases": [
+    "Paradip Port",
+    "Paradeep"
+   ],
+   "wiki": "Paradip Port",
+   "lat": 20.26,
+   "lng": 86.67
+  },
+  {
+   "id": "haldia",
+   "name": "Haldia",
+   "kind": "port",
+   "wiki": "Haldia Dock Complex",
+   "lat": 22.03,
+   "lng": 88.07
+  },
+  {
+   "id": "kolkata-port",
+   "name": "Kolkata Port",
+   "kind": "port",
+   "aliases": [
+    "Syama Prasad Mookerjee Port"
+   ],
+   "wiki": "Syama Prasad Mookerjee Port",
+   "lat": 22.55,
+   "lng": 88.32
+  },
+  {
+   "id": "mormugao",
+   "name": "Mormugao",
+   "kind": "port",
+   "aliases": [
+    "Mormugao Port"
+   ],
+   "wiki": "Mormugao Port",
+   "lat": 15.41,
+   "lng": 73.8
+  },
+  {
+   "id": "new-mangalore-port",
+   "name": "New Mangalore Port",
+   "kind": "port",
+   "aliases": [
+    "New Mangalore"
+   ],
+   "wiki": "New Mangalore Port",
+   "lat": 12.92,
+   "lng": 74.81
+  },
+  {
+   "id": "vadhavan",
+   "name": "Vadhavan",
+   "kind": "port",
+   "aliases": [
+    "Vadhvan",
+    "Vadhavan Port"
+   ],
+   "wiki": "Vadhavan Port",
+   "lat": 19.94,
+   "lng": 72.68
+  },
+  {
+   "id": "port-blair",
+   "name": "Port Blair",
+   "kind": "port",
+   "aliases": [
+    "Sri Vijaya Puram"
+   ],
+   "wiki": "Port Blair",
+   "lat": 11.67,
+   "lng": 92.74
+  },
+  {
+   "id": "chabahar",
+   "name": "Chabahar",
+   "kind": "port",
+   "aliases": [
+    "Chabahar Port"
+   ],
+   "wiki": "Chabahar Port",
+   "lat": 25.3,
+   "lng": 60.62
+  },
+  {
+   "id": "gwadar",
+   "name": "Gwadar",
+   "kind": "port",
+   "aliases": [
+    "Gwadar Port"
+   ],
+   "wiki": "Gwadar Port",
+   "lat": 25.12,
+   "lng": 62.33
+  },
+  {
+   "id": "hambantota",
+   "name": "Hambantota",
+   "kind": "port",
+   "wiki": "Hambantota International Port",
+   "lat": 6.12,
+   "lng": 81.11
+  },
+  {
+   "id": "sittwe",
+   "name": "Sittwe",
+   "kind": "port",
+   "aliases": [
+    "Sittwe Port"
+   ],
+   "wiki": "Sittwe Port",
+   "lat": 20.14,
+   "lng": 92.9
+  },
+  {
+   "id": "duqm",
+   "name": "Duqm",
+   "kind": "port",
+   "wiki": "Duqm",
+   "lat": 19.67,
+   "lng": 57.7
+  },
+  {
+   "id": "colombo-port",
+   "name": "Colombo Port",
+   "kind": "port",
+   "aliases": [
+    "Colombo"
+   ],
+   "wiki": "Port of Colombo",
+   "lat": 6.95,
+   "lng": 79.85
+  },
+  {
+   "id": "djibouti",
+   "name": "Djibouti",
+   "kind": "port",
+   "aliases": [
+    "Djibouti port"
+   ],
+   "wiki": "Port of Djibouti",
+   "lat": 11.6,
+   "lng": 43.15
+  },
+  {
+   "id": "haifa-port",
+   "name": "Haifa Port",
+   "kind": "port",
+   "aliases": [
+    "Haifa"
+   ],
+   "wiki": "Port of Haifa",
+   "lat": 32.82,
+   "lng": 35
+  },
+  {
+   "id": "kyaukphyu",
+   "name": "Kyaukphyu",
+   "kind": "port",
+   "wiki": "Kyaukphyu",
+   "lat": 19.43,
+   "lng": 93.55
+  },
+  {
+   "id": "bhakra-nangal",
+   "name": "Bhakra Nangal",
+   "kind": "dam",
+   "aliases": [
+    "Bhakra",
+    "Bhakra Dam"
+   ],
+   "wiki": "Bhakra Dam",
+   "lat": 31.41,
+   "lng": 76.43
+  },
+  {
+   "id": "hirakud",
+   "name": "Hirakud",
+   "kind": "dam",
+   "aliases": [
+    "Hirakud Dam"
+   ],
+   "wiki": "Hirakud Dam",
+   "lat": 21.53,
+   "lng": 83.87
+  },
+  {
+   "id": "tehri-dam",
+   "name": "Tehri Dam",
+   "kind": "dam",
+   "aliases": [
+    "Tehri"
+   ],
+   "wiki": "Tehri Dam",
+   "lat": 30.38,
+   "lng": 78.48
+  },
+  {
+   "id": "sardar-sarovar",
+   "name": "Sardar Sarovar",
+   "kind": "dam",
+   "aliases": [
+    "Sardar Sarovar Dam"
+   ],
+   "wiki": "Sardar Sarovar Dam",
+   "lat": 21.83,
+   "lng": 73.75
+  },
+  {
+   "id": "nagarjuna-sagar",
+   "name": "Nagarjuna Sagar",
+   "kind": "dam",
+   "aliases": [
+    "Nagarjuna Sagar Dam"
+   ],
+   "wiki": "Nagarjuna Sagar Dam",
+   "lat": 16.57,
+   "lng": 79.31
+  },
+  {
+   "id": "indira-sagar",
+   "name": "Indira Sagar",
+   "kind": "dam",
+   "aliases": [
+    "Indira Sagar Dam"
+   ],
+   "wiki": "Indira Sagar Dam",
+   "lat": 22.28,
+   "lng": 76.47
+  },
+  {
+   "id": "mettur-dam",
+   "name": "Mettur Dam",
+   "kind": "dam",
+   "aliases": [
+    "Mettur"
+   ],
+   "wiki": "Mettur Dam",
+   "lat": 11.8,
+   "lng": 77.8
+  },
+  {
+   "id": "farakka-barrage",
+   "name": "Farakka Barrage",
+   "kind": "dam",
+   "aliases": [
+    "Farakka"
+   ],
+   "wiki": "Farakka Barrage",
+   "lat": 24.8,
+   "lng": 87.92
+  },
+  {
+   "id": "mullaperiyar-dam",
+   "name": "Mullaperiyar Dam",
+   "kind": "dam",
+   "aliases": [
+    "Mullaperiyar"
+   ],
+   "wiki": "Mullaperiyar Dam",
+   "lat": 9.53,
+   "lng": 77.14
+  },
+  {
+   "id": "grand-ethiopian-renaissance-dam",
+   "name": "Grand Ethiopian Renaissance Dam",
+   "kind": "dam",
+   "aliases": [
+    "GERD"
+   ],
+   "wiki": "Grand Ethiopian Renaissance Dam",
+   "lat": 11.21,
+   "lng": 35.09
+  },
+  {
+   "id": "three-gorges-dam",
+   "name": "Three Gorges Dam",
+   "kind": "dam",
+   "aliases": [
+    "Three Gorges"
+   ],
+   "wiki": "Three Gorges Dam",
+   "lat": 30.82,
+   "lng": 111
+  },
+  {
+   "id": "sriharikota",
+   "name": "Sriharikota",
+   "kind": "site",
+   "aliases": [
+    "Satish Dhawan Space Centre"
+   ],
+   "wiki": "Satish Dhawan Space Centre",
+   "lat": 13.72,
+   "lng": 80.23
+  },
+  {
+   "id": "thumba",
+   "name": "Thumba",
+   "kind": "site",
+   "aliases": [
+    "Thumba Equatorial Rocket Launching Station"
+   ],
+   "wiki": "Thumba Equatorial Rocket Launching Station",
+   "lat": 8.53,
+   "lng": 76.87
+  },
+  {
+   "id": "kulasekarapattinam",
+   "name": "Kulasekarapattinam",
+   "kind": "site",
+   "wiki": "Kulasekarapattinam Spaceport",
+   "lat": 8.4,
+   "lng": 78.05
+  },
+  {
+   "id": "kudankulam",
+   "name": "Kudankulam",
+   "kind": "site",
+   "aliases": [
+    "Kudankulam Nuclear Power Plant"
+   ],
+   "wiki": "Kudankulam Nuclear Power Plant",
+   "lat": 8.17,
+   "lng": 77.71
+  },
+  {
+   "id": "tarapur",
+   "name": "Tarapur",
+   "kind": "site",
+   "aliases": [
+    "Tarapur Atomic Power Station"
+   ],
+   "wiki": "Tarapur Atomic Power Station",
+   "lat": 19.83,
+   "lng": 72.66
+  },
+  {
+   "id": "kalpakkam",
+   "name": "Kalpakkam",
+   "kind": "site",
+   "wiki": "Madras Atomic Power Station",
+   "lat": 12.55,
+   "lng": 80.17
+  },
+  {
+   "id": "jaitapur",
+   "name": "Jaitapur",
+   "kind": "site",
+   "aliases": [
+    "Jaitapur Nuclear Power Project"
+   ],
+   "wiki": "Jaitapur Nuclear Power Project",
+   "lat": 16.6,
+   "lng": 73.35
+  },
+  {
+   "id": "chernobyl",
+   "name": "Chernobyl",
+   "kind": "site",
+   "wiki": "Chernobyl disaster",
+   "lat": 51.39,
+   "lng": 30.1
+  },
+  {
+   "id": "fukushima",
+   "name": "Fukushima",
+   "kind": "site",
+   "aliases": [
+    "Fukushima Daiichi"
+   ],
+   "wiki": "Fukushima nuclear accident",
+   "lat": 37.42,
+   "lng": 141.03
+  },
+  {
+   "id": "minamata",
+   "name": "Minamata",
+   "kind": "site",
+   "wiki": "Minamata disease",
+   "lat": 32.2,
+   "lng": 130.4
+  },
+  {
+   "id": "bhopal",
+   "name": "Bhopal",
+   "kind": "site",
+   "aliases": [
+    "Bhopal gas tragedy"
+   ],
+   "wiki": "Bhopal disaster",
+   "lat": 23.27,
+   "lng": 77.41
+  },
+  {
+   "id": "iter",
+   "name": "ITER",
+   "kind": "site",
+   "wiki": "ITER",
+   "lat": 43.7,
+   "lng": 5.76
+  },
+  {
+   "id": "cern",
+   "name": "CERN",
+   "kind": "site",
+   "aliases": [
+    "Large Hadron Collider"
+   ],
+   "wiki": "CERN",
+   "lat": 46.23,
+   "lng": 6.05
+  },
+  {
+   "id": "khavda",
+   "name": "Khavda",
+   "kind": "site",
+   "aliases": [
+    "Khavda renewable energy park"
+   ],
+   "wiki": "Khavda Renewable Energy Park",
+   "lat": 23.9,
+   "lng": 69.7
+  },
+  {
+   "id": "bhadla",
+   "name": "Bhadla",
+   "kind": "site",
+   "aliases": [
+    "Bhadla Solar Park"
+   ],
+   "wiki": "Bhadla Solar Park",
+   "lat": 27.53,
+   "lng": 71.92
+  },
+  {
+   "id": "harappa",
+   "name": "Harappa",
+   "kind": "heritage",
+   "wiki": "Harappa",
+   "lat": 30.63,
+   "lng": 72.86
+  },
+  {
+   "id": "mohenjo-daro",
+   "name": "Mohenjo-daro",
+   "kind": "heritage",
+   "aliases": [
+    "Mohenjodaro"
+   ],
+   "wiki": "Mohenjo-daro",
+   "lat": 27.33,
+   "lng": 68.14
+  },
+  {
+   "id": "dholavira",
+   "name": "Dholavira",
+   "kind": "heritage",
+   "wiki": "Dholavira",
+   "lat": 23.89,
+   "lng": 70.21
+  },
+  {
+   "id": "lothal",
+   "name": "Lothal",
+   "kind": "heritage",
+   "wiki": "Lothal",
+   "lat": 22.52,
+   "lng": 72.25
+  },
+  {
+   "id": "kalibangan",
+   "name": "Kalibangan",
+   "kind": "heritage",
+   "wiki": "Kalibangan",
+   "lat": 29.47,
+   "lng": 74.13
+  },
+  {
+   "id": "rakhigarhi",
+   "name": "Rakhigarhi",
+   "kind": "heritage",
+   "wiki": "Rakhigarhi",
+   "lat": 29.29,
+   "lng": 76.11
+  },
+  {
+   "id": "mehrgarh",
+   "name": "Mehrgarh",
+   "kind": "heritage",
+   "wiki": "Mehrgarh",
+   "lat": 29.4,
+   "lng": 67.6
+  },
+  {
+   "id": "bhimbetka",
+   "name": "Bhimbetka",
+   "kind": "heritage",
+   "aliases": [
+    "Bhimbetka rock shelters"
+   ],
+   "wiki": "Bhimbetka rock shelters",
+   "lat": 22.94,
+   "lng": 77.61
+  },
+  {
+   "id": "sanchi",
+   "name": "Sanchi",
+   "kind": "heritage",
+   "aliases": [
+    "Sanchi Stupa"
+   ],
+   "wiki": "Sanchi",
+   "lat": 23.48,
+   "lng": 77.74
+  },
+  {
+   "id": "ajanta",
+   "name": "Ajanta",
+   "kind": "heritage",
+   "aliases": [
+    "Ajanta Caves"
+   ],
+   "wiki": "Ajanta Caves",
+   "lat": 20.55,
+   "lng": 75.7
+  },
+  {
+   "id": "ellora",
+   "name": "Ellora",
+   "kind": "heritage",
+   "aliases": [
+    "Ellora Caves"
+   ],
+   "wiki": "Ellora Caves",
+   "lat": 20.03,
+   "lng": 75.18
+  },
+  {
+   "id": "elephanta",
+   "name": "Elephanta",
+   "kind": "heritage",
+   "aliases": [
+    "Elephanta Caves"
+   ],
+   "wiki": "Elephanta Caves",
+   "lat": 18.96,
+   "lng": 72.93
+  },
+  {
+   "id": "konark",
+   "name": "Konark",
+   "kind": "heritage",
+   "aliases": [
+    "Konark Sun Temple"
+   ],
+   "wiki": "Konark Sun Temple",
+   "lat": 19.89,
+   "lng": 86.09
+  },
+  {
+   "id": "khajuraho",
+   "name": "Khajuraho",
+   "kind": "heritage",
+   "wiki": "Khajuraho Group of Monuments",
+   "lat": 24.85,
+   "lng": 79.93
+  },
+  {
+   "id": "hampi",
+   "name": "Hampi",
+   "kind": "heritage",
+   "wiki": "Hampi",
+   "lat": 15.33,
+   "lng": 76.46
+  },
+  {
+   "id": "mahabalipuram",
+   "name": "Mahabalipuram",
+   "kind": "heritage",
+   "aliases": [
+    "Mamallapuram"
+   ],
+   "wiki": "Group of Monuments at Mahabalipuram",
+   "lat": 12.62,
+   "lng": 80.19
+  },
+  {
+   "id": "bodh-gaya",
+   "name": "Bodh Gaya",
+   "kind": "heritage",
+   "aliases": [
+    "Bodhgaya"
+   ],
+   "wiki": "Bodh Gaya",
+   "lat": 24.7,
+   "lng": 84.99
+  },
+  {
+   "id": "sarnath",
+   "name": "Sarnath",
+   "kind": "heritage",
+   "wiki": "Sarnath",
+   "lat": 25.38,
+   "lng": 83.02
+  },
+  {
+   "id": "nalanda",
+   "name": "Nalanda",
+   "kind": "heritage",
+   "wiki": "Nalanda mahavihara",
+   "lat": 25.14,
+   "lng": 85.44
+  },
+  {
+   "id": "taj-mahal",
+   "name": "Taj Mahal",
+   "kind": "heritage",
+   "wiki": "Taj Mahal",
+   "lat": 27.175,
+   "lng": 78.042
+  },
+  {
+   "id": "qutub-minar",
+   "name": "Qutub Minar",
+   "kind": "heritage",
+   "aliases": [
+    "Qutb Minar"
+   ],
+   "wiki": "Qutb Minar",
+   "lat": 28.52,
+   "lng": 77.19
+  },
+  {
+   "id": "fatehpur-sikri",
+   "name": "Fatehpur Sikri",
+   "kind": "heritage",
+   "wiki": "Fatehpur Sikri",
+   "lat": 27.09,
+   "lng": 77.66
+  },
+  {
+   "id": "rani-ki-vav",
+   "name": "Rani ki Vav",
+   "kind": "heritage",
+   "wiki": "Rani ki vav",
+   "lat": 23.86,
+   "lng": 72.1
+  },
+  {
+   "id": "brihadeeswara-temple",
+   "name": "Brihadeeswara Temple",
+   "kind": "heritage",
+   "aliases": [
+    "Brihadeeswarar",
+    "Brihadisvara"
+   ],
+   "wiki": "Brihadisvara Temple, Thanjavur",
+   "lat": 10.78,
+   "lng": 79.13
+  },
+  {
+   "id": "pattadakal",
+   "name": "Pattadakal",
+   "kind": "heritage",
+   "wiki": "Pattadakal",
+   "lat": 15.95,
+   "lng": 75.82
+  },
+  {
+   "id": "badami",
+   "name": "Badami",
+   "kind": "heritage",
+   "wiki": "Badami cave temples",
+   "lat": 15.92,
+   "lng": 75.68
+  },
+  {
+   "id": "modhera-sun-temple",
+   "name": "Modhera Sun Temple",
+   "kind": "heritage",
+   "aliases": [
+    "Modhera"
+   ],
+   "wiki": "Sun Temple, Modhera",
+   "lat": 23.58,
+   "lng": 72.13
+  },
+  {
+   "id": "ramappa-temple",
+   "name": "Ramappa Temple",
+   "kind": "heritage",
+   "aliases": [
+    "Ramappa"
+   ],
+   "wiki": "Ramappa Temple",
+   "lat": 18.26,
+   "lng": 79.94
+  },
+  {
+   "id": "belur",
+   "name": "Belur",
+   "kind": "heritage",
+   "aliases": [
+    "Hoysala temples"
+   ],
+   "wiki": "Chennakeshava Temple, Belur",
+   "lat": 13.16,
+   "lng": 75.86
+  },
+  {
+   "id": "somnath",
+   "name": "Somnath",
+   "kind": "heritage",
+   "wiki": "Somnath temple",
+   "lat": 20.89,
+   "lng": 70.4
+  },
+  {
+   "id": "jantar-mantar",
+   "name": "Jantar Mantar",
+   "kind": "heritage",
+   "wiki": "Jantar Mantar, Jaipur",
+   "lat": 26.92,
+   "lng": 75.82
+  },
+  {
+   "id": "red-fort",
+   "name": "Red Fort",
+   "kind": "heritage",
+   "wiki": "Red Fort",
+   "lat": 28.656,
+   "lng": 77.241
+  },
+  {
+   "id": "golconda",
+   "name": "Golconda",
+   "kind": "heritage",
+   "wiki": "Golconda Fort",
+   "lat": 17.38,
+   "lng": 78.4
+  },
+  {
+   "id": "santiniketan",
+   "name": "Santiniketan",
+   "kind": "heritage",
+   "aliases": [
+    "Shantiniketan"
+   ],
+   "wiki": "Santiniketan",
+   "lat": 23.68,
+   "lng": 87.68
+  },
+  {
+   "id": "amaravati-stupa",
+   "name": "Amaravati Stupa",
+   "kind": "heritage",
+   "aliases": [
+    "Amaravati stupa"
+   ],
+   "wiki": "Amaravati Stupa",
+   "lat": 16.57,
+   "lng": 80.36
+  },
+  {
+   "id": "nagarjunakonda",
+   "name": "Nagarjunakonda",
+   "kind": "heritage",
+   "wiki": "Nagarjunakonda",
+   "lat": 16.52,
+   "lng": 79.24
+  },
+  {
+   "id": "kamakhya",
+   "name": "Kamakhya",
+   "kind": "heritage",
+   "aliases": [
+    "Kamakhya Temple"
+   ],
+   "wiki": "Kamakhya Temple",
+   "lat": 26.17,
+   "lng": 91.7
+  },
+  {
+   "id": "champaner",
+   "name": "Champaner",
+   "kind": "heritage",
+   "aliases": [
+    "Champaner-Pavagadh"
+   ],
+   "wiki": "Champaner-Pavagadh Archaeological Park",
+   "lat": 22.49,
+   "lng": 73.54
+  },
+  {
+   "id": "hoysaleswara-temple",
+   "name": "Hoysaleswara Temple",
+   "kind": "heritage",
+   "aliases": [
+    "Halebidu"
+   ],
+   "wiki": "Hoysaleswara Temple",
+   "lat": 13.21,
+   "lng": 75.99
+  },
+  {
+   "id": "charaideo",
+   "name": "Charaideo",
+   "kind": "heritage",
+   "aliases": [
+    "Moidams"
+   ],
+   "wiki": "Charaideo Maidam",
+   "lat": 26.93,
+   "lng": 94.87
+  },
+  {
+   "id": "great-indian-bustard",
+   "name": "Great Indian Bustard",
+   "kind": "species",
+   "aliases": [
+    "GIB"
+   ],
+   "wiki": "Great Indian bustard",
+   "ci": true
+  },
+  {
+   "id": "nilgiri-tahr",
+   "name": "Nilgiri Tahr",
+   "kind": "species",
+   "wiki": "Nilgiri tahr",
+   "ci": true
+  },
+  {
+   "id": "asiatic-lion",
+   "name": "Asiatic Lion",
+   "kind": "species",
+   "aliases": [
+    "Asiatic lions"
+   ],
+   "wiki": "Asiatic lion",
+   "ci": true
+  },
+  {
+   "id": "bengal-tiger",
+   "name": "Bengal Tiger",
+   "kind": "species",
+   "aliases": [
+    "Royal Bengal Tiger"
+   ],
+   "wiki": "Bengal tiger",
+   "ci": true
+  },
+  {
+   "id": "one-horned-rhinoceros",
+   "name": "One-horned Rhinoceros",
+   "kind": "species",
+   "aliases": [
+    "Indian rhinoceros",
+    "one-horned rhino",
+    "greater one-horned rhinoceros",
+    "Indian rhino"
+   ],
+   "wiki": "Indian rhinoceros",
+   "ci": true
+  },
+  {
+   "id": "gangetic-dolphin",
+   "name": "Gangetic Dolphin",
+   "kind": "species",
+   "aliases": [
+    "Ganges river dolphin",
+    "Gangetic river dolphin",
+    "Ganges dolphin",
+    "river dolphin"
+   ],
+   "wiki": "South Asian river dolphin",
+   "ci": true
+  },
+  {
+   "id": "snow-leopard",
+   "name": "Snow Leopard",
+   "kind": "species",
+   "aliases": [
+    "snow leopards"
+   ],
+   "wiki": "Snow leopard",
+   "ci": true
+  },
+  {
+   "id": "red-panda",
+   "name": "Red Panda",
+   "kind": "species",
+   "wiki": "Red panda",
+   "ci": true
+  },
+  {
+   "id": "olive-ridley",
+   "name": "Olive Ridley",
+   "kind": "species",
+   "aliases": [
+    "Olive Ridley turtle",
+    "Olive Ridley turtles",
+    "olive ridleys"
+   ],
+   "wiki": "Olive ridley sea turtle",
+   "ci": true
+  },
+  {
+   "id": "dugong",
+   "name": "Dugong",
+   "kind": "species",
+   "aliases": [
+    "dugongs",
+    "sea cow"
+   ],
+   "wiki": "Dugong",
+   "ci": true
+  },
+  {
+   "id": "lion-tailed-macaque",
+   "name": "Lion-tailed Macaque",
+   "kind": "species",
+   "wiki": "Lion-tailed macaque",
+   "ci": true
+  },
+  {
+   "id": "hoolock-gibbon",
+   "name": "Hoolock Gibbon",
+   "kind": "species",
+   "aliases": [
+    "hoolock gibbons"
+   ],
+   "wiki": "Western hoolock gibbon",
+   "ci": true
+  },
+  {
+   "id": "cheetah",
+   "name": "Cheetah",
+   "kind": "species",
+   "aliases": [
+    "cheetahs"
+   ],
+   "wiki": "Cheetah",
+   "ci": true
+  },
+  {
+   "id": "sangai",
+   "name": "Sangai",
+   "kind": "species",
+   "aliases": [
+    "brow-antlered deer"
+   ],
+   "wiki": "Eld's deer",
+   "ci": true
+  },
+  {
+   "id": "pygmy-hog",
+   "name": "Pygmy Hog",
+   "kind": "species",
+   "wiki": "Pygmy hog",
+   "ci": true
+  },
+  {
+   "id": "gharial",
+   "name": "Gharial",
+   "kind": "species",
+   "aliases": [
+    "gharials"
+   ],
+   "wiki": "Gharial",
+   "ci": true
+  },
+  {
+   "id": "hangul",
+   "name": "Hangul",
+   "kind": "species",
+   "aliases": [
+    "Kashmir stag"
+   ],
+   "wiki": "Kashmir stag",
+   "ci": true
+  },
+  {
+   "id": "indian-pangolin",
+   "name": "Indian Pangolin",
+   "kind": "species",
+   "aliases": [
+    "pangolin",
+    "pangolins"
+   ],
+   "wiki": "Indian pangolin",
+   "ci": true
+  },
+  {
+   "id": "blackbuck",
+   "name": "Blackbuck",
+   "kind": "species",
+   "aliases": [
+    "blackbucks"
+   ],
+   "wiki": "Blackbuck",
+   "ci": true
+  },
+  {
+   "id": "great-hornbill",
+   "name": "Great Hornbill",
+   "kind": "species",
+   "aliases": [
+    "Great Indian Hornbill"
+   ],
+   "wiki": "Great hornbill",
+   "ci": true
+  },
+  {
+   "id": "whale-shark",
+   "name": "Whale Shark",
+   "kind": "species",
+   "aliases": [
+    "whale sharks"
+   ],
+   "wiki": "Whale shark",
+   "ci": true
+  },
+  {
+   "id": "jerdon-s-courser",
+   "name": "Jerdon's Courser",
+   "kind": "species",
+   "wiki": "Jerdon's courser",
+   "ci": true
+  },
+  {
+   "id": "forest-owlet",
+   "name": "Forest Owlet",
+   "kind": "species",
+   "wiki": "Forest owlet",
+   "ci": true
+  },
+  {
+   "id": "caracal",
+   "name": "Caracal",
+   "kind": "species",
+   "wiki": "Caracal",
+   "ci": true
+  },
+  {
+   "id": "asian-elephant",
+   "name": "Asian Elephant",
+   "kind": "species",
+   "aliases": [
+    "Asian elephants"
+   ],
+   "wiki": "Asian elephant",
+   "ci": true
+  },
+  {
+   "id": "lesser-florican",
+   "name": "Lesser Florican",
+   "kind": "species",
+   "wiki": "Lesser florican",
+   "ci": true
+  },
+  {
+   "id": "sarus-crane",
+   "name": "Sarus Crane",
+   "kind": "species",
+   "aliases": [
+    "Sarus cranes"
+   ],
+   "wiki": "Sarus crane",
+   "ci": true
+  },
+  {
+   "id": "siberian-crane",
+   "name": "Siberian Crane",
+   "kind": "species",
+   "wiki": "Siberian crane",
+   "ci": true
+  },
+  {
+   "id": "golden-langur",
+   "name": "Golden Langur",
+   "kind": "species",
+   "aliases": [
+    "Gee's golden langur"
+   ],
+   "wiki": "Gee's golden langur",
+   "ci": true
+  },
+  {
+   "id": "neelakurinji",
+   "name": "Neelakurinji",
+   "kind": "species",
+   "aliases": [
+    "Kurinji",
+    "Strobilanthes kunthiana"
+   ],
+   "wiki": "Strobilanthes kunthiana",
+   "ci": true
+  },
+  {
+   "id": "indian-vulture",
+   "name": "Indian Vulture",
+   "kind": "species",
+   "aliases": [
+    "vultures",
+    "long-billed vulture",
+    "white-rumped vulture"
+   ],
+   "wiki": "Indian vulture",
+   "ci": true
+  },
+  {
+   "id": "wild-ass",
+   "name": "Wild Ass",
+   "kind": "species",
+   "aliases": [
+    "Indian wild ass",
+    "Khur"
+   ],
+   "wiki": "Indian wild ass",
+   "ci": true
+  },
+  {
+   "id": "fishing-cat",
+   "name": "Fishing Cat",
+   "kind": "species",
+   "wiki": "Fishing cat",
+   "ci": true
+  },
+  {
+   "id": "purple-frog",
+   "name": "Purple Frog",
+   "kind": "species",
+   "wiki": "Purple frog",
+   "ci": true
+  },
+  {
+   "id": "sloth-bear",
+   "name": "Sloth Bear",
+   "kind": "species",
+   "wiki": "Sloth bear",
+   "ci": true
+  },
+  {
+   "id": "gaur",
+   "name": "Gaur",
+   "kind": "species",
+   "aliases": [
+    "Indian bison"
+   ],
+   "wiki": "Gaur"
+  },
+  {
+   "id": "mugger-crocodile",
+   "name": "Mugger Crocodile",
+   "kind": "species",
+   "aliases": [
+    "mugger"
+   ],
+   "wiki": "Mugger crocodile",
+   "ci": true
+  },
+  {
+   "id": "leatherback-turtle",
+   "name": "Leatherback Turtle",
+   "kind": "species",
+   "aliases": [
+    "leatherback"
+   ],
+   "wiki": "Leatherback sea turtle",
+   "ci": true
+  },
+  {
+   "id": "hawksbill-turtle",
+   "name": "Hawksbill Turtle",
+   "kind": "species",
+   "aliases": [
+    "hawksbill"
+   ],
+   "wiki": "Hawksbill sea turtle",
+   "ci": true
+  },
+  {
+   "id": "saltwater-crocodile",
+   "name": "Saltwater Crocodile",
+   "kind": "species",
+   "wiki": "Saltwater crocodile",
+   "ci": true
+  },
+  {
+   "id": "mangroves",
+   "name": "Mangroves",
+   "kind": "idea",
+   "aliases": [
+    "mangrove",
+    "mangrove forest",
+    "mangrove forests"
+   ],
+   "wiki": "Mangrove",
+   "ci": true
+  },
+  {
+   "id": "coral-reefs",
+   "name": "Coral reefs",
+   "kind": "idea",
+   "aliases": [
+    "coral reef",
+    "corals"
+   ],
+   "wiki": "Coral reef",
+   "ci": true
+  },
+  {
+   "id": "coral-bleaching",
+   "name": "Coral bleaching",
+   "kind": "idea",
+   "wiki": "Coral bleaching",
+   "ci": true
+  },
+  {
+   "id": "estuary",
+   "name": "Estuary",
+   "kind": "idea",
+   "aliases": [
+    "estuaries"
+   ],
+   "wiki": "Estuary",
+   "ci": true
+  },
+  {
+   "id": "ox-bow-lake",
+   "name": "Ox-bow lake",
+   "kind": "idea",
+   "aliases": [
+    "oxbow lake",
+    "ox-bow lakes",
+    "oxbow lakes"
+   ],
+   "wiki": "Oxbow lake",
+   "ci": true
+  },
+  {
+   "id": "barchan",
+   "name": "Barchan",
+   "kind": "idea",
+   "aliases": [
+    "barchans"
+   ],
+   "wiki": "Barchan",
+   "ci": true
+  },
+  {
+   "id": "laterite-soil",
+   "name": "Laterite soil",
+   "kind": "idea",
+   "aliases": [
+    "laterite",
+    "lateritic"
+   ],
+   "wiki": "Laterite",
+   "ci": true
+  },
+  {
+   "id": "black-soil",
+   "name": "Black soil",
+   "kind": "idea",
+   "aliases": [
+    "regur",
+    "black cotton soil"
+   ],
+   "wiki": "Vertisol",
+   "ci": true
+  },
+  {
+   "id": "fjord",
+   "name": "Fjord",
+   "kind": "idea",
+   "aliases": [
+    "fjords"
+   ],
+   "wiki": "Fjord",
+   "ci": true
+  },
+  {
+   "id": "karst",
+   "name": "Karst",
+   "kind": "idea",
+   "aliases": [
+    "karst topography"
+   ],
+   "wiki": "Karst",
+   "ci": true
+  },
+  {
+   "id": "atoll",
+   "name": "Atoll",
+   "kind": "idea",
+   "aliases": [
+    "atolls"
+   ],
+   "wiki": "Atoll",
+   "ci": true
+  },
+  {
+   "id": "glacier",
+   "name": "Glacier",
+   "kind": "idea",
+   "aliases": [
+    "glaciers"
+   ],
+   "wiki": "Glacier",
+   "ci": true
+  },
+  {
+   "id": "meander",
+   "name": "Meander",
+   "kind": "idea",
+   "aliases": [
+    "meanders"
+   ],
+   "wiki": "Meander",
+   "ci": true
+  },
+  {
+   "id": "rift-valley",
+   "name": "Rift valley",
+   "kind": "idea",
+   "aliases": [
+    "rift valleys"
+   ],
+   "wiki": "Rift valley",
+   "ci": true
+  },
+  {
+   "id": "tropical-cyclone",
+   "name": "Tropical cyclone",
+   "kind": "idea",
+   "aliases": [
+    "cyclone",
+    "cyclones"
+   ],
+   "wiki": "Tropical cyclone",
+   "ci": true
+  },
+  {
+   "id": "shifting-cultivation",
+   "name": "Shifting cultivation",
+   "kind": "idea",
+   "aliases": [
+    "jhum",
+    "jhoom"
+   ],
+   "wiki": "Shifting cultivation",
+   "ci": true
+  },
+  {
+   "id": "terrace-farming",
+   "name": "Terrace farming",
+   "kind": "idea",
+   "aliases": [
+    "terraced farming"
+   ],
+   "wiki": "Terrace (earthworks)",
+   "ci": true
+  },
+  {
+   "id": "alluvial-fan",
+   "name": "Alluvial fan",
+   "kind": "idea",
+   "aliases": [
+    "alluvial fans"
+   ],
+   "wiki": "Alluvial fan",
+   "ci": true
+  },
+  {
+   "id": "sand-dune",
+   "name": "Sand dune",
+   "kind": "idea",
+   "aliases": [
+    "sand dunes"
+   ],
+   "wiki": "Dune",
+   "ci": true
+  },
+  {
+   "id": "delta",
+   "name": "Delta",
+   "kind": "idea",
+   "aliases": [
+    "river delta"
+   ],
+   "wiki": "River delta"
+  },
+  {
+   "id": "volcano",
+   "name": "Volcano",
+   "kind": "idea",
+   "aliases": [
+    "volcanoes",
+    "volcanic"
+   ],
+   "wiki": "Volcano",
+   "ci": true
+  },
+  {
+   "id": "tsunami",
+   "name": "Tsunami",
+   "kind": "idea",
+   "aliases": [
+    "tsunamis"
+   ],
+   "wiki": "Tsunami",
+   "ci": true
+  },
+  {
+   "id": "aurora",
+   "name": "Aurora",
+   "kind": "idea",
+   "aliases": [
+    "auroras",
+    "northern lights"
+   ],
+   "wiki": "Aurora",
+   "ci": true
+  },
+  {
+   "id": "chandrayaan-3",
+   "name": "Chandrayaan-3",
+   "kind": "thing",
+   "wiki": "Chandrayaan-3"
+  },
+  {
+   "id": "chandrayaan-2",
+   "name": "Chandrayaan-2",
+   "kind": "thing",
+   "wiki": "Chandrayaan-2"
+  },
+  {
+   "id": "aditya-l1",
+   "name": "Aditya-L1",
+   "kind": "thing",
+   "aliases": [
+    "Aditya L1"
+   ],
+   "wiki": "Aditya-L1"
+  },
+  {
+   "id": "mangalyaan",
+   "name": "Mangalyaan",
+   "kind": "thing",
+   "aliases": [
+    "Mars Orbiter Mission"
+   ],
+   "wiki": "Mars Orbiter Mission"
+  },
+  {
+   "id": "pslv",
+   "name": "PSLV",
+   "kind": "thing",
+   "aliases": [
+    "Polar Satellite Launch Vehicle"
+   ],
+   "wiki": "Polar Satellite Launch Vehicle"
+  },
+  {
+   "id": "gslv",
+   "name": "GSLV",
+   "kind": "thing",
+   "aliases": [
+    "Geosynchronous Satellite Launch Vehicle"
+   ],
+   "wiki": "Geosynchronous Satellite Launch Vehicle"
+  },
+  {
+   "id": "lvm3",
+   "name": "LVM3",
+   "kind": "thing",
+   "aliases": [
+    "GSLV Mk III",
+    "LVM-3"
+   ],
+   "wiki": "LVM3"
+  },
+  {
+   "id": "gaganyaan",
+   "name": "Gaganyaan",
+   "kind": "thing",
+   "wiki": "Gaganyaan"
+  },
+  {
+   "id": "spadex",
+   "name": "SpaDeX",
+   "kind": "thing",
+   "wiki": "SpaDeX"
+  },
+  {
+   "id": "nisar",
+   "name": "NISAR",
+   "kind": "thing",
+   "wiki": "NISAR (satellite)"
+  },
+  {
+   "id": "xposat",
+   "name": "XPoSat",
+   "kind": "thing",
+   "wiki": "XPoSat"
+  },
+  {
+   "id": "james-webb-space-telescope",
+   "name": "James Webb Space Telescope",
+   "kind": "thing",
+   "aliases": [
+    "JWST",
+    "James Webb"
+   ],
+   "wiki": "James Webb Space Telescope"
+  },
+  {
+   "id": "hubble",
+   "name": "Hubble",
+   "kind": "thing",
+   "aliases": [
+    "Hubble Space Telescope"
+   ],
+   "wiki": "Hubble Space Telescope"
+  },
+  {
+   "id": "international-space-station",
+   "name": "International Space Station",
+   "kind": "thing",
+   "aliases": [
+    "ISS"
+   ],
+   "wiki": "International Space Station"
+  },
+  {
+   "id": "bharatiya-antariksh-station",
+   "name": "Bharatiya Antariksh Station",
+   "kind": "thing",
+   "wiki": "Bharatiya Antariksh Station"
+  },
+  {
+   "id": "ins-vikrant",
+   "name": "INS Vikrant",
+   "kind": "thing",
+   "wiki": "INS Vikrant (2013)"
+  },
+  {
+   "id": "agni-v",
+   "name": "Agni-V",
+   "kind": "thing",
+   "aliases": [
+    "Agni V"
+   ],
+   "wiki": "Agni-V"
+  },
+  {
+   "id": "brahmos",
+   "name": "BrahMos",
+   "kind": "thing",
+   "wiki": "BrahMos"
+  },
+  {
+   "id": "tejas",
+   "name": "Tejas",
+   "kind": "thing",
+   "aliases": [
+    "HAL Tejas",
+    "LCA Tejas"
+   ],
+   "wiki": "HAL Tejas"
+  },
+  {
+   "id": "prithvi",
+   "name": "Prithvi",
+   "kind": "thing",
+   "wiki": "Prithvi (missile)"
+  },
+  {
+   "id": "s-400",
+   "name": "S-400",
+   "kind": "thing",
+   "wiki": "S-400 missile system"
+  },
+  {
+   "id": "porbandar",
+   "name": "Porbandar",
+   "kind": "history",
+   "aliases": [],
+   "wiki": "Porbandar",
+   "lat": 21.64,
+   "lng": 69.6
+  },
+  {
+   "id": "pietermaritzburg",
+   "name": "Pietermaritzburg",
+   "kind": "history",
+   "aliases": [],
+   "wiki": "Pietermaritzburg",
+   "lat": -29.6,
+   "lng": 30.38
+  },
+  {
+   "id": "champaran",
+   "name": "Champaran",
+   "kind": "history",
+   "aliases": [
+    "Motihari"
+   ],
+   "wiki": "Champaran district",
+   "lat": 26.65,
+   "lng": 84.92
+  },
+  {
+   "id": "ahmedabad",
+   "name": "Ahmedabad",
+   "kind": "history",
+   "aliases": [],
+   "wiki": "Ahmedabad",
+   "lat": 23.03,
+   "lng": 72.58
+  },
+  {
+   "id": "kheda",
+   "name": "Kheda",
+   "kind": "history",
+   "aliases": [],
+   "wiki": "Kheda",
+   "lat": 22.75,
+   "lng": 72.68
+  },
+  {
+   "id": "sabarmati-ashram",
+   "name": "Sabarmati Ashram",
+   "kind": "history",
+   "aliases": [
+    "Sabarmati"
+   ],
+   "wiki": "Sabarmati Ashram",
+   "lat": 23.06,
+   "lng": 72.58
+  },
+  {
+   "id": "kochrab",
+   "name": "Kochrab",
+   "kind": "history",
+   "aliases": [],
+   "wiki": "Kochrab Ashram",
+   "lat": 23.01,
+   "lng": 72.56
+  },
+  {
+   "id": "dandi",
+   "name": "Dandi",
+   "kind": "history",
+   "aliases": [],
+   "wiki": "Dandi, Gujarat",
+   "lat": 20.89,
+   "lng": 72.8
+  },
+  {
+   "id": "dharasana",
+   "name": "Dharasana",
+   "kind": "history",
+   "aliases": [
+    "Dharasana Salt Works"
+   ],
+   "wiki": "Dharasana Satyagraha",
+   "lat": 20.82,
+   "lng": 72.9
+  },
+  {
+   "id": "amritsar",
+   "name": "Amritsar",
+   "kind": "history",
+   "aliases": [
+    "Jallianwala Bagh"
+   ],
+   "wiki": "Jallianwala Bagh",
+   "lat": 31.62,
+   "lng": 74.88
+  },
+  {
+   "id": "chauri-chaura",
+   "name": "Chauri Chaura",
+   "kind": "history",
+   "aliases": [],
+   "wiki": "Chauri Chaura incident",
+   "lat": 26.64,
+   "lng": 83.58
+  },
+  {
+   "id": "gorakhpur",
+   "name": "Gorakhpur",
+   "kind": "history",
+   "aliases": [],
+   "wiki": "Gorakhpur",
+   "lat": 26.76,
+   "lng": 83.37
+  },
+  {
+   "id": "bardoli",
+   "name": "Bardoli",
+   "kind": "history",
+   "aliases": [],
+   "wiki": "Bardoli",
+   "lat": 21.12,
+   "lng": 73.11
+  },
+  {
+   "id": "lahore",
+   "name": "Lahore",
+   "kind": "history",
+   "aliases": [],
+   "wiki": "Lahore",
+   "lat": 31.55,
+   "lng": 74.34
+  },
+  {
+   "id": "calcutta",
+   "name": "Calcutta",
+   "kind": "history",
+   "aliases": [
+    "Kolkata"
+   ],
+   "wiki": "Kolkata",
+   "lat": 22.57,
+   "lng": 88.36
+  },
+  {
+   "id": "nagpur",
+   "name": "Nagpur",
+   "kind": "history",
+   "aliases": [],
+   "wiki": "Nagpur",
+   "lat": 21.15,
+   "lng": 79.09
+  },
+  {
+   "id": "karachi",
+   "name": "Karachi",
+   "kind": "history",
+   "aliases": [],
+   "wiki": "Karachi",
+   "lat": 24.86,
+   "lng": 67.0
+  },
+  {
+   "id": "peshawar",
+   "name": "Peshawar",
+   "kind": "history",
+   "aliases": [
+    "Qissa Khwani Bazaar"
+   ],
+   "wiki": "Peshawar",
+   "lat": 34.01,
+   "lng": 71.58
+  },
+  {
+   "id": "vedaranyam",
+   "name": "Vedaranyam",
+   "kind": "history",
+   "aliases": [],
+   "wiki": "Vedaranyam",
+   "lat": 10.37,
+   "lng": 79.85
+  },
+  {
+   "id": "trichinopoly",
+   "name": "Trichinopoly",
+   "kind": "history",
+   "aliases": [
+    "Tiruchirappalli"
+   ],
+   "wiki": "Tiruchirappalli",
+   "lat": 10.8,
+   "lng": 78.69
+  },
+  {
+   "id": "calicut",
+   "name": "Calicut",
+   "kind": "history",
+   "aliases": [
+    "Kozhikode"
+   ],
+   "wiki": "Kozhikode",
+   "lat": 11.25,
+   "lng": 75.78
+  },
+  {
+   "id": "payyanur",
+   "name": "Payyanur",
+   "kind": "history",
+   "aliases": [],
+   "wiki": "Payyanur",
+   "lat": 12.1,
+   "lng": 75.2
+  },
+  {
+   "id": "sholapur",
+   "name": "Sholapur",
+   "kind": "history",
+   "aliases": [
+    "Solapur"
+   ],
+   "wiki": "Solapur",
+   "lat": 17.66,
+   "lng": 75.91
+  },
+  {
+   "id": "chittagong",
+   "name": "Chittagong",
+   "kind": "history",
+   "aliases": [
+    "Chattogram"
+   ],
+   "wiki": "Chittagong",
+   "lat": 22.36,
+   "lng": 91.78
+  },
+  {
+   "id": "yerawada",
+   "name": "Yerawada",
+   "kind": "history",
+   "aliases": [
+    "Yerwada"
+   ],
+   "wiki": "Yerwada Central Jail",
+   "lat": 18.55,
+   "lng": 73.88
+  },
+  {
+   "id": "poona",
+   "name": "Poona",
+   "kind": "history",
+   "aliases": [
+    "Pune"
+   ],
+   "wiki": "Pune",
+   "lat": 18.52,
+   "lng": 73.86
+  },
+  {
+   "id": "lucknow",
+   "name": "Lucknow",
+   "kind": "history",
+   "aliases": [],
+   "wiki": "Lucknow",
+   "lat": 26.85,
+   "lng": 80.95
+  },
+  {
+   "id": "delhi",
+   "name": "Delhi",
+   "kind": "history",
+   "aliases": [
+    "New Delhi"
+   ],
+   "wiki": "Delhi",
+   "lat": 28.61,
+   "lng": 77.21
+  },
+  {
+   "id": "bombay",
+   "name": "Bombay",
+   "kind": "history",
+   "aliases": [
+    "Mumbai"
+   ],
+   "wiki": "Mumbai",
+   "lat": 18.94,
+   "lng": 72.83
+  },
+  {
+   "id": "madras",
+   "name": "Madras",
+   "kind": "history",
+   "aliases": [
+    "Chennai"
+   ],
+   "wiki": "Chennai",
+   "lat": 13.08,
+   "lng": 80.27
+  },
+  {
+   "id": "meerut",
+   "name": "Meerut",
+   "kind": "history",
+   "aliases": [],
+   "wiki": "Meerut",
+   "lat": 28.98,
+   "lng": 77.71
+  },
+  {
+   "id": "kanpur",
+   "name": "Kanpur",
+   "kind": "history",
+   "aliases": [
+    "Cawnpore"
+   ],
+   "wiki": "Kanpur",
+   "lat": 26.45,
+   "lng": 80.33
+  },
+  {
+   "id": "jhansi",
+   "name": "Jhansi",
+   "kind": "history",
+   "aliases": [],
+   "wiki": "Jhansi",
+   "lat": 25.45,
+   "lng": 78.57
+  },
+  {
+   "id": "plassey",
+   "name": "Plassey",
+   "kind": "history",
+   "aliases": [
+    "Palashi"
+   ],
+   "wiki": "Battle of Plassey",
+   "lat": 23.8,
+   "lng": 88.25
+  },
+  {
+   "id": "buxar",
+   "name": "Buxar",
+   "kind": "history",
+   "aliases": [],
+   "wiki": "Battle of Buxar",
+   "lat": 25.56,
+   "lng": 83.98
+  },
+  {
+   "id": "surat",
+   "name": "Surat",
+   "kind": "history",
+   "aliases": [],
+   "wiki": "Surat",
+   "lat": 21.17,
+   "lng": 72.83
+  },
+  {
+   "id": "pondicherry",
+   "name": "Pondicherry",
+   "kind": "history",
+   "aliases": [
+    "Puducherry"
+   ],
+   "wiki": "Puducherry",
+   "lat": 11.93,
+   "lng": 79.83
+  },
+  {
+   "id": "seringapatam",
+   "name": "Seringapatam",
+   "kind": "history",
+   "aliases": [
+    "Srirangapatna"
+   ],
+   "wiki": "Srirangapatna",
+   "lat": 12.42,
+   "lng": 76.69
+  },
+  {
+   "id": "kakori",
+   "name": "Kakori",
+   "kind": "history",
+   "aliases": [],
+   "wiki": "Kakori conspiracy",
+   "lat": 26.87,
+   "lng": 80.79
+  },
+  {
+   "id": "midnapore",
+   "name": "Midnapore",
+   "kind": "history",
+   "aliases": [
+    "Medinipur"
+   ],
+   "wiki": "Medinipur",
+   "lat": 22.42,
+   "lng": 87.32
+  },
+  {
+   "id": "guntur",
+   "name": "Guntur",
+   "kind": "history",
+   "aliases": [],
+   "wiki": "Guntur",
+   "lat": 16.3,
+   "lng": 80.44
+  },
+  {
+   "id": "kohat",
+   "name": "Kohat",
+   "kind": "history",
+   "aliases": [],
+   "wiki": "Kohat",
+   "lat": 33.58,
+   "lng": 71.44
+  },
+  {
+   "id": "vaikom",
+   "name": "Vaikom",
+   "kind": "history",
+   "aliases": [],
+   "wiki": "Vaikom Satyagraha",
+   "lat": 9.75,
+   "lng": 76.39
+  },
+  {
+   "id": "guruvayur",
+   "name": "Guruvayur",
+   "kind": "history",
+   "aliases": [],
+   "wiki": "Guruvayur",
+   "lat": 10.59,
+   "lng": 76.04
+  },
+  {
+   "id": "barrackpore",
+   "name": "Barrackpore",
+   "kind": "history",
+   "aliases": [],
+   "wiki": "Barrackpore",
+   "lat": 22.76,
+   "lng": 88.37
+  },
+  {
+   "id": "allahabad",
+   "name": "Allahabad",
+   "kind": "history",
+   "aliases": [
+    "Prayagraj"
+   ],
+   "wiki": "Prayagraj",
+   "lat": 25.43,
+   "lng": 81.85
+  },
+  {
+   "id": "shimla",
+   "name": "Simla",
+   "kind": "history",
+   "aliases": [
+    "Shimla"
+   ],
+   "wiki": "Shimla",
+   "lat": 31.1,
+   "lng": 77.17
+  },
+  {
+   "id": "wardha",
+   "name": "Wardha",
+   "kind": "history",
+   "aliases": [
+    "Sevagram"
+   ],
+   "wiki": "Sevagram",
+   "lat": 20.74,
+   "lng": 78.6
+  },
+  {
+   "id": "noakhali",
+   "name": "Noakhali",
+   "kind": "history",
+   "aliases": [],
+   "wiki": "Noakhali riots",
+   "lat": 22.87,
+   "lng": 91.1
+  },
+  {
+   "id": "arrah",
+   "name": "Arrah",
+   "kind": "history",
+   "aliases": [],
+   "wiki": "Arrah",
+   "lat": 25.56,
+   "lng": 84.66
+  },
+  {
+   "id": "bareilly",
+   "name": "Bareilly",
+   "kind": "history",
+   "aliases": [],
+   "wiki": "Bareilly",
+   "lat": 28.37,
+   "lng": 79.43
+  },
+  {
+   "id": "gwalior",
+   "name": "Gwalior",
+   "kind": "history",
+   "aliases": [],
+   "wiki": "Gwalior",
+   "lat": 26.22,
+   "lng": 78.18
+  },
+  {
+   "id": "patna",
+   "name": "Patna",
+   "kind": "history",
+   "aliases": [
+    "Pataliputra"
+   ],
+   "wiki": "Patna",
+   "lat": 25.6,
+   "lng": 85.14
+  },
+  {
+   "id": "goa",
+   "name": "Goa",
+   "kind": "history",
+   "aliases": [],
+   "wiki": "Goa",
+   "lat": 15.5,
+   "lng": 73.83
+  },
+  {
+   "id": "wandiwash",
+   "name": "Wandiwash",
+   "kind": "history",
+   "aliases": [
+    "Vandavasi"
+   ],
+   "wiki": "Battle of Wandiwash",
+   "lat": 12.5,
+   "lng": 79.62
+  },
+  {
+   "id": "panipat",
+   "name": "Panipat",
+   "kind": "history",
+   "aliases": [],
+   "wiki": "Panipat",
+   "lat": 29.39,
+   "lng": 76.97
+  },
+  {
+   "id": "tellicherry",
+   "name": "Tellicherry",
+   "kind": "history",
+   "aliases": [
+    "Thalassery"
+   ],
+   "wiki": "Thalassery",
+   "lat": 11.75,
+   "lng": 75.49
+  },
+  {
+   "id": "hyderabad",
+   "name": "Hyderabad",
+   "kind": "history",
+   "aliases": [],
+   "wiki": "Hyderabad",
+   "lat": 17.39,
+   "lng": 78.49
+  },
+  {
+   "id": "junagadh",
+   "name": "Junagadh",
+   "kind": "history",
+   "aliases": [],
+   "wiki": "Junagadh",
+   "lat": 21.52,
+   "lng": 70.46
+  },
+  {
+   "id": "mysore",
+   "name": "Mysore",
+   "kind": "history",
+   "aliases": [
+    "Mysuru"
+   ],
+   "wiki": "Mysore",
+   "lat": 12.3,
+   "lng": 76.65
+  },
+  {
+   "id": "muzaffarpur",
+   "name": "Muzaffarpur",
+   "kind": "history",
+   "aliases": [],
+   "wiki": "Muzaffarpur",
+   "lat": 26.12,
+   "lng": 85.39
+  },
+  {
+   "id": "balasore",
+   "name": "Balasore",
+   "kind": "history",
+   "aliases": [],
+   "wiki": "Balasore",
+   "lat": 21.49,
+   "lng": 86.93
+  },
+  {
+   "id": "nasik",
+   "name": "Nasik",
+   "kind": "history",
+   "aliases": [
+    "Nashik"
+   ],
+   "wiki": "Nashik",
+   "lat": 20.0,
+   "lng": 73.79
+  },
+  {
+   "id": "moirang",
+   "name": "Moirang",
+   "kind": "history",
+   "aliases": [],
+   "wiki": "Moirang",
+   "lat": 24.5,
+   "lng": 93.77
+  },
+  {
+   "id": "imphal",
+   "name": "Imphal",
+   "kind": "history",
+   "aliases": [],
+   "wiki": "Imphal",
+   "lat": 24.82,
+   "lng": 93.94
+  },
+  {
+   "id": "kohima",
+   "name": "Kohima",
+   "kind": "history",
+   "aliases": [],
+   "wiki": "Kohima",
+   "lat": 25.67,
+   "lng": 94.11
+  },
+  {
+   "id": "singapore",
+   "name": "Singapore",
+   "kind": "history",
+   "aliases": [],
+   "wiki": "Singapore",
+   "lat": 1.35,
+   "lng": 103.82
+  },
+  {
+   "id": "cuttack",
+   "name": "Cuttack",
+   "kind": "history",
+   "aliases": [],
+   "wiki": "Cuttack",
+   "lat": 20.46,
+   "lng": 85.88
+  },
+  {
+   "id": "srinagar",
+   "name": "Srinagar",
+   "kind": "history",
+   "aliases": [],
+   "wiki": "Srinagar",
+   "lat": 34.08,
+   "lng": 74.8
+  },
+  {
+   "id": "pochampally",
+   "name": "Pochampally",
+   "kind": "history",
+   "aliases": [],
+   "wiki": "Bhoodan Pochampally",
+   "lat": 17.35,
+   "lng": 78.82
+  },
+  {
+   "id": "bhilai",
+   "name": "Bhilai",
+   "kind": "history",
+   "aliases": [],
+   "wiki": "Bhilai",
+   "lat": 21.21,
+   "lng": 81.38
+  },
+  {
+   "id": "rourkela",
+   "name": "Rourkela",
+   "kind": "history",
+   "aliases": [],
+   "wiki": "Rourkela",
+   "lat": 22.26,
+   "lng": 84.85
+  },
+  {
+   "id": "durgapur",
+   "name": "Durgapur",
+   "kind": "history",
+   "aliases": [],
+   "wiki": "Durgapur",
+   "lat": 23.52,
+   "lng": 87.31
+  },
+  {
+   "id": "anand",
+   "name": "Anand",
+   "kind": "history",
+   "aliases": [],
+   "wiki": "Anand, Gujarat",
+   "lat": 22.56,
+   "lng": 72.95
+  },
+  {
+   "id": "pokhran",
+   "name": "Pokhran",
+   "kind": "history",
+   "aliases": [],
+   "wiki": "Pokhran",
+   "lat": 26.92,
+   "lng": 71.92
+  },
+  {
+   "id": "budge-budge",
+   "name": "Budge Budge",
+   "kind": "history",
+   "aliases": [],
+   "wiki": "Budge Budge",
+   "lat": 22.48,
+   "lng": 88.17
+  },
+  {
+   "id": "alipore",
+   "name": "Alipore",
+   "kind": "history",
+   "aliases": [],
+   "wiki": "Alipore",
+   "lat": 22.53,
+   "lng": 88.33
+  },
+  {
+   "id": "mandalay",
+   "name": "Mandalay",
+   "kind": "history",
+   "aliases": [],
+   "wiki": "Mandalay",
+   "lat": 21.97,
+   "lng": 96.08
+  },
+  {
+   "id": "comilla",
+   "name": "Comilla",
+   "kind": "history",
+   "aliases": [
+    "Cumilla"
+   ],
+   "wiki": "Comilla",
+   "lat": 23.46,
+   "lng": 91.18
+  },
+  {
+   "id": "kabul",
+   "name": "Kabul",
+   "kind": "history",
+   "aliases": [],
+   "wiki": "Kabul",
+   "lat": 34.53,
+   "lng": 69.17
+  },
+  {
+   "id": "tashkent",
+   "name": "Tashkent",
+   "kind": "history",
+   "aliases": [],
+   "wiki": "Tashkent",
+   "lat": 41.3,
+   "lng": 69.24
+  },
+  {
+   "id": "jamshedpur",
+   "name": "Jamshedpur",
+   "kind": "history",
+   "aliases": [],
+   "wiki": "Jamshedpur",
+   "lat": 22.8,
+   "lng": 86.2
+  },
+  {
+   "id": "pahartali",
+   "name": "Pahartali",
+   "kind": "history",
+   "aliases": [],
+   "wiki": "Pahartali",
+   "lat": 22.36,
+   "lng": 91.79
+  }
+ ]
+}

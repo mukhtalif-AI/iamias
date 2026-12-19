@@ -1,0 +1,73 @@
+/* =====================================================================
+   DESIGN ENGINE · tokens. The ONLY place colours, type, space, radius,
+   shadow and motion values are defined. Everything else uses var(--…).
+   Themes: light (default), dark (data-theme="dark"), night (data-night="on",
+   rides on dark). Subject colour: set --sc on any element (subjectStyle()).
+   ===================================================================== */
+:root {
+  /* surfaces + text */
+  --bg: #f7f9fa; --bg2: #ecf0f2; --panel: #fff; --ink: #1f3038; --muted: #44525a; --line: #dfe6e9;
+  --accent: #0d7480; --accent2: #0d7480; --accent-soft: #e3f1f2; --link: #0b6570;
+  --chain: #f7f9fa; --hook: #fbf7e9;
+  /* meaning */
+  --must: #be123c; --good: #b45309; --low: #57534e;
+  --ok: #15803d; --read: #1d4ed8; --revised: #0f766e; --confident: #15803d;
+  /* type */
+  --font-display: 'Funnel Display Variable', system-ui, sans-serif;
+  --font-ui: 'Funnel Sans Variable', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-read: 'Literata Variable', Georgia, 'Times New Roman', serif;
+  --font-mono: var(--font-ui); /* numbers in the UI face with tabular figures: no slashed zeros */
+  --t-xs: .75rem; --t-sm: .84375rem; --t-base: 1rem; --t-md: 1.125rem; --t-lg: 1.375rem; --t-xl: 1.75rem;
+  --t-2xl: clamp(2rem, 1.4rem + 2.2vw, 3rem);
+  --measure: 68ch;
+  --read-scale: 1; /* reader's text size (components/TextSize.js), set on <html> */
+  /* space: 4-point scale */
+  --s-1: 4px; --s-2: 8px; --s-3: 12px; --s-4: 16px; --s-5: 24px; --s-6: 32px; --s-7: 48px; --s-8: 64px;
+  /* shape */
+  --r-sm: 10px; --r-md: 16px; --r-lg: 24px; --r-btn: 999px; --radius: var(--r-lg);
+  --shadow: 0 1px 2px #1f30380d; --shadow-lift: 0 10px 28px -14px #1f303847;
+  /* motion */
+  --m-in: 150ms; --m-out: 120ms; --m-press: 90ms; --ease: cubic-bezier(.2,.8,.2,1); --m-ease-enter: cubic-bezier(.22,1,.36,1);
+  --sc: var(--accent);
+  color-scheme: light;
+}
+[data-theme="dark"] {
+  --bg: #121a1e; --bg2: #182328; --panel: #1b262b; --ink: #d5dcdf; --muted: #9aa6ab; --line: #2a373d;
+  --accent: #3fa3ae; --accent2: #3fa3ae; --accent-soft: #15333a; --link: #5fb3bd;
+  --chain: #182328; --hook: #262415;
+  --must: #fb7185; --good: #fbbf24; --low: #a8a29e;
+  --ok: #4ade80; --read: #7aa2ff; --revised: #2dd4bf; --confident: #4ade80;
+  color-scheme: dark;
+}
+html[data-night="on"] {
+  --bg: #121110; --bg2: #181716; --panel: #171615; --ink: #b8b0a2; --muted: #958e82; --line: #262420;
+  --accent: #4f8a8b; --accent2: #4f8a8b; --accent-soft: #172120; --link: #7fa9a6;
+  --chain: #161514; --hook: #1a1813; --shadow: none; --shadow-lift: none;
+  background: #121110;
+}
+/* Subject colours per theme (subjectStyle() returns var(--sc-<slug>)). Dark and night lift each
+   colour until it reads 4.5:1 (dark) / 4:1 (night, warmer and dimmer) on the page ground. */
+:root { --sc-polity: #1d4ed8; --sc-modern-history: #c2410c; --sc-economy: #047857; --sc-environment: #4d7c0f; --sc-geography: #0369a1; --sc-science-tech: #155e75; --sc-ancient-history: #b45309; --sc-medieval-history: #92400e; --sc-art-culture: #be185d; --sc-international-relations: #0f766e; --sc-society: #64748b; --sc-csat: #0e7490; --sc-gs4-ethics: #9a3412; --sc-essay: #a16207; --sc-governance: #334155; --sc-social-justice: #b91c1c; --sc-gs1: #7c2d12; --sc-gs2: #3730a3; --sc-gs3: #166534; --sc-default: #a16207; }
+[data-theme="dark"] { --sc-polity: #587ce2; --sc-modern-history: #cd6338; --sc-economy: #319075; --sc-environment: #648d2e; --sc-geography: #3a8ab6; --sc-science-tech: #54899a; --sc-ancient-history: #bf6d2e; --sc-medieval-history: #af744f; --sc-art-culture: #d05689; --sc-international-relations: #3a8f88; --sc-society: #748297; --sc-csat: #378ca3; --sc-gs4-ethics: #b76f57; --sc-essay: #ad7627; --sc-governance: #78828f; --sc-social-justice: #ce6060; --sc-gs1: #b5664a; --sc-gs2: #7b74d6; --sc-gs3: #4e9a64; --sc-default: #ad7627; }
+html[data-night="on"] { --sc-polity: #4a6ed7; --sc-modern-history: #c54e1c; --sc-economy: #1d8365; --sc-environment: #538017; --sc-geography: #257ba8; --sc-science-tech: #467c8a; --sc-ancient-history: #b75a13; --sc-medieval-history: #a6653b; --sc-art-culture: #c74276; --sc-international-relations: #258178; --sc-society: #65758c; --sc-csat: #227e96; --sc-gs4-ethics: #ae5f42; --sc-essay: #a3660d; --sc-governance: #6f757e; --sc-social-justice: #c54d4a; --sc-gs1: #a85a3e; --sc-gs2: #6c65c9; --sc-gs3: #3e8a55; --sc-default: #a3660d; }
+/* subject-derived colours, recomputed wherever a subject colour is set */
+:root, [style*="--sc"] {
+  --sc-soft: color-mix(in srgb, var(--sc) 9%, var(--panel));
+  --sc-line: color-mix(in srgb, var(--sc) 30%, var(--line));
+  --sc-ink: color-mix(in srgb, var(--sc) 80%, var(--ink));
+  --sc-strong: color-mix(in srgb, var(--sc) 88%, #000);
+  --hl: color-mix(in srgb, var(--sc) 20%, transparent);
+}
+[data-theme="dark"], [data-theme="dark"] [style*="--sc"] {
+  --sc-soft: color-mix(in srgb, var(--sc) 16%, var(--panel));
+  --sc-line: color-mix(in srgb, var(--sc) 45%, var(--line));
+  --sc-ink: color-mix(in srgb, var(--sc) 55%, #fff);
+  --sc-strong: var(--sc);
+  --hl: color-mix(in srgb, var(--sc) 24%, transparent);
+}
+html[data-night="on"], html[data-night="on"] [style*="--sc"] {
+  --sc-soft: color-mix(in srgb, var(--sc) 9%, #121110);
+  --sc-line: color-mix(in srgb, var(--sc) 25%, #262420);
+  --sc-ink: color-mix(in srgb, var(--sc) 35%, #b8b0a2);
+  --hl: color-mix(in srgb, #c8a35a 16%, transparent);
+}

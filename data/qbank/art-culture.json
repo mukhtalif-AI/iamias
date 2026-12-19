@@ -1,0 +1,5258 @@
+{
+ "subject": "art-culture",
+ "version": 1,
+ "questions": [
+  {
+   "id": "0588203420",
+   "chapter": "01-temple-architecture",
+   "stem": "The Nagara, Dravida and Vesara are styles of",
+   "options": [
+    "temple architecture",
+    "classical dance",
+    "miniature painting",
+    "stone sculpture schools"
+   ],
+   "answer": "temple architecture",
+   "why": "Nagara is the northern style (curved shikhara), Dravida the southern (vimana, gopuram) and Vesara a mix found in the Deccan."
+  },
+  {
+   "id": "9ff1f95dac",
+   "chapter": "01-temple-architecture",
+   "stem": "The Brihadeshvara temple at Thanjavur was built by",
+   "options": [
+    "Rajaraja I",
+    "Rajendra I",
+    "Narasimhavarman I",
+    "Krishnadeva Raya"
+   ],
+   "answer": "Rajaraja I",
+   "why": "Rajaraja Chola I completed it around 1010 CE; Rajendra I built Gangaikonda Cholapuram."
+  },
+  {
+   "id": "bf87ed8c9d",
+   "chapter": "02-buddhist-art-stupas-caves",
+   "stem": "The Ajanta caves are best known for",
+   "options": [
+    "Buddhist murals",
+    "Jain rock-cut temples",
+    "Shaiva rock-cut temples",
+    "Harappan seals"
+   ],
+   "answer": "Buddhist murals",
+   "why": "Ajanta is entirely Buddhist; Ellora has Buddhist, Hindu and Jain caves."
+  },
+  {
+   "id": "17c291f269",
+   "chapter": "02-buddhist-art-stupas-caves",
+   "stem": "Consider the following statements:",
+   "statements": [
+    "The Gandhara school used grey schist and showed Greek influence.",
+    "The Mathura school used spotted red sandstone."
+   ],
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "Both 1 and 2",
+   "why": "Both are correct; Amaravati, the third school, used white marble."
+  },
+  {
+   "id": "9d62dba7d4",
+   "chapter": "03-paintings",
+   "stem": "Madhubani painting comes from",
+   "options": [
+    "Bihar",
+    "Odisha",
+    "Maharashtra",
+    "Andhra Pradesh"
+   ],
+   "answer": "Bihar",
+   "why": "Pattachitra is from Odisha, Warli from Maharashtra and Kalamkari from Andhra Pradesh."
+  },
+  {
+   "id": "0f316a7f57",
+   "chapter": "03-paintings",
+   "stem": "Warli painting is a tribal art form of",
+   "options": [
+    "Maharashtra",
+    "Bihar",
+    "Madhya Pradesh",
+    "Odisha"
+   ],
+   "answer": "Maharashtra",
+   "why": "Warli paintings use white figures on mud walls; Gond art is from Madhya Pradesh."
+  },
+  {
+   "id": "72d8989640",
+   "chapter": "04-dance-music",
+   "stem": "Sattriya, a classical dance, comes from",
+   "options": [
+    "Assam",
+    "Manipur",
+    "Odisha",
+    "Kerala"
+   ],
+   "answer": "Assam",
+   "why": "It began in the Vaishnava sattras founded by Sankardev; Manipuri is from Manipur, Odissi from Odisha."
+  },
+  {
+   "id": "60436b5dbb",
+   "chapter": "04-dance-music",
+   "stem": "Consider the following statements:",
+   "statements": [
+    "Kathakali is a classical dance of Kerala.",
+    "Kuchipudi is a classical dance of Tamil Nadu."
+   ],
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "1 only",
+   "why": "Kuchipudi is from Andhra Pradesh; Bharatanatyam is the one from Tamil Nadu."
+  },
+  {
+   "id": "6f7e30539c",
+   "chapter": "05-unesco-sites-festivals",
+   "stem": "Which of the following is on UNESCO's list of Intangible Cultural Heritage of Humanity?",
+   "options": [
+    "Kumbh Mela",
+    "Hornbill Festival",
+    "Pushkar Fair",
+    "Onam"
+   ],
+   "answer": "Kumbh Mela",
+   "why": "Kumbh Mela was inscribed in 2017; Durga Puja in Kolkata (2021) and Garba (2023) followed."
+  },
+  {
+   "id": "656a7c63e2",
+   "chapter": "05-unesco-sites-festivals",
+   "stem": "The \"Hoysala sacred ensembles\" on UNESCO's World Heritage list are in",
+   "options": [
+    "Karnataka",
+    "Tamil Nadu",
+    "Andhra Pradesh",
+    "Maharashtra"
+   ],
+   "answer": "Karnataka",
+   "why": "Belur, Halebidu and Somanathapura in Karnataka were inscribed in 2023."
+  },
+  {
+   "id": "45abd05bdd",
+   "chapter": "06-indo-islamic-architecture",
+   "stem": "The Qutub Minar was started by",
+   "options": [
+    "Qutbuddin Aibak",
+    "Iltutmish",
+    "Alauddin Khalji",
+    "Firoz Shah Tughlaq"
+   ],
+   "answer": "Qutbuddin Aibak",
+   "why": "Aibak began it, Iltutmish finished the storeys, and Firoz Shah Tughlaq repaired it."
+  },
+  {
+   "id": "83d94f8069",
+   "chapter": "06-indo-islamic-architecture",
+   "stem": "Gol Gumbaz, with one of the largest domes in the world, is at",
+   "options": [
+    "Bijapur",
+    "Golconda",
+    "Bidar",
+    "Gulbarga"
+   ],
+   "answer": "Bijapur",
+   "why": "It is the tomb of Muhammad Adil Shah of Bijapur, known for its whispering gallery."
+  },
+  {
+   "id": "pyq-2026-d96b84",
+   "chapter": "02-buddhist-art-stupas-caves",
+   "kind": "pyq",
+   "upsc": "2026",
+   "stem": "What does an empty seat represent in early Buddhist iconography ?",
+   "options": [
+    "The meditation of the Buddha",
+    "The Buddha’s First Sermon",
+    "The Buddha’s Mahaparinibbana",
+    "The Buddha’s Mahabhinishkramana"
+   ],
+   "answer": "The meditation of the Buddha",
+   "why": "In early Buddhist art the Buddha was shown by symbols; an empty seat stood for his meditation.",
+   "key_note": "Unofficial key"
+  },
+  {
+   "id": "pyq-2026-1993e1",
+   "chapter": "02-buddhist-art-stupas-caves",
+   "kind": "pyq",
+   "upsc": "2026",
+   "stem": "Which of the following statements on the Amaravati Stupa and its relief sculpture is/are correct ?",
+   "statements": [
+    "It was located in the lower Krishna valley.",
+    "In India, it was next only to the Sanchi Stupa in size.",
+    "The Amaravati school of sculpture made a lasting impact on the later South Indian sculpture, and its products were carried to Sri Lanka and South-east Asia."
+   ],
+   "tail": "Select the answer using the code given below :",
+   "options": [
+    "1 only",
+    "1 and 3 only",
+    "2 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": "1 and 3 only",
+   "why": "Amaravati stood in the lower Krishna valley and its style spread to Sri Lanka and South-east Asia.",
+   "key_note": "Unofficial key"
+  },
+  {
+   "id": "pyq-2026-23fd33",
+   "chapter": "04-dance-music",
+   "kind": "pyq",
+   "upsc": "2026",
+   "stem": "Pandit Mallikarjun Mansur, the famous classical singer from Karnataka, represented the :",
+   "options": [
+    "Agra Gharana",
+    "Gwalior Gharana",
+    "Patiala Gharana",
+    "Jaipur-Atrauli Gharana"
+   ],
+   "answer": "Jaipur-Atrauli Gharana",
+   "why": "Mallikarjun Mansur sang in the Jaipur-Atrauli gharana.",
+   "key_note": "Unofficial key"
+  },
+  {
+   "id": "pyq-2026-88fce1",
+   "chapter": "04-dance-music",
+   "kind": "pyq",
+   "upsc": "2026",
+   "stem": "Which one of the following Carnatic music ragas is similar to Raga Bilawal in Hindustani music ?",
+   "options": [
+    "Nat Bhairavi",
+    "Kamavardhini",
+    "Hanumatodi",
+    "Dheera Shankarabharanam"
+   ],
+   "answer": "Dheera Shankarabharanam",
+   "why": "Dheera Shankarabharanam uses the same notes as the major scale, like Bilawal.",
+   "key_note": "Unofficial key"
+  },
+  {
+   "id": "pyq-2026-75294f",
+   "chapter": "01-temple-architecture",
+   "kind": "pyq",
+   "upsc": "2026",
+   "stem": "Which of the following temples has/have a Nagara-style shikhara ?",
+   "statements": [
+    "Malegitti Shivalaya, Badami",
+    "Huchimalligudi Temple, Aihole",
+    "Dashavatara Temple, Deogarh",
+    "Virupaksha Temple, Pattadakal"
+   ],
+   "tail": "Select the answer using the code given below :",
+   "options": [
+    "1 and 2",
+    "2 and 3",
+    "3 only",
+    "3 and 4"
+   ],
+   "answer": "2 and 3",
+   "why": "Huchimalligudi at Aihole and the Gupta-era Dashavatara temple at Deogarh have curved Nagara towers; Malegitti Shivalaya and Virupaksha at Pattadakal are Dravida.",
+   "key_note": "Unofficial key"
+  },
+  {
+   "id": "pyq-2026-6ea2f6",
+   "chapter": "03-paintings",
+   "kind": "pyq",
+   "upsc": "2026",
+   "stem": "The Hallisalasya painting in the Bagh Caves represents :",
+   "options": [
+    "A joyous folk dance",
+    "Buddha in a meditative pose",
+    "The depiction of Shiva and Parvati on Kailasha",
+    "Samudramanthan (Churning of the Ocean)"
+   ],
+   "answer": "A joyous folk dance",
+   "why": "The Hallisaka scene at Bagh shows a group dance led by a man with women musicians.",
+   "key_note": "Unofficial key"
+  },
+  {
+   "id": "pyq-2026-25f932",
+   "chapter": "05-unesco-sites-festivals",
+   "kind": "pyq",
+   "upsc": "2026",
+   "stem": "Which one of the following statements with regard to the Moidams, built by the Tai-Ahom kingdom and inscribed as a World Heritage Site by UNESCO, is/are correct ?",
+   "statements": [
+    "They acted as army fortresses.",
+    "They were recreation centres of the Royals and Nobles.",
+    "They were burial grounds of the Royals and Nobles.",
+    "They were battle drill centres of the Royals and Nobles."
+   ],
+   "tail": "Select the answer using the code given below :",
+   "options": [
+    "1 only",
+    "1 and 3",
+    "3 only",
+    "2 and 4"
+   ],
+   "answer": "3 only",
+   "why": "The Moidams of Charaideo are royal burial mounds of the Ahoms.",
+   "key_note": "Unofficial key"
+  },
+  {
+   "id": "pyq-2025-9c6daa",
+   "chapter": "04-dance-music",
+   "kind": "pyq",
+   "upsc": "2025",
+   "stem": "The first Gandharva Mahavidyalaya, a music training school, was set up in 1901 by Vishnu Digambar Paluskar in",
+   "options": [
+    "Delhi",
+    "Gwalior",
+    "Ujjain",
+    "Lahore"
+   ],
+   "answer": "Lahore",
+   "why": "Vishnu Digambar Paluskar opened the first Gandharva Mahavidyalaya at Lahore in 1901.",
+   "key_note": "Unofficial key"
+  },
+  {
+   "id": "pyq-2024-7728d6",
+   "chapter": "05-unesco-sites-festivals",
+   "kind": "pyq",
+   "upsc": "2024",
+   "stem": "Which one of the following was the latest inclusion in the Intangible Cultural Heritage List of UNESCO ?",
+   "options": [
+    "Chhau dance",
+    "Durga puja",
+    "Garba dance",
+    "Kumbh mela"
+   ],
+   "answer": "Garba dance",
+   "why": "Garba of Gujarat was added to the intangible heritage list in December 2023."
+  },
+  {
+   "id": "pyq-2024-e121d7",
+   "chapter": "04-dance-music",
+   "kind": "pyq",
+   "upsc": "2024",
+   "stem": "Which one of the following is a work attributed to playwright Bhasa ?",
+   "options": [
+    "Kavyalankara",
+    "Natyashastra",
+    "Madhyama-vyayoga",
+    "Mahabhashya"
+   ],
+   "answer": "Madhyama-vyayoga",
+   "why": "Madhyama-vyayoga is one of the plays credited to Bhasa."
+  },
+  {
+   "id": "pyq-2023-a4d5fc",
+   "chapter": "02-buddhist-art-stupas-caves",
+   "kind": "pyq",
+   "upsc": "2023",
+   "stem": "Consider the following pairs : Site        Well known for",
+   "statements": [
+    "Besnagar : Shaivite cave shrine",
+    "Bhaja : Buddhist cave shrine",
+    "Sittanavasal : Jain cave shrine"
+   ],
+   "tail": "How many of the above pairs are correctly matched?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "answer": "Only two",
+   "why": "Bhaja has Buddhist caves and Sittanavasal a Jain cave; Besnagar is known for the Vaishnava Heliodorus pillar, not a Shaiva cave."
+  },
+  {
+   "id": "pyq-2022-d8133f",
+   "chapter": "01-temple-architecture",
+   "kind": "pyq",
+   "upsc": "2022",
+   "stem": "The Prime Minister recently inaugurated the new Circuit House near Somnath Temple at Veraval. Which of the following statements are correct regarding Somnath Temple ?",
+   "statements": [
+    "Somnath Temple is one of the Jyotirlinga shrines.",
+    "A description of Somnath Temple was given by Al-Biruni.",
+    "Pran Pratishtha of Somnath Temple (installation of the present day temple) was done by President S. Radhakrishnan."
+   ],
+   "tail": "Select the correct answer using the code given below :",
+   "options": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": "1 and 2 only",
+   "why": "Somnath is a Jyotirlinga and Al-Biruni described it; the rebuilt temple was consecrated in 1951 by President Rajendra Prasad."
+  },
+  {
+   "id": "pyq-2021-48aa40",
+   "chapter": "01-temple-architecture",
+   "kind": "pyq",
+   "upsc": "2021",
+   "stem": "With reference to Chausath Yogini Temple situated near Morena, consider the following statements :",
+   "statements": [
+    "It is a circular temple built during the reign of Kachchhapaghata Dynasty.",
+    "It is the only circular temple built in India.",
+    "It was meant to promote the Vaishnava cult in the region.",
+    "Its design has given rise to a popular belief that it was the inspiration behind the Indian Parliament building."
+   ],
+   "tail": "Which of the statements given above are correct?",
+   "options": [
+    "1 and 2",
+    "2 and 3 only",
+    "1 and 4",
+    "2, 3 and 4"
+   ],
+   "answer": "1 and 4",
+   "why": "The Chausath Yogini temple at Mitaoli was built under the Kachchhapaghatas and is said to have inspired the old Parliament House; it is a yogini (Shakta-Shaiva) shrine and not the only circular temple."
+  },
+  {
+   "id": "pyq-2021-3bc630",
+   "chapter": "02-buddhist-art-stupas-caves",
+   "kind": "pyq",
+   "upsc": "2021",
+   "stem": "Which one of the following statements is correct?",
+   "options": [
+    "Ajanta Caves lie in the gorge of Waghora river.",
+    "Sanchi Stupa lies in the gorge of Chambal river.",
+    "Pandu-lena Cave Shrines lie in the gorge of Narmada river.",
+    "Amaravati Stupa lies in the gorge of Godavari river."
+   ],
+   "answer": "Ajanta Caves lie in the gorge of Waghora river.",
+   "why": "The Ajanta caves are cut in a horseshoe bend of the Waghora river."
+  },
+  {
+   "id": "pyq-2021-61325d",
+   "chapter": "04-dance-music",
+   "kind": "pyq",
+   "upsc": "2021",
+   "stem": "With reference to India, the terms 'Halbi, Ho and Kui' pertain to",
+   "options": [
+    "dance forms of Northwest India",
+    "musical instruments",
+    "pre-historic cave paintings",
+    "tribal languages"
+   ],
+   "answer": "tribal languages",
+   "why": "Halbi, Ho and Kui are tribal languages of central and eastern India."
+  },
+  {
+   "id": "pyq-2020-861545",
+   "chapter": "02-buddhist-art-stupas-caves",
+   "kind": "pyq",
+   "upsc": "2020",
+   "stem": "With reference to the cultural history of India, which one of the following is the correct description of the term ‘paramitas’ ?",
+   "options": [
+    "The earliest Dharmashastra texts written in aphoristic (sutra) style",
+    "Philosophical schools that did not accept the authority of Vedas",
+    "Perfections whose attainment led to the Bodhisattva path",
+    "Powerful merchant guilds of early medieval South India"
+   ],
+   "answer": "Perfections whose attainment led to the Bodhisattva path",
+   "why": "Paramitas are perfections such as generosity and wisdom on the Bodhisattva path."
+  },
+  {
+   "id": "pyq-2020-319fe1",
+   "chapter": "02-buddhist-art-stupas-caves",
+   "kind": "pyq",
+   "upsc": "2020",
+   "stem": "With reference to the cultural history of India, consider the following pairs :",
+   "statements": [
+    "Parivrajaka — Renunciant and Wanderer",
+    "Shramana — Priest with a high status",
+    "Upasaka — Lay follower of Buddhism"
+   ],
+   "tail": "Which of the pairs given above are correctly matched ?",
+   "options": [
+    "1 and 2 only",
+    "1 and 3 only",
+    "2 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": "1 and 3 only",
+   "why": "A parivrajaka was a wandering renouncer and an upasaka a lay Buddhist; shramanas were ascetics, not high-status priests."
+  },
+  {
+   "id": "pyq-2020-ae7628",
+   "chapter": "05-unesco-sites-festivals",
+   "kind": "pyq",
+   "upsc": "2020",
+   "stem": "With reference to the history of India, consider the following pairs : Famous Place — Present State",
+   "statements": [
+    "Bhilsa — Madhya Pradesh",
+    "Dwarasamudra — Maharashtra",
+    "Girinagar — Gujarat",
+    "Sthanesvara — Uttar Pradesh"
+   ],
+   "tail": "Which of the pairs given above are correctly matched ?",
+   "options": [
+    "1 and 3 only",
+    "1 and 4 only",
+    "2 and 3 only",
+    "2 and 4 only"
+   ],
+   "answer": "1 and 3 only",
+   "why": "Bhilsa (Vidisha) is in Madhya Pradesh and Girinagar (Girnar) in Gujarat; Dwarasamudra is in Karnataka and Sthanesvara in Haryana."
+  },
+  {
+   "id": "pyq-2019-d8c4bd",
+   "chapter": "01-temple-architecture",
+   "kind": "pyq",
+   "upsc": "2019",
+   "stem": "Building 'Kalyaana Mandapas' was a notable feature in the temple construction in the kingdom of",
+   "options": [
+    "Chalukya",
+    "Chandela",
+    "Rashtrakuta",
+    "Vijayanagara"
+   ],
+   "answer": "Vijayanagara",
+   "why": "Kalyana mandapas, halls for the marriage of god and goddess, are a mark of Vijayanagara temples."
+  },
+  {
+   "id": "pyq-2019-8496ac",
+   "chapter": "04-dance-music",
+   "kind": "pyq",
+   "upsc": "2019",
+   "stem": "With reference to Mian Tansen, which one of the following statements is not correct?",
+   "options": [
+    "Tansen was the title given to him by Emperor Akbar.",
+    "Tansen composed Dhrupads on Hindu gods and goddesses.",
+    "Tansen composed songs on his patrons.",
+    "Tansen invented many Ragas."
+   ],
+   "answer": "Tansen was the title given to him by Emperor Akbar.",
+   "why": "Tansen got his title from Raja Vikramajit of Gwalior, not from Akbar."
+  },
+  {
+   "id": "pyq-2019-3a6bb5",
+   "chapter": "03-paintings",
+   "kind": "pyq",
+   "upsc": "2019",
+   "stem": "Who among the following Mughal Emperors shifted emphasis from illustrated manuscripts to album and individual portrait?",
+   "options": [
+    "Humayun",
+    "Akbar",
+    "Jahangir",
+    "Shah Jahan"
+   ],
+   "answer": "Jahangir",
+   "why": "Jahangir moved Mughal painting from illustrated books to albums and single portraits."
+  },
+  {
+   "id": "pyq-2018-612518",
+   "chapter": "04-dance-music",
+   "kind": "pyq",
+   "upsc": "2018",
+   "stem": "Consider the following pairs : Tradition — State",
+   "statements": [
+    "Chapchar Kut festival — Mizoram",
+    "Khongjom Parba ballad — Manipur",
+    "Thang-Ta dance — Sikkim"
+   ],
+   "tail": "Which of the pairs given above is/are correct ?",
+   "options": [
+    "1 only",
+    "1 and 2",
+    "3 only",
+    "2 and 3"
+   ],
+   "answer": "1 and 2",
+   "why": "Chapchar Kut is from Mizoram and Khongjom Parba from Manipur; Thang-Ta is a Manipuri martial art."
+  },
+  {
+   "id": "pyq-2018-eb0965",
+   "chapter": "03-paintings",
+   "kind": "pyq",
+   "upsc": "2018",
+   "stem": "The well-known painting “Bani Thani” belongs to the",
+   "options": [
+    "Bundi school",
+    "Jaipur school",
+    "Kangra school",
+    "Kishangarh school"
+   ],
+   "answer": "Kishangarh school",
+   "why": "Bani Thani, painted by Nihal Chand, is from the Kishangarh school."
+  },
+  {
+   "id": "pyq-2018-4113a5",
+   "chapter": "04-dance-music",
+   "kind": "pyq",
+   "upsc": "2018",
+   "stem": "With reference to cultural history of India, consider the following statements :",
+   "statements": [
+    "Most of the Tyagaraja Kritis are devotional songs in praise of Lord Krishna.",
+    "Tyagaraja created several new ragas.",
+    "Annamacharya and Tyagaraja are contemporaries.",
+    "Annamacharya kirtanas are devotional songs in praise of Lord Venkateshwara."
+   ],
+   "tail": "Which of the statements given above are correct ?",
+   "options": [
+    "1 and 3 only",
+    "2 and 4 only",
+    "1, 2 and 3",
+    "2, 3 and 4"
+   ],
+   "answer": "2 and 4 only",
+   "why": "Tyagaraja's kritis praise Rama and he created new ragas; Annamacharya (15th c.) sang of Venkateshwara long before him."
+  },
+  {
+   "id": "pyq-2018-422256",
+   "chapter": "05-unesco-sites-festivals",
+   "kind": "pyq",
+   "upsc": "2018",
+   "stem": "Consider the following pairs : Craft Heritage of",
+   "statements": [
+    "Puthukkuli shawls — Tamil Nadu",
+    "Sujni embroidery — Maharashtra",
+    "Uppada Jamdani saris — Karnataka"
+   ],
+   "tail": "Which of the pairs given above is/are correct ?",
+   "options": [
+    "1 only",
+    "1 and 2",
+    "3 only",
+    "2 and 3"
+   ],
+   "answer": "1 only",
+   "why": "Puthukkuli shawls are Toda work of the Nilgiris; Sujni is from Bihar and Uppada Jamdani from Andhra Pradesh."
+  },
+  {
+   "id": "pyq-2018-4ff860",
+   "chapter": "02-buddhist-art-stupas-caves",
+   "kind": "pyq",
+   "upsc": "2018",
+   "stem": "With reference to Indian history, who among the following is a future Buddha, yet to come to save the world ?",
+   "options": [
+    "Avalokiteshvara",
+    "Lokesvara",
+    "Maitreya",
+    "Padmapani"
+   ],
+   "answer": "Maitreya",
+   "why": "Maitreya is the Buddha yet to come."
+  },
+  {
+   "id": "pyq-2017-0f06c1",
+   "chapter": "03-paintings",
+   "kind": "pyq",
+   "upsc": "2017",
+   "stem": "The painting of Bodhisattva Padmapani is one of the most famous and oft-illustrated paintings at",
+   "options": [
+    "Ajanta",
+    "Badami",
+    "Bagh",
+    "Ellora"
+   ],
+   "answer": "Ajanta",
+   "why": "The Bodhisattva Padmapani mural is in Cave 1 at Ajanta."
+  },
+  {
+   "id": "pyq-2017-3c1776",
+   "chapter": "05-unesco-sites-festivals",
+   "kind": "pyq",
+   "upsc": "2017",
+   "stem": "Consider the following pairs : Traditions      Communities",
+   "statements": [
+    "Chaliha Sahib Festival – Sindhis",
+    "Nanda Raj Jaat Yatra – Gonds",
+    "Wari-Warkari – Santhals"
+   ],
+   "tail": "Which of the pairs given above is/are correctly matched ?",
+   "options": [
+    "1 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "None of the above"
+   ],
+   "answer": "1 only",
+   "why": "Chaliha Sahib is a Sindhi festival; Nanda Raj Jaat is a Garhwal pilgrimage and the wari belongs to the Varkaris of Maharashtra."
+  },
+  {
+   "id": "pyq-2017-a5c39d",
+   "chapter": "01-temple-architecture",
+   "kind": "pyq",
+   "upsc": "2017",
+   "stem": "Which of the following is/are famous for Sun temples ?",
+   "statements": [
+    "Arasavalli",
+    "Amarakantak",
+    "Omkareshwar"
+   ],
+   "tail": "Select the correct answer using the code given below :",
+   "options": [
+    "1 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": "1 only",
+   "why": "Arasavalli in Andhra Pradesh has a Sun temple; Amarkantak and Omkareshwar are Shaiva and Narmada shrines."
+  },
+  {
+   "id": "pyq-2016-a6b08a",
+   "chapter": "02-buddhist-art-stupas-caves",
+   "kind": "pyq",
+   "upsc": "2016",
+   "stem": "What is/are common to the two historical places known as Ajanta and Mahabalipuram?",
+   "statements": [
+    "Both were built in the same period.",
+    "Both belong to the same religious denomination.",
+    "Both have rock-cut monuments."
+   ],
+   "tail": "Select the correct answer using the code given below.",
+   "options": [
+    "1 and 2 only",
+    "3 only",
+    "1 and 3 only",
+    "None of the statements given above is correct"
+   ],
+   "answer": "3 only",
+   "why": "Both have rock-cut monuments, but Ajanta is Buddhist and older, Mahabalipuram Hindu and Pallava."
+  },
+  {
+   "id": "pyq-2016-79737a",
+   "chapter": "02-buddhist-art-stupas-caves",
+   "kind": "pyq",
+   "upsc": "2016",
+   "stem": "With reference to the cultural history of India, the memorizing of chronicles, dynastic histories and epic tales was the profession of who of the following?",
+   "options": [
+    "Shramana",
+    "Parivraajaka",
+    "Agrahaarika",
+    "Maagadha"
+   ],
+   "answer": "Parivraajaka",
+   "why": "The magadhas and sutas recited chronicles and dynastic tales."
+  },
+  {
+   "id": "pyq-2015-7a1b42",
+   "chapter": "01-temple-architecture",
+   "kind": "pyq",
+   "upsc": "2015",
+   "stem": "With reference to the art and archaeological history of India, which one among the following was made earliest?",
+   "options": [
+    "Lingaraja Temple at Bhubaneswar",
+    "Rock-cut Elephant at Dhauli",
+    "Rock-cut Monuments at Mahabalipuram",
+    "Varaha Image at Udayagiri"
+   ],
+   "answer": "Rock-cut Elephant at Dhauli",
+   "why": "The Dhauli elephant is Mauryan (3rd c. BCE); the Udayagiri Varaha is Gupta, Mahabalipuram Pallava, Lingaraja later still."
+  },
+  {
+   "id": "pyq-2015-093cd6",
+   "chapter": "05-unesco-sites-festivals",
+   "kind": "pyq",
+   "upsc": "2015",
+   "stem": "Which one of the following was given classical language status recently?",
+   "options": [
+    "Odia",
+    "Konkani",
+    "Bhojpuri",
+    "Assamese"
+   ],
+   "answer": "Odia",
+   "why": "Odia became a classical language in 2014."
+  },
+  {
+   "id": "pyq-2015-d6844e",
+   "chapter": "03-paintings",
+   "kind": "pyq",
+   "upsc": "2015",
+   "stem": "Kalamkari painting refers to",
+   "options": [
+    "a hand-painted cotton textile in South India",
+    "a handmade drawing on bamboo handicrafts in North-East India",
+    "a block-painted woollen cloth in Western Himalayan region of India",
+    "a hand-painted decorative silk cloth in North-Western India"
+   ],
+   "answer": "a hand-painted cotton textile in South India",
+   "why": "Kalamkari is hand-painted or block-printed cotton cloth from Andhra Pradesh."
+  },
+  {
+   "id": "pyq-2015-b6f573",
+   "chapter": "05-unesco-sites-festivals",
+   "kind": "pyq",
+   "upsc": "2015",
+   "stem": "Which of the following has/have been accorded ‘Geographical Indication’ status?",
+   "statements": [
+    "Banaras Brocades and Sarees",
+    "Rajasthani Daal-Bati-Churma",
+    "Tirupathi Laddu"
+   ],
+   "tail": "Select the correct answer using the code given below.",
+   "options": [
+    "1 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": "1 and 3 only",
+   "why": "Banaras brocades and the Tirupati laddu have GI tags; dal-bati-churma does not."
+  },
+  {
+   "id": "pyq-2014-e546d5",
+   "chapter": "05-unesco-sites-festivals",
+   "kind": "pyq",
+   "upsc": "2014",
+   "stem": "Consider the following languages :",
+   "statements": [
+    "Gujarati",
+    "Kannada",
+    "Telugu"
+   ],
+   "tail": "Which of the above has/have been declared as 'Classical Language/Languages' by the Government?",
+   "options": [
+    "1 and 2 only",
+    "3 only",
+    "2 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": "2 and 3 only",
+   "why": "Kannada and Telugu were declared classical in 2008; Gujarati is not."
+  },
+  {
+   "id": "pyq-2014-22c92d",
+   "chapter": "05-unesco-sites-festivals",
+   "kind": "pyq",
+   "upsc": "2014",
+   "stem": "In medieval India, the designations ‘Mahattara’ and ‘Pattakila’ were used for",
+   "options": [
+    "military officers",
+    "village headmen",
+    "specialists in Vedic rituals",
+    "chiefs of craft guilds"
+   ],
+   "answer": "village headmen",
+   "why": "Mahattara and pattakila were village headmen in early medieval records."
+  },
+  {
+   "id": "pyq-2014-f9bc28",
+   "chapter": "01-temple-architecture",
+   "kind": "pyq",
+   "upsc": "2014",
+   "stem": "With reference to the cultural history of India, the term ‘Panchayatan’ refers to",
+   "options": [
+    "an assembly of village elders",
+    "a religious sect",
+    "a style of temple construction",
+    "an administrative functionary"
+   ],
+   "answer": "a style of temple construction",
+   "why": "A panchayatana temple has a main shrine with four smaller shrines at the corners."
+  },
+  {
+   "id": "pyq-2014-6864aa",
+   "chapter": "05-unesco-sites-festivals",
+   "kind": "pyq",
+   "upsc": "2014",
+   "stem": "Consider the following towns of India :",
+   "statements": [
+    "Bhadrachalam",
+    "Chanderi",
+    "Kancheepuram",
+    "Karnal"
+   ],
+   "tail": "Which of the above are famous for the production of traditional sarees/fabric?",
+   "options": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "1, 2 and 3",
+    "1, 3 and 4"
+   ],
+   "answer": "2 and 3 only",
+   "why": "Chanderi and Kanchipuram are known for their saris."
+  },
+  {
+   "id": "pyq-2014-ee5177",
+   "chapter": "04-dance-music",
+   "kind": "pyq",
+   "upsc": "2014",
+   "stem": "With reference to the famous Sattriya dance, consider the following statements :",
+   "statements": [
+    "Sattriya is a combination of music, dance and drama.",
+    "It is a centuries-old living tradition of Vaishnavites of Assam.",
+    "It is based on classical Ragas and Talas of devotional songs composed by Tulsidas, Kabir and Mirabai."
+   ],
+   "tail": "Which of the statements given above is/are correct?",
+   "options": [
+    "1 only",
+    "1 and 2 only",
+    "2 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": "1 and 2 only",
+   "why": "Sattriya, from the Vaishnava sattras of Assam, combines music, dance and drama, set to Sankaradeva's songs."
+  },
+  {
+   "id": "pyq-2014-7ebf78",
+   "chapter": "02-buddhist-art-stupas-caves",
+   "kind": "pyq",
+   "upsc": "2014",
+   "stem": "With reference to the Indian history of art and culture, consider the following pairs : Famous work of sculpture",
+   "statements": [
+    "A grand image of Buddha’s Mahaparinirvana with numerous celestial musicians above and the sorrowful figures of his followers below : Ajanta",
+    "A huge image of Varaha Avatar (boar incarnation) of Vishnu, as he rescues Goddess Earth from the deep and chaotic waters, sculpted on rock : Mount Abu",
+    "“Arjuna’s Penance”/“Descent of Ganga” sculpted on the surface of huge boulders : Mamallapuram"
+   ],
+   "tail": "Which of the pairs given above is/are correctly matched?",
+   "options": [
+    "1 and 2 only",
+    "3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": "1 and 3 only",
+   "why": "The Mahaparinirvana scene is at Ajanta and Arjuna's Penance at Mamallapuram; the great Varaha is at Udayagiri, not Mount Abu."
+  },
+  {
+   "id": "pyq-2014-0bf371",
+   "chapter": "04-dance-music",
+   "kind": "pyq",
+   "upsc": "2014",
+   "stem": "With reference to India’s culture and tradition, what is ‘Kalaripayattu’?",
+   "options": [
+    "It is an ancient Bhakti cult of Shaivism still prevalent in some parts of South India",
+    "It is an ancient style bronze and brasswork still found in southern part of Coromandel area",
+    "It is an ancient form of dance-drama and a living tradition in the northern part of Malabar",
+    "It is an ancient martial art and a living tradition in some parts of South India"
+   ],
+   "answer": "It is an ancient martial art and a living tradition in some parts of South India",
+   "why": "Kalaripayattu is a martial art of Kerala."
+  },
+  {
+   "id": "pyq-2014-befee1",
+   "chapter": "04-dance-music",
+   "kind": "pyq",
+   "upsc": "2014",
+   "stem": "Consider the following pairs :",
+   "statements": [
+    "Garba : Gujarat",
+    "Mohiniattam : Odisha",
+    "Yakshagana : Karnataka"
+   ],
+   "tail": "Which of the pairs given above is/are correctly matched?",
+   "options": [
+    "1 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": "1 and 3 only",
+   "why": "Garba is from Gujarat and Yakshagana from Karnataka; Mohiniattam is from Kerala."
+  },
+  {
+   "id": "pyq-2014-d7927e",
+   "chapter": "01-temple-architecture",
+   "kind": "pyq",
+   "upsc": "2014",
+   "stem": "With reference to Buddhist history, tradition and culture in India, consider the following pairs : Famous shrine",
+   "statements": [
+    "Tabo monastery and temple complex : Spiti Valley",
+    "Lhotsava Lhakhang temple, Nako : Zanskar Valley",
+    "Alchi temple complex : Ladakh"
+   ],
+   "tail": "Which of the pairs given above is/are correctly matched?",
+   "options": [
+    "1 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": "1 and 3 only",
+   "why": "Tabo is in Spiti and Alchi in Ladakh; the Nako temple is in Kinnaur, not Zanskar."
+  },
+  {
+   "id": "pyq-2014-80cbf9",
+   "chapter": "04-dance-music",
+   "kind": "pyq",
+   "upsc": "2014",
+   "stem": "A community of people called Manganiyars is well-known for their",
+   "options": [
+    "martial arts in North-East India",
+    "musical tradition in North-West India",
+    "classical vocal music in South India",
+    "pietra dura tradition in Central India"
+   ],
+   "answer": "musical tradition in North-West India",
+   "why": "The Manganiyars are hereditary folk musicians of the Thar desert."
+  },
+  {
+   "id": "pyq-2013-b8f114",
+   "chapter": "02-buddhist-art-stupas-caves",
+   "kind": "pyq",
+   "upsc": "2013",
+   "stem": "With reference to the history of Indian rock-cut architecture, consider the following statements:",
+   "statements": [
+    "The caves at Badami are the oldest surviving rock-cut caves in India.",
+    "The Barabar rock-cut caves were originally made for Ajivikas by Emperor Chandragupta Maurya.",
+    "At Ellora, caves were made for different faiths."
+   ],
+   "tail": "Which of the statements given above is/are correct?",
+   "options": [
+    "1 only",
+    "2 and 3 only",
+    "3 only",
+    "1, 2 and 3"
+   ],
+   "answer": "3 only",
+   "why": "Ellora has Buddhist, Hindu and Jain caves; the Barabar caves were given to the Ajivikas by Ashoka, and are older than Badami."
+  },
+  {
+   "id": "pyq-2013-8b5843",
+   "chapter": "02-buddhist-art-stupas-caves",
+   "kind": "pyq",
+   "upsc": "2013",
+   "stem": "Some Buddhist rock-cut caves are called Chaityas, while the others are called Viharas. What is the difference between the two?",
+   "options": [
+    "Vihara is a place of worship, while Chaitya is the dwelling place of the monks",
+    "Chaitya is a place of worship, while Vihara is the dwelling place of the monks",
+    "Chaitya is the stupa at the far end of the cave, while Vihara is the hall axial to it",
+    "There is no material difference between the two"
+   ],
+   "answer": "Chaitya is a place of worship, while Vihara is the dwelling place of the monks",
+   "why": "A chaitya is a prayer hall with a stupa; a vihara is where monks live."
+  },
+  {
+   "id": "pyq-2013-1e1eb7",
+   "chapter": "02-buddhist-art-stupas-caves",
+   "kind": "pyq",
+   "upsc": "2013",
+   "stem": "Consider the following historical places :",
+   "statements": [
+    "Ajanta Caves",
+    "Lepakshi Temple",
+    "Sanchi Stupa"
+   ],
+   "tail": "Which of the above places is/are also known for mural paintings?",
+   "options": [
+    "1 only",
+    "1 and 2 only",
+    "1, 2 and 3",
+    "None"
+   ],
+   "answer": "1 and 2 only",
+   "why": "Ajanta and Lepakshi have murals; Sanchi is known for carved gateways."
+  },
+  {
+   "id": "pyq-2013-ae7a3b",
+   "chapter": "05-unesco-sites-festivals",
+   "kind": "pyq",
+   "upsc": "2013",
+   "stem": "Consider the following pairs: Tribe State",
+   "statements": [
+    "Limboo (Limbu) : Sikkim",
+    "Karbi : Himachal Pradesh",
+    "Dongaria Kondh : Odisha",
+    "Bonda : Tamil Nadu"
+   ],
+   "tail": "Which of the above pairs are correctly matched?",
+   "options": [
+    "1 and 3 only",
+    "2 and 4 only",
+    "1, 3 and 4 only",
+    "1, 2, 3 and 4"
+   ],
+   "answer": "1 and 3 only",
+   "why": "Limbus live in Sikkim and Dongaria Kondhs in Odisha; Karbis are in Assam and Bondas in Odisha."
+  },
+  {
+   "id": "pyq-2013-c5bae5",
+   "chapter": "02-buddhist-art-stupas-caves",
+   "kind": "pyq",
+   "upsc": "2013",
+   "stem": "In the context of cultural history of India, a pose in dance and dramatics called ‘Tribhanga’ has been a favourite of Indian artists from ancient times till today. Which one of the following statements best describes this pose?",
+   "options": [
+    "One leg is bent and the body is slightly but oppositely curved at waist and neck",
+    "Facial expressions, hand gestures and make-up are combined to symbolize certain epic or historic characters",
+    "Movements of body, face and hands are used to express oneself or to tell a story",
+    "A little smile, slightly curved waist and certain hand gestures are emphasized to express the feelings of love or eroticism"
+   ],
+   "answer": "One leg is bent and the body is slightly but oppositely curved at waist and neck",
+   "why": "Tribhanga bends the body in three places: knee, waist and neck, in opposite directions."
+  },
+  {
+   "id": "pyq-2012-040247",
+   "chapter": "01-temple-architecture",
+   "kind": "pyq",
+   "upsc": "2012",
+   "stem": "The Nagara, the Dravida and the Vesara are the",
+   "options": [
+    "three main racial groups of the Indian subcontinent",
+    "three main linguistic divisions into which the languages of India can be classified",
+    "three main styles of Indian temple architecture",
+    "three main musical Gharanas prevalent in India"
+   ],
+   "answer": "three main styles of Indian temple architecture",
+   "why": "Nagara (north), Dravida (south) and Vesara (mixed) are the three temple styles."
+  },
+  {
+   "id": "pyq-2012-eba610",
+   "chapter": "04-dance-music",
+   "kind": "pyq",
+   "upsc": "2012",
+   "stem": "With reference to Dhrupad, one of the major traditions of India that has been kept alive for centuries, which of the following statements are correct?",
+   "statements": [
+    "Dhrupad originated and developed in the Rajput kingdoms during the Mughal period.",
+    "Dhrupad is primarily a devotional and spiritual music.",
+    "Dhrupad Alap uses Sanskrit syllables from Mantras."
+   ],
+   "tail": "Select the correct answer using the codes given below :",
+   "options": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "1, 2 and 3",
+    "None of the above is correct"
+   ],
+   "answer": "2 and 3 only",
+   "why": "Dhrupad is devotional music, and its alap uses syllables drawn from mantras."
+  },
+  {
+   "id": "pyq-2012-2f6333",
+   "chapter": "04-dance-music",
+   "kind": "pyq",
+   "upsc": "2012",
+   "stem": "How do you distinguish between Kuchipudi and Bharatanatyam dances?",
+   "statements": [
+    "Dancers occasionally speaking dialogues is found in Kuchipudi dance but not in Bharatanatyam.",
+    "Dancing on the brass plate by keeping the feet on its edges is a feature of Bharatanatyam but Kuchipudi dance does not have such a form of movements."
+   ],
+   "tail": "Which of the statements given above is/are correct?",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "1 only",
+   "why": "Kuchipudi dancers sometimes speak lines, and the dance on the rim of a brass plate (tarangam) belongs to Kuchipudi, not Bharatanatyam."
+  },
+  {
+   "id": "pyq-2012-5f0f30",
+   "chapter": "02-buddhist-art-stupas-caves",
+   "kind": "pyq",
+   "upsc": "2012",
+   "stem": "Lord Buddha's image is sometimes shown with the hand gesture called 'Bhumisparsha Mudra'. It symbolizes",
+   "options": [
+    "Buddha's calling of the Earth to watch over Māra and to prevent Māra from disturbing his meditation",
+    "Buddha's calling of the Earth to witness his purity and chastity despite the temptations of Māra",
+    "Buddha's reminder to his followers that they all arise from the Earth and finally dissolve into the Earth, and thus this life is transitory",
+    "Both the statements (a) and (b) are correct in this context"
+   ],
+   "answer": "Buddha's calling of the Earth to witness his purity and chastity despite the temptations of Māra",
+   "why": "In bhumisparsha mudra the Buddha touches the earth to call it to witness his resolve against Mara."
+  },
+  {
+   "id": "pyq-2010-330cb3",
+   "chapter": "02-buddhist-art-stupas-caves",
+   "kind": "pyq",
+   "upsc": "2010",
+   "stem": "There are only two known examples of cave paintings of the Gupta period in ancient India. One of these is paintings of Ajanta caves. Where is the other surviving example of Gupta paintings?",
+   "options": [
+    "Bagh caves",
+    "Ellora caves",
+    "Lomas Rishi cave",
+    "Nasik caves"
+   ],
+   "answer": "Bagh caves",
+   "why": "The Bagh caves in Madhya Pradesh hold the other surviving Gupta-age murals."
+  },
+  {
+   "id": "pyq-2009-23a051",
+   "chapter": "04-dance-music",
+   "kind": "pyq",
+   "upsc": "2009",
+   "stem": "The brothers Umakant and Ramakant Gundecha are",
+   "options": [
+    "Dhrupad vocalists",
+    "Kathak dancers",
+    "Sarod maestros",
+    "Tabla players"
+   ],
+   "answer": "Dhrupad vocalists",
+   "why": "The Gundecha brothers were Dhrupad singers of the Dagar tradition."
+  },
+  {
+   "id": "pyq-2009-5fcc6e",
+   "chapter": "02-buddhist-art-stupas-caves",
+   "kind": "pyq",
+   "upsc": "2009",
+   "stem": "In which State is the Buddhist site Tabo Monastery located?",
+   "options": [
+    "Arunachal Pradesh",
+    "Himachal Pradesh",
+    "Sikkim",
+    "Uttarakhand"
+   ],
+   "answer": "Himachal Pradesh",
+   "why": "Tabo monastery is in Spiti, Himachal Pradesh."
+  },
+  {
+   "id": "pyq-2009-4b165a",
+   "chapter": "05-unesco-sites-festivals",
+   "kind": "pyq",
+   "upsc": "2009",
+   "stem": "Mahamasthakabhisheka, a great religious event, is associated with and done for who of the following?",
+   "options": [
+    "Bahubali",
+    "Buddha",
+    "Mahavir",
+    "Nataraja"
+   ],
+   "answer": "Bahubali",
+   "why": "The Mahamastakabhisheka anoints the Bahubali (Gommateshwara) statue at Shravanabelagola."
+  },
+  {
+   "id": "pyq-2009-ec6106",
+   "chapter": "04-dance-music",
+   "kind": "pyq",
+   "upsc": "2009",
+   "stem": "Match List I with List II and select the correct answer using the code given below the lists:\nList I (Famous person)\nA. Amrita Sher-Gil\nB. Bhimsen Joshi\nC. Rukmini Devi Arundale\nD. Suryakant Tripathi Nirala\nList II (Well-known as)\n1. Dancer\n2. Painter\n3. Poet\n4. Singer",
+   "options": [
+    "A-2 B-1 C-4 D-3",
+    "A-2 B-4 C-1 D-3",
+    "A-3 B-1 C-4 D-2",
+    "A-3 B-4 C-1 D-2"
+   ],
+   "answer": "A-2 B-4 C-1 D-3",
+   "why": "Amrita Sher-Gil painted, Bhimsen Joshi sang, Rukmini Devi Arundale danced and Nirala wrote poetry."
+  },
+  {
+   "id": "pyq-2009-d04d24",
+   "chapter": "05-unesco-sites-festivals",
+   "kind": "pyq",
+   "upsc": "2009",
+   "stem": "Among the following, who are the Agaria community ?",
+   "options": [
+    "A traditional toddy tappers community of Andhra Pradesh",
+    "A traditional fishing community of Maharashtra",
+    "A traditional silk-weaving community of Karnataka",
+    "A traditional salt pan workers community of Gujarat"
+   ],
+   "answer": "A traditional salt pan workers community of Gujarat",
+   "why": "The Agarias work the salt pans of the Little Rann of Kutch."
+  },
+  {
+   "id": "pyq-2009-d53960",
+   "chapter": "05-unesco-sites-festivals",
+   "kind": "pyq",
+   "upsc": "2009",
+   "stem": "Recently, which one of the following was included in the UNESCO's World Heritage list ?",
+   "options": [
+    "Dilwara Temple",
+    "Kalka-Shimla Railway",
+    "Bhitarkanika Mangrove Area",
+    "Visakhapatnam to Araku valley railway line"
+   ],
+   "answer": "Kalka-Shimla Railway",
+   "why": "The Kalka-Shimla railway was added in 2008 to the Mountain Railways of India listing."
+  },
+  {
+   "id": "pyq-2009-ec033a",
+   "chapter": "01-temple-architecture",
+   "kind": "pyq",
+   "upsc": "2009",
+   "stem": "Where is the famous Virupaksha temple located ?",
+   "options": [
+    "Bhadrachalam",
+    "Chidambaram",
+    "Hampi",
+    "Srikalahasti"
+   ],
+   "answer": "Hampi",
+   "why": "The Virupaksha temple stands at Hampi, the Vijayanagara capital."
+  },
+  {
+   "id": "pyq-2009-9558b2",
+   "chapter": "01-temple-architecture",
+   "kind": "pyq",
+   "upsc": "2009",
+   "stem": "Match List-I with List-II and select the correct answer using the code given below the lists :\nList I (Famous Temple) List II (State)\nA. Vidyashankara temple\n1. Andhra Pradesh\nB. Rajarani temple\n2. Karnataka\nC. Kandariya Mahadeo temple\n3. Madhya Pradesh\nD. Bhimesvara temple\n4. Orissa\nCode : A B C D",
+   "options": [
+    "2 4 3 1",
+    "2 3 4 1",
+    "1 4 3 2",
+    "1 3 4 2"
+   ],
+   "answer": "2 4 3 1",
+   "why": "Vidyashankara is at Sringeri (Karnataka), Rajarani at Bhubaneswar (Odisha), Kandariya Mahadeva at Khajuraho (MP), Bhimesvara in Andhra Pradesh."
+  },
+  {
+   "id": "pyq-2009-51907a",
+   "chapter": "04-dance-music",
+   "kind": "pyq",
+   "upsc": "2009",
+   "stem": "Consider the following statements :",
+   "statements": [
+    "The National School of Drama was set up by Sangeet Natak Akademi in 1959.",
+    "The highest honour conferred by the Sahitya Akademi on a writer is by electing him its Fellow."
+   ],
+   "tail": "Which of the statements given above is/are correct ?",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "Both 1 and 2",
+   "why": "The Sangeet Natak Akademi set up the National School of Drama in 1959, and the Sahitya Akademi's highest honour is its Fellowship."
+  },
+  {
+   "id": "pyq-2009-9fcc0b",
+   "chapter": "03-paintings",
+   "kind": "pyq",
+   "upsc": "2009",
+   "stem": "Consider the following famous names:",
+   "statements": [
+    "Amrita Sher-Gil",
+    "Bikash Bhattacharjee",
+    "N. S. Bendre",
+    "Subodh Gupta Who of the above is/are well known as artist(s)?"
+   ],
+   "options": [
+    "1 only",
+    "1 and 4 only",
+    "2, 3 and 4 only",
+    "1, 2, 3 and 4"
+   ],
+   "answer": "1, 2, 3 and 4",
+   "why": "Amrita Sher-Gil, Bikash Bhattacharjee, N. S. Bendre and Subodh Gupta are all painters."
+  },
+  {
+   "id": "pyq-2008-654076",
+   "chapter": "05-unesco-sites-festivals",
+   "kind": "pyq",
+   "upsc": "2008",
+   "stem": "Recently, the manuscripts of which one of the following have been included in the UNESCO's Memory of World Register?",
+   "options": [
+    "Abhidhamma Pitaka",
+    "Mahabharata",
+    "Ramayana",
+    "Rig-Veda"
+   ],
+   "answer": "Rig-Veda",
+   "why": "Rigveda manuscripts kept at Pune were added to the Memory of the World register in 2007."
+  },
+  {
+   "id": "pyq-2008-ea9f5e",
+   "chapter": "05-unesco-sites-festivals",
+   "kind": "pyq",
+   "upsc": "2008",
+   "stem": "Match List-I with List-II and select the correct answer using the code given below the Lists:\nList-I (Author)\nA. Bankimchandra\nB. Dinabandhu Mitra\nC. Premchand\nList-II (Work)\n1. Shatranj Ke Khilari\n2. Debi Chaudhurani\n3. Nil-Darpan\n4. Chandrakanta",
+   "options": [
+    "A-2 B-4 C-1",
+    "A-3 B-4 C-2",
+    "A-2 B-3 C-1",
+    "A-3 B-1 C-4"
+   ],
+   "answer": "A-2 B-3 C-1",
+   "why": "Bankim wrote Debi Chaudhurani, Dinabandhu Mitra Nil Darpan and Premchand Shatranj ke Khilari."
+  },
+  {
+   "id": "pyq-2008-f8145e",
+   "chapter": "01-temple-architecture",
+   "kind": "pyq",
+   "upsc": "2008",
+   "stem": "Near which one of the following cities are Palitana Temples located?",
+   "options": [
+    "Bhavnagar",
+    "Mount Abu",
+    "Nasik",
+    "Ujjain"
+   ],
+   "answer": "Bhavnagar",
+   "why": "The Jain temples of Shatrunjaya hill at Palitana are near Bhavnagar in Gujarat."
+  },
+  {
+   "id": "pyq-2007-78678f",
+   "chapter": "04-dance-music",
+   "kind": "pyq",
+   "upsc": "2007",
+   "stem": "Match List-I with List-II and select the correct answer using the code given below the lists:\nList-I (Person)\nA. Bhajan Sopori\nB. Birju Maharaj\nC. Priyadarshini Govind\nD. T V Gopalkrishnan\nList-II (Known as)\n1. Bharatanatyam Dancer\n2. Exponent of Santoor\n3. Mridangam Maestro\n4. Kathak Dancer\nCodes:",
+   "options": [
+    "A-2 B-1 C-4 D-3",
+    "A-3 B-1 C-4 D-2",
+    "A-2 B-4 C-1 D-3",
+    "A-3 B-4 C-1 D-2"
+   ],
+   "answer": "A-2 B-4 C-1 D-3",
+   "why": "Bhajan Sopori played the santoor, Birju Maharaj danced Kathak, Priyadarshini Govind dances Bharatanatyam and T. V. Gopalakrishnan plays the mridangam."
+  },
+  {
+   "id": "pyq-2007-4aaeb5",
+   "chapter": "01-temple-architecture",
+   "kind": "pyq",
+   "upsc": "2007",
+   "stem": "Where is the famous Vijaya Vittala Temple having its 56 carved pillars emitting musical notes located?",
+   "options": [
+    "Belur",
+    "Bhadrachalam",
+    "Hampi",
+    "Srirangam"
+   ],
+   "answer": "Hampi",
+   "why": "The Vitthala temple at Hampi is famed for its musical pillars and stone chariot."
+  },
+  {
+   "id": "pyq-2006-b8e34d",
+   "chapter": "05-unesco-sites-festivals",
+   "kind": "pyq",
+   "upsc": "2006",
+   "stem": "Match List – I with List – II and select the correct answer using the code given below the lists: List – I (Place of Archaeological Monument)\nA. Sisupalgarh\nB. Piprahwa\nC. Goalpara\nD. Bishnupur List – II (State)\n1. Assam\n2. Manipur\n3. Orissa\n4. Uttar Pradesh\nCode: A B C D",
+   "options": [
+    "4 1 3 2",
+    "1 2 3 4",
+    "3 4 1 2",
+    "1 3 2 4"
+   ],
+   "answer": "3 4 1 2",
+   "why": "Sisupalgarh is in Odisha, Piprahwa in Uttar Pradesh, Goalpara in Assam and Bishnupur in Manipur."
+  },
+  {
+   "id": "pyq-2006-e2bc2d",
+   "chapter": "02-buddhist-art-stupas-caves",
+   "kind": "pyq",
+   "upsc": "2006",
+   "stem": "Which one of the following pairs is correctly matched?",
+   "options": [
+    "Vikramsila Monastery : Uttar Pradesh",
+    "Hemkund Gurudwara : Himachal Pradesh",
+    "Udayagiri Caves : Maharashtra",
+    "Amaravati Buddhist Stupa : Andhra Pradesh"
+   ],
+   "answer": "Amaravati Buddhist Stupa : Andhra Pradesh",
+   "why": "The Amaravati stupa is in Andhra Pradesh; Vikramashila is in Bihar and Hemkund in Uttarakhand."
+  },
+  {
+   "id": "pyq-2006-e2e61d",
+   "chapter": "04-dance-music",
+   "kind": "pyq",
+   "upsc": "2006",
+   "stem": "Who among the following is a Hindustani classical singer?",
+   "options": [
+    "Geeta Chandran",
+    "Leela Samson",
+    "Gangubai Hangal",
+    "Swapnasundari"
+   ],
+   "answer": "Gangubai Hangal",
+   "why": "Gangubai Hangal was a Kirana gharana singer; the other three are dancers."
+  },
+  {
+   "id": "pyq-2006-35cd1a",
+   "chapter": "05-unesco-sites-festivals",
+   "kind": "pyq",
+   "upsc": "2006",
+   "stem": "Which one of the following pairs is not correctly matched? Monastery — State",
+   "options": [
+    "Dhankar Monastery — Himachal Pradesh",
+    "Rumtek Monastery — Sikkim",
+    "Tabo Monastery — Himachal Pradesh",
+    "Kye Monastery — Arunachal Pradesh"
+   ],
+   "answer": "Kye Monastery — Arunachal Pradesh",
+   "why": "Key monastery is in Spiti, Himachal Pradesh, not Arunachal."
+  },
+  {
+   "id": "pyq-2006-11eb4c",
+   "chapter": "01-temple-architecture",
+   "kind": "pyq",
+   "upsc": "2006",
+   "stem": "The initial design and construction of which massive temple took place during the reign of Suryavarman II?",
+   "options": [
+    "Sri Mariamman Temple",
+    "Angkor Vat",
+    "Batu Caves Temple",
+    "Kamakhya Temple"
+   ],
+   "answer": "Angkor Vat",
+   "why": "Angkor Wat in Cambodia was begun under the Khmer king Suryavarman II in the 12th century."
+  },
+  {
+   "id": "pyq-2005-1acebe",
+   "chapter": "05-unesco-sites-festivals",
+   "kind": "pyq",
+   "upsc": "2005",
+   "stem": "Consider the following statements:",
+   "statements": [
+    "Champaner - Pavagadh Archaeological Park",
+    "Chhatrapati Shivaji Railway Station, Mumbai",
+    "Mamallapuram",
+    "Sun Temple (Konark Temple)"
+   ],
+   "tail": "Which of the above are included in the World Heritage List of UNESCO?",
+   "options": [
+    "1, 2 and 3",
+    "1, 3 and 4",
+    "2 and 4",
+    "1, 2, 3 and 4"
+   ],
+   "answer": "1, 2, 3 and 4",
+   "why": "Champaner-Pavagadh, the CST station, Mamallapuram and Konark are all World Heritage sites."
+  },
+  {
+   "id": "pyq-2004-9fe757",
+   "chapter": "05-unesco-sites-festivals",
+   "kind": "pyq",
+   "upsc": "2004",
+   "stem": "The Archaeological Survey of India is an attached office of the Department/Ministry of",
+   "options": [
+    "Culture",
+    "Tourism",
+    "Science and Technology",
+    "Human Resource Development"
+   ],
+   "answer": "Culture",
+   "why": "The Archaeological Survey of India comes under the Ministry of Culture."
+  },
+  {
+   "id": "pyq-2003-766b03",
+   "chapter": "04-dance-music",
+   "kind": "pyq",
+   "upsc": "2003",
+   "stem": "Consider the following statement:",
+   "statements": [
+    "Kitab-I-Nauras, a collection of songs in praise of Hindu deities and Muslim saints, was written by Ibrahim Adil Shah II",
+    "Amir Khusrau was the originator in India of the early form of the musical style known as Qawwali."
+   ],
+   "tail": "Which of these statements is/are correct?",
+   "options": [
+    "Only 1",
+    "Only 2",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "Both 1 and 2",
+   "why": "Ibrahim Adil Shah II wrote the Kitab-i-Nauras songs, and Amir Khusrau is credited with shaping the early qawwali."
+  },
+  {
+   "id": "pyq-2002-bcdfa6",
+   "chapter": "04-dance-music",
+   "kind": "pyq",
+   "upsc": "2002",
+   "stem": "Chapchar Kut is a festival celebrated in the state of",
+   "options": [
+    "Arunachal Pradesh",
+    "Assam",
+    "Mizoram",
+    "Sikkim"
+   ],
+   "answer": "Mizoram",
+   "why": "Chapchar Kut is the spring festival of Mizoram."
+  },
+  {
+   "id": "pyq-2001-2ae234",
+   "chapter": "01-temple-architecture",
+   "kind": "pyq",
+   "upsc": "2001",
+   "stem": "In which one of the following cities is the Lingaraja Temple located?",
+   "options": [
+    "Bhubaneswar",
+    "Bijapur",
+    "Kolkata",
+    "Shravanabelagola"
+   ],
+   "answer": "Bhubaneswar",
+   "why": "The Lingaraja temple is at Bhubaneswar."
+  },
+  {
+   "id": "pyq-2001-759a73",
+   "chapter": "05-unesco-sites-festivals",
+   "kind": "pyq",
+   "upsc": "2001",
+   "stem": "Hoysala monuments are found in",
+   "options": [
+    "Hampi and Hospet",
+    "Halebid and Belur",
+    "Mysore and Bangalore",
+    "Sringeri and Dharwar"
+   ],
+   "answer": "Halebid and Belur",
+   "why": "The best-known Hoysala temples are at Belur and Halebidu."
+  },
+  {
+   "id": "pyq-2001-e2bc2d",
+   "chapter": "03-paintings",
+   "kind": "pyq",
+   "upsc": "2001",
+   "stem": "Which one of the following pairs is correctly matched?",
+   "options": [
+    "Harappan Civilisation … Painted Grey Ware",
+    "The Kushans … Gandhara School of Art",
+    "The Mughals … Ajanta Paintings",
+    "The Marathas … Pahari School of Painting"
+   ],
+   "answer": "The Kushans … Gandhara School of Art",
+   "why": "The Gandhara school grew under the Kushans."
+  },
+  {
+   "id": "pyq-2000-e96cea",
+   "chapter": "04-dance-music",
+   "kind": "pyq",
+   "upsc": "2000",
+   "stem": "The Raga which is sung early in the morning is",
+   "options": [
+    "Todi",
+    "Darbari",
+    "Bhopali",
+    "Bhimpalasi"
+   ],
+   "answer": "Todi",
+   "why": "Todi is a morning raga; Darbari is sung late at night."
+  },
+  {
+   "id": "pyq-2000-aeaa92",
+   "chapter": "04-dance-music",
+   "kind": "pyq",
+   "upsc": "2000",
+   "stem": "Consider the following statements regarding the Chakiarkoothu form of dance:",
+   "statements": [
+    "It is performed by Chakiar caste.",
+    "It cannot be traditionally witnessed by the higher caste Hindus.",
+    "Mizhavu is the accompanying instrument.",
+    "Its theatre form is called koothambalam."
+   ],
+   "tail": "Which of these statements are correct?",
+   "options": [
+    "I, III and IV",
+    "I, II and III",
+    "II, III and IV",
+    "I, II and IV"
+   ],
+   "answer": "I, III and IV",
+   "why": "Chakyar Koothu is performed by the Chakyar community in the koothambalam, with the mizhavu drum.",
+   "numbering": "roman"
+  },
+  {
+   "id": "pyq-1999-d41bf1",
+   "chapter": "06-indo-islamic-architecture",
+   "kind": "pyq",
+   "upsc": "1999",
+   "stem": "Consider the following statements: The striking feature of the Jama Masjid in Kashmir completed by Zain-ul-Abidin include(s)",
+   "statements": [
+    "Turret.",
+    "Similarity with Buddhist pagodas.",
+    "Persian style."
+   ],
+   "tail": "Which of the above statements is/are correct?",
+   "options": [
+    "I alone",
+    "I, II and III",
+    "II and III",
+    "I and III"
+   ],
+   "answer": "I, II and III",
+   "why": "The Jama Masjid of Srinagar has wooden turrets that recall pagodas and a Persian plan.",
+   "numbering": "roman"
+  },
+  {
+   "id": "pyq-1999-44987d",
+   "chapter": "03-paintings",
+   "kind": "pyq",
+   "upsc": "1999",
+   "stem": "The paintings of Abanindranath Tagore are classified as",
+   "options": [
+    "realistic",
+    "socialistic",
+    "revivalistic",
+    "impressionistic"
+   ],
+   "answer": "revivalistic",
+   "why": "Abanindranath Tagore led the Bengal school, which revived Indian styles."
+  },
+  {
+   "id": "pyq-1999-3781fa",
+   "chapter": "04-dance-music",
+   "kind": "pyq",
+   "upsc": "1999",
+   "stem": "Match List I with List II and select the correct answer using the codes given below the Lists:\nList I\nI. Pandit Vishnu Digamber Paluskar\nII. Venkatamahi\nIII. Shyama Shastri\nIV. Amir Khusru\nList II\nA. Introduced the scheme of Raga classification of Indian music\nB. Proponent of Carnatic music\nC. Proponent of the Khayal form of Hindustani music\nD. Wrote the music for the song ‘Vande Mataram’\nCodes:",
+   "options": [
+    "I-D, II-A, III-C, IV-B",
+    "I-D, II-A, III-B, IV-C",
+    "I-A, II-D, III-C, IV-B",
+    "I-A, II-D, III-B, IV-C"
+   ],
+   "answer": "I-D, II-A, III-B, IV-C",
+   "why": "Paluskar set Vande Mataram to music, Venkatamakhi classified ragas into 72 melakartas, Shyama Shastri was a Carnatic composer and Khusrau is linked to khayal."
+  },
+  {
+   "id": "pyq-1999-7130eb",
+   "chapter": "04-dance-music",
+   "kind": "pyq",
+   "upsc": "1999",
+   "stem": "The first feature film (talkie) to be produced in India was",
+   "options": [
+    "Hatimtai",
+    "Alam Ara",
+    "Pundalik",
+    "Raja Harishchandra"
+   ],
+   "answer": "Alam Ara",
+   "why": "Alam Ara (1931) was India's first talking film; Raja Harishchandra (1913) was silent."
+  },
+  {
+   "id": "pyq-1999-683ffd",
+   "chapter": "05-unesco-sites-festivals",
+   "kind": "pyq",
+   "upsc": "1999",
+   "stem": "Match List I with List II and select the correct answer using the codes given below the Lists:\nList I (Libraries)\nI. Saraswati Mahal Library\nII. Library of Tibetan Work and Archives\nIII. Raza Library\nIV. Khuda Baksh Oriental Public Library\nList II (Locations)\nA. Patna\nB. Dharamsala\nC. Thanjavur\nD. Rampur\nCodes:",
+   "options": [
+    "I-C, II-B, III-D, IV-A",
+    "I-C, II-B, III-A, IV-D",
+    "I-B, II-C, III-A, IV-D",
+    "I-B, II-C, III-D, IV-A"
+   ],
+   "answer": "I-C, II-B, III-D, IV-A",
+   "why": "Saraswati Mahal is at Thanjavur, the Tibetan library at Dharamsala, Raza at Rampur and Khuda Bakhsh at Patna."
+  },
+  {
+   "id": "pyq-1998-4a905e",
+   "chapter": "05-unesco-sites-festivals",
+   "kind": "pyq",
+   "upsc": "1998",
+   "stem": "Which one of the following languages belongs to the Austric group?",
+   "options": [
+    "Marathi",
+    "Ladakhi",
+    "Khasi",
+    "Tamil"
+   ],
+   "answer": "Khasi",
+   "why": "Khasi is an Austric (Mon-Khmer) language."
+  },
+  {
+   "id": "pyq-1998-b63808",
+   "chapter": "02-buddhist-art-stupas-caves",
+   "kind": "pyq",
+   "upsc": "1998",
+   "stem": "Assertion (A): The Gandhara School of art bears the mark of Hellenistic influence. Reason (R): Hinayana form was influenced by that art.",
+   "options": [
+    "Both A and R are true, and R is the correct explanation of A",
+    "Both A and R are true, but R is NOT a correct explanation of A",
+    "A is true, but R is false",
+    "A is false, but R is true"
+   ],
+   "answer": "A is true, but R is false",
+   "why": "Gandhara art shows Greek (Hellenistic) influence, but it served mainly Mahayana Buddhism."
+  },
+  {
+   "id": "pyq-1998-67248f",
+   "chapter": "02-buddhist-art-stupas-caves",
+   "kind": "pyq",
+   "upsc": "1998",
+   "stem": "Which of the following pairs are correctly matched?\nI. Lothal: Ancient dockyard\nII. Sarnath: First Sermon of Buddha\nIII. Rajgir: Lion capital of Asoka\nIV. Nalanda: Great seat of Buddhist learning\nSelect the correct answer using the codes given below:\nCodes:",
+   "options": [
+    "I, II, III and IV",
+    "III and IV",
+    "I, II and IV",
+    "I and II"
+   ],
+   "answer": "I, II and IV",
+   "why": "Lothal had a dockyard, Sarnath saw the first sermon and Nalanda was a seat of learning; the lion capital is from Sarnath, not Rajgir."
+  },
+  {
+   "id": "pyq-1998-bd45c7",
+   "chapter": "06-indo-islamic-architecture",
+   "kind": "pyq",
+   "upsc": "1998",
+   "stem": "Consider the following:",
+   "statements": [
+    "Tughluqabad Fort.",
+    "Lodi Garden.",
+    "Qutub Minar.",
+    "Fatehpur Sikri. The correct chronological order in which they were built is:"
+   ],
+   "options": [
+    "III, I, IV, II",
+    "III, I, II, IV",
+    "I, III, II, IV",
+    "I, III, IV, II"
+   ],
+   "answer": "III, I, II, IV",
+   "why": "Qutub Minar (13th c.), Tughlaqabad (14th c.), Lodi tombs (15th c.), then Fatehpur Sikri (16th c.).",
+   "numbering": "roman"
+  },
+  {
+   "id": "pyq-1997-7d90a7",
+   "chapter": "01-temple-architecture",
+   "kind": "pyq",
+   "upsc": "1997",
+   "stem": "Match List I with List II and select the correct answer using the code given below the lists:\nList I\nI. Gupta\nII. Chandella\nIII. Chalukya\nIV. Pallava\nList II\nA) Badami\nB) Panamalai\nC) Khajuraho\nD) Deogarh\nCodes:",
+   "options": [
+    "I–D, II–C, III–A, IV–B",
+    "I–D, II–B, III–C, IV–A",
+    "I–B, II–C, III–D, IV–A",
+    "I–C, II–D, III–A, IV–B"
+   ],
+   "answer": "I–D, II–C, III–A, IV–B",
+   "why": "Gupta: Deogarh; Chandela: Khajuraho; Chalukya: Badami; Pallava: Panamalai."
+  },
+  {
+   "id": "pyq-1997-a67e5c",
+   "chapter": "02-buddhist-art-stupas-caves",
+   "kind": "pyq",
+   "upsc": "1997",
+   "stem": "Which one of the following statements regarding Asokan stone pillars is incorrect?",
+   "options": [
+    "These are highly polished",
+    "These are monolithic",
+    "The shaft of pillars is tapering in shape",
+    "These are parts of architectural structures"
+   ],
+   "answer": "These are parts of architectural structures",
+   "why": "Ashokan pillars are polished, monolithic and tapering, and stand free rather than as parts of buildings."
+  },
+  {
+   "id": "pyq-1997-956338",
+   "chapter": "05-unesco-sites-festivals",
+   "kind": "pyq",
+   "upsc": "1997",
+   "stem": "Which one of the following pairs of composers in different languages and their works on the Mahabharata theme is correctly matched?",
+   "options": [
+    "Sarladasa — Bengali",
+    "Kasirama — Oriya",
+    "Tikkana — Marathi",
+    "Pampa — Kannada"
+   ],
+   "answer": "Pampa — Kannada",
+   "why": "Pampa wrote a Kannada Mahabharata; Sarala Dasa wrote in Odia, Kashiram Das in Bengali and Tikkana in Telugu."
+  },
+  {
+   "id": "pyq-1997-d716f7",
+   "chapter": "02-buddhist-art-stupas-caves",
+   "kind": "pyq",
+   "upsc": "1997",
+   "stem": "In the Mahayana Buddhism, the Bodhisattva Avalokitesvara was also known as",
+   "options": [
+    "Vajrapani",
+    "Manjusri",
+    "Padmapani",
+    "Maitreya"
+   ],
+   "answer": "Padmapani",
+   "why": "Avalokiteshvara is also called Padmapani, the lotus-holder."
+  },
+  {
+   "id": "pyq-1997-83a5f7",
+   "chapter": "05-unesco-sites-festivals",
+   "kind": "pyq",
+   "upsc": "1997",
+   "stem": "Match List I with List II and select the correct answer by using the codes given below the lists:\nList I (Author)\nI. Varahamihira\nII. Visakhadatta\nIII. Sudraka\nIV. Bilhana\nList II (Text)\nA) Prabandha Chintamani\nB) Mrchchhakatikam\nC) Brhat-Samhita\nD) Devi Chandraguptam\nE) Vikramankadevacharita\nCodes:",
+   "options": [
+    "I-C, II-D, III-E, IV-B",
+    "I-C, II-D, III-B, IV-E",
+    "I-E, II-C, III-D, IV-A",
+    "I-A, II-C, III-E, IV-B"
+   ],
+   "answer": "I-C, II-D, III-B, IV-E",
+   "why": "Varahamihira wrote the Brihat Samhita, Vishakhadatta Devi Chandraguptam, Shudraka the Mrichchhakatika and Bilhana the Vikramankadevacharita."
+  },
+  {
+   "id": "pyq-1996-a41b68",
+   "chapter": "04-dance-music",
+   "kind": "pyq",
+   "upsc": "1996",
+   "stem": "Nastaliq was",
+   "options": [
+    "a Persian script used in medieval India",
+    "a raga composed by Tansen",
+    "a cess levied by the Mughal rulers",
+    "a manual of code of conduct for the Ulemas"
+   ],
+   "answer": "a Persian script used in medieval India",
+   "why": "Nastaliq was a flowing Persian script used for books and inscriptions."
+  },
+  {
+   "id": "pyq-1996-72e2b0",
+   "chapter": "02-buddhist-art-stupas-caves",
+   "kind": "pyq",
+   "upsc": "1996",
+   "stem": "Which one of the following sculptures invariably used green schist as the medium?",
+   "options": [
+    "Maurya sculptures",
+    "Mathura sculptures",
+    "Bharhut sculptures",
+    "Gandhara sculptures"
+   ],
+   "answer": "Gandhara sculptures",
+   "why": "Gandhara sculptors worked mostly in grey-blue schist; Mathura used spotted red sandstone."
+  },
+  {
+   "id": "pyq-1996-b88b0a",
+   "chapter": "03-paintings",
+   "kind": "pyq",
+   "upsc": "1996",
+   "stem": "Mughal painting reached its zenith under",
+   "options": [
+    "Humayun",
+    "Akbar",
+    "Jahangir",
+    "Shahjahan"
+   ],
+   "answer": "Jahangir",
+   "why": "Mughal painting reached its peak under Jahangir."
+  },
+  {
+   "id": "pyq-1996-daf15b",
+   "chapter": "05-unesco-sites-festivals",
+   "kind": "pyq",
+   "upsc": "1996",
+   "stem": "The term apabhramsa was used in medieval Sanskrit texts to denote",
+   "options": [
+    "outcastes among the Rajputs",
+    "deviations from Vedic rituals",
+    "early forms of some of the modern Indian languages",
+    "non-Sanskrit verse metres"
+   ],
+   "answer": "early forms of some of the modern Indian languages",
+   "why": "Apabhramsha meant the late Prakrit speech that grew into modern Indian languages."
+  },
+  {
+   "id": "pyq-1996-e2bc2d",
+   "chapter": "04-dance-music",
+   "kind": "pyq",
+   "upsc": "1996",
+   "stem": "Which one of the following pairs is correctly matched?",
+   "options": [
+    "Naqqual — Bihar",
+    "Tamasha — Orissa",
+    "Ankia Nat — Assam",
+    "Baha — Punjab"
+   ],
+   "answer": "Ankia Nat — Assam",
+   "why": "Ankiya Nat is the one-act Vaishnava drama of Assam started by Sankaradeva."
+  },
+  {
+   "id": "pyq-1996-6f96db",
+   "chapter": "04-dance-music",
+   "kind": "pyq",
+   "upsc": "1996",
+   "stem": "The following advertisement appeared in the Times of India dated 7th August: \"THE MARVEL OF THE CENTURY THE WONDER OF THE WORLD LIVING PHOTOGRAPHIC PICTURES IN LIFE-SIZED REPRODUCTIONS BY MESSERS LUMIERE BROTHERS CINEMATOGRAPHIE A FEW EXHIBITIONS WILL BE GIVEN AT WATSON'S HOTEL TONIGHT\". It appeared in the year —",
+   "options": [
+    "1931",
+    "1929",
+    "1921",
+    "1896"
+   ],
+   "answer": "1896",
+   "why": "The Lumiere brothers' films were first shown in Bombay at Watson's Hotel in 1896."
+  },
+  {
+   "id": "pyq-1995-552fcd",
+   "chapter": "03-paintings",
+   "kind": "pyq",
+   "upsc": "1995",
+   "stem": "The Mughal School of Painting formed the spinal column of the various schools of Indian miniature art. Which one of the following painting styles was not affected by Mughal painting?",
+   "options": [
+    "Pahari",
+    "Rajasthani",
+    "Kangra",
+    "Kalighata"
+   ],
+   "answer": "Kalighata",
+   "why": "Kalighat painting grew in 19th-century Calcutta, outside the Mughal miniature tradition."
+  },
+  {
+   "id": "pyq-1995-b738cf",
+   "chapter": "01-temple-architecture",
+   "kind": "pyq",
+   "upsc": "1995",
+   "stem": "Bronze icons of Nataraja cast during the Chola period invariably show the deity with",
+   "options": [
+    "eight hands",
+    "six hands",
+    "four hands",
+    "two hands"
+   ],
+   "answer": "four hands",
+   "why": "Chola bronze Natarajas show Shiva with four arms, dancing in a ring of fire."
+  },
+  {
+   "id": "pyq-1995-dabfdb",
+   "chapter": "06-indo-islamic-architecture",
+   "kind": "pyq",
+   "upsc": "1995",
+   "stem": "Which one of the following monuments has a dome which is said to be one of the largest in the world?",
+   "options": [
+    "Tomb of Sher Shah, Sasaram",
+    "Jama Masjid, Delhi",
+    "Tomb of Ghiyas-ud-din Tughlaq, Delhi",
+    "Gol Gumbaz, Bijapur"
+   ],
+   "answer": "Gol Gumbaz, Bijapur",
+   "why": "The Gol Gumbaz at Bijapur has one of the largest domes in the world."
+  },
+  {
+   "id": "068490ce7b",
+   "chapter": "01-temple-architecture",
+   "kind": "original",
+   "stem": "The garbhagriha of a Hindu temple is",
+   "options": [
+    "the small dark sanctum holding the main deity",
+    "the hall for devotees",
+    "the gateway tower",
+    "the raised platform"
+   ],
+   "answer": "the small dark sanctum holding the main deity",
+   "why": "It usually has only one entrance; the mandapa is the hall for devotees.",
+   "difficulty": "easy"
+  },
+  {
+   "id": "69e33b6444",
+   "chapter": "01-temple-architecture",
+   "kind": "original",
+   "stem": "The antarala in a Hindu temple is",
+   "options": [
+    "the vestibule between the hall and the sanctum",
+    "the path around the sanctum",
+    "the stone disc atop the tower",
+    "the enclosure wall"
+   ],
+   "answer": "the vestibule between the hall and the sanctum",
+   "why": "The pradakshina-patha is the path around the sanctum.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "4d2243f12d",
+   "chapter": "01-temple-architecture",
+   "kind": "original",
+   "stem": "The amalaka on a Nagara temple is",
+   "options": [
+    "a ribbed stone disc at the top of the shikhara",
+    "a gateway tower",
+    "a pillared hall",
+    "a temple tank"
+   ],
+   "answer": "a ribbed stone disc at the top of the shikhara",
+   "why": "The kalasha, a pot-shaped finial, sits above it.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "3479e1f099",
+   "chapter": "01-temple-architecture",
+   "kind": "original",
+   "stem": "The traditional rules for building temples are found in",
+   "options": [
+    "the Shilpa Shastras, Vastu Shastra and Agamas",
+    "the Dharmasutras only",
+    "the Arthashastra",
+    "the Jatakas"
+   ],
+   "answer": "the Shilpa Shastras, Vastu Shastra and Agamas",
+   "why": "The temple's shape represents Mount Meru, home of the gods.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "07f6cbd24a",
+   "chapter": "01-temple-architecture",
+   "kind": "original",
+   "stem": "Which of the following is an early flat-roofed Gupta temple?",
+   "options": [
+    "Temple 17 at Sanchi",
+    "Kandariya Mahadeva",
+    "Lingaraja",
+    "Brihadeshvara"
+   ],
+   "answer": "Temple 17 at Sanchi",
+   "why": "The Tigawa temple is another example of the flat-roofed stage.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "e97a2a569e",
+   "chapter": "01-temple-architecture",
+   "kind": "original",
+   "stem": "The famous Sheshashayi Vishnu relief is found at the",
+   "options": [
+    "Dashavatara temple, Deogarh",
+    "Kailasa temple, Ellora",
+    "Shore temple, Mamallapuram",
+    "Lingaraja temple"
+   ],
+   "answer": "Dashavatara temple, Deogarh",
+   "why": "Deogarh also uses the panchayatana plan.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "aa9de46f61",
+   "chapter": "01-temple-architecture",
+   "kind": "original",
+   "stem": "Bhitargaon near Kanpur is known for an early Gupta temple made of",
+   "options": [
+    "brick",
+    "marble",
+    "wood",
+    "soapstone"
+   ],
+   "answer": "brick",
+   "why": "It is one of the oldest surviving brick temples.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "6c642385f2",
+   "chapter": "01-temple-architecture",
+   "kind": "original",
+   "stem": "Consider the following about the Nagara style.",
+   "statements": [
+    "The shikhara curves inward towards the top.",
+    "Large boundary walls with gopurams are typical.",
+    "The plan is square with projections called rathas."
+   ],
+   "tail": "How many of the above statements are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "answer": "Only two",
+   "why": "Walls and gopurams are Dravida features; Nagara temples usually lack them.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "08c0cc8c5c",
+   "chapter": "01-temple-architecture",
+   "kind": "original",
+   "stem": "The Teli ka Mandir at Gwalior is an example of which kind of tower?",
+   "options": [
+    "Valabhi, with a barrel-vaulted roof",
+    "Rekha-prasada",
+    "Phamsana",
+    "Stellate"
+   ],
+   "answer": "Valabhi, with a barrel-vaulted roof",
+   "why": "Its wagon-shaped roof sits on a plan that looks Dravida.",
+   "difficulty": "hard"
+  },
+  {
+   "id": "d810b95b9d",
+   "chapter": "01-temple-architecture",
+   "kind": "original",
+   "stem": "In Odisha temples, the jagamohana is",
+   "options": [
+    "the assembly hall in front of the sanctum",
+    "the sanctum tower",
+    "the dance hall",
+    "the kitchen"
+   ],
+   "answer": "the assembly hall in front of the sanctum",
+   "why": "The rekha deul is the sanctum tower; the natamandira is the dance hall.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "9fcb8776e9",
+   "chapter": "01-temple-architecture",
+   "kind": "original",
+   "stem": "The Konark Sun temple was built by",
+   "options": [
+    "Narasimhadeva I of the Eastern Gangas",
+    "Rajaraja I",
+    "Bhima I",
+    "Lalitaditya"
+   ],
+   "answer": "Narasimhadeva I of the Eastern Gangas",
+   "why": "It is shaped as a chariot with 24 wheels and 7 horses.",
+   "difficulty": "easy"
+  },
+  {
+   "id": "d5e748465d",
+   "chapter": "01-temple-architecture",
+   "kind": "original",
+   "stem": "European sailors called the Konark Sun temple the",
+   "options": [
+    "Black Pagoda",
+    "White Pagoda",
+    "Great Pagoda",
+    "Golden Temple"
+   ],
+   "answer": "Black Pagoda",
+   "why": "The Jagannath temple at Puri was called the White Pagoda.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "5c3291271f",
+   "chapter": "01-temple-architecture",
+   "kind": "original",
+   "stem": "Urushringas, many small towers clustered round the main shikhara, are typical of",
+   "options": [
+    "Khajuraho temples",
+    "Pallava rathas",
+    "Hoysala temples",
+    "Bengal terracotta temples"
+   ],
+   "answer": "Khajuraho temples",
+   "why": "They make the tower look like a range of mountain peaks.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "5a310585a7",
+   "chapter": "01-temple-architecture",
+   "kind": "original",
+   "stem": "Consider the following pairs (Khajuraho temple : deity or faith).",
+   "statements": [
+    "Kandariya Mahadeva : Shiva",
+    "Lakshmana : Vishnu",
+    "Parshvanatha : Buddhist"
+   ],
+   "tail": "How many of the above pairs are correctly matched?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "answer": "Only two",
+   "why": "Parshvanatha is a Jain temple; Khajuraho has Hindu and Jain shrines.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "1a5460e2a5",
+   "chapter": "01-temple-architecture",
+   "kind": "original",
+   "stem": "The Modhera Sun temple with its stepped tank, the surya kund, was built under",
+   "options": [
+    "Bhima I of the Solankis",
+    "the Chandelas",
+    "the Eastern Gangas",
+    "Lalitaditya"
+   ],
+   "answer": "Bhima I of the Solankis",
+   "why": "It dates to about 1026.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "38aec5e2fb",
+   "chapter": "01-temple-architecture",
+   "kind": "original",
+   "stem": "Rani-ki-Vav, a stepwell on the World Heritage list, is at",
+   "options": [
+    "Patan",
+    "Modhera",
+    "Mount Abu",
+    "Champaner"
+   ],
+   "answer": "Patan",
+   "why": "It belongs to the Solanki style of Gujarat.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "b154de8acd",
+   "chapter": "01-temple-architecture",
+   "kind": "original",
+   "stem": "The Chausath Yogini temple at Mitawali near Morena is",
+   "options": [
+    "a circular open-air temple with 64 cells",
+    "a Vaishnava cave temple",
+    "a five-shrine panchayatana temple",
+    "a Jain marble temple"
+   ],
+   "answer": "a circular open-air temple with 64 cells",
+   "why": "Other Chausath Yogini temples are at Hirapur and Bhedaghat.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "c0f7bc2e9a",
+   "chapter": "01-temple-architecture",
+   "kind": "original",
+   "stem": "Which of the following are Sun temples?",
+   "statements": [
+    "Martand, Kashmir",
+    "Katarmal, Uttarakhand",
+    "Omkareshwar, Madhya Pradesh"
+   ],
+   "tail": "Select the correct answer using the code given below.",
+   "options": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": "1 and 2 only",
+   "why": "Omkareshwar is a Jyotirlinga on the Narmada.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "845ca691d8",
+   "chapter": "01-temple-architecture",
+   "kind": "original",
+   "stem": "In Dravida temples, the storeys of the stepped vimana are called",
+   "options": [
+    "talas",
+    "rathas",
+    "mandapas",
+    "prakaras"
+   ],
+   "answer": "talas",
+   "why": "In the south, shikhara means only the dome-like crown on top.",
+   "difficulty": "hard"
+  },
+  {
+   "id": "4941299ae9",
+   "chapter": "01-temple-architecture",
+   "kind": "original",
+   "stem": "Arrange the Pallava stages of building in order.",
+   "statements": [
+    "Structural temples like the Shore temple",
+    "Rock-cut mandapas",
+    "Monolithic rathas"
+   ],
+   "tail": "Select the correct order.",
+   "options": [
+    "2-3-1",
+    "3-2-1",
+    "2-1-3",
+    "1-3-2"
+   ],
+   "answer": "2-3-1",
+   "why": "Mahendravarman cut mandapas, Narasimhavarman I carved rathas and Rajasimha built in stone.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "0196272a46",
+   "chapter": "01-temple-architecture",
+   "kind": "original",
+   "stem": "Consider the following about the Brihadeshvara temple, Thanjavur.",
+   "statements": [
+    "It was built by Rajaraja I.",
+    "Its vimana is about 66 metres high.",
+    "Its gopurams are taller than its vimana."
+   ],
+   "tail": "How many of the above statements are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "answer": "Only two",
+   "why": "Here the vimana dominates; gopurams grew taller only in Pandya and Nayaka temples.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "b1aef2c836",
+   "chapter": "01-temple-architecture",
+   "kind": "original",
+   "stem": "Which of the following belong to the \"Great Living Chola Temples\" World Heritage site?",
+   "statements": [
+    "Brihadeshvara, Thanjavur",
+    "Gangaikondacholapuram",
+    "Airavateshvara, Darasuram"
+   ],
+   "tail": "Select the correct answer using the code given below.",
+   "options": [
+    "1 only",
+    "1 and 2 only",
+    "2 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": "1, 2 and 3",
+   "why": "Darasuram was built by Rajaraja II.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "135c4e05ce",
+   "chapter": "01-temple-architecture",
+   "kind": "original",
+   "stem": "Chola bronzes such as the Nataraja were made by",
+   "options": [
+    "the lost-wax method",
+    "hammering sheets",
+    "stone moulds",
+    "wood carving covered in metal"
+   ],
+   "answer": "the lost-wax method",
+   "why": "A wax model is coated in clay, the wax melted out and metal poured in.",
+   "difficulty": "easy"
+  },
+  {
+   "id": "684e28afcb",
+   "chapter": "01-temple-architecture",
+   "kind": "original",
+   "stem": "The largest temple complex in India, with seven enclosures, is at",
+   "options": [
+    "Srirangam",
+    "Madurai",
+    "Rameswaram",
+    "Thanjavur"
+   ],
+   "answer": "Srirangam",
+   "why": "Rameswaram is known for the longest temple corridor.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "1d5fb24c8e",
+   "chapter": "01-temple-architecture",
+   "kind": "original",
+   "stem": "The yali carved on Vijayanagara pillars is",
+   "options": [
+    "a mythical beast, part lion and part elephant",
+    "a rearing horse",
+    "a serpent king",
+    "a river goddess"
+   ],
+   "answer": "a mythical beast, part lion and part elephant",
+   "why": "Rearing horses are also common on these pillars.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "e96e1a9208",
+   "chapter": "01-temple-architecture",
+   "kind": "original",
+   "stem": "The hanging pillar is a famous feature of the temple at",
+   "options": [
+    "Lepakshi",
+    "Belur",
+    "Ramappa",
+    "Modhera"
+   ],
+   "answer": "Lepakshi",
+   "why": "Lepakshi also has Vijayanagara-era paintings.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "069ad79f95",
+   "chapter": "01-temple-architecture",
+   "kind": "original",
+   "stem": "Aihole is often called the cradle of Indian temple architecture because",
+   "options": [
+    "early Chalukya builders tried many temple forms there",
+    "it has the tallest temple",
+    "it was the first Pallava capital",
+    "its temples are all rock-cut"
+   ],
+   "answer": "early Chalukya builders tried many temple forms there",
+   "why": "Lad Khan, the apsidal Durga temple and Huchimalligudi stand there.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "53068def41",
+   "chapter": "01-temple-architecture",
+   "kind": "original",
+   "stem": "The Durga temple at Aihole is unusual because its plan is",
+   "options": [
+    "apsidal, like a Buddhist chaitya",
+    "circular",
+    "star-shaped",
+    "octagonal"
+   ],
+   "answer": "apsidal, like a Buddhist chaitya",
+   "why": "Lad Khan has a flat roof, like a village hall.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "3d93f3a7be",
+   "chapter": "01-temple-architecture",
+   "kind": "original",
+   "stem": "At Pattadakal, which of the following show the Dravida style?",
+   "options": [
+    "Virupaksha and Sangameshvara",
+    "Papanatha and Lad Khan",
+    "Huchimalligudi and Galaganatha",
+    "Durga and Meguti"
+   ],
+   "answer": "Virupaksha and Sangameshvara",
+   "why": "Nagara-style temples stand beside them at the same site.",
+   "difficulty": "hard"
+  },
+  {
+   "id": "8ad22b16a2",
+   "chapter": "01-temple-architecture",
+   "kind": "original",
+   "stem": "The Mahadeva temple at Itagi, called the emperor of temples, belongs to the",
+   "options": [
+    "Chalukyas of Kalyani",
+    "Hoysalas",
+    "Pallavas",
+    "Kakatiyas"
+   ],
+   "answer": "Chalukyas of Kalyani",
+   "why": "Lakkundi is another centre of the same dynasty.",
+   "difficulty": "hard"
+  },
+  {
+   "id": "06abc1b173",
+   "chapter": "01-temple-architecture",
+   "kind": "original",
+   "stem": "Consider the following about Hoysala temples.",
+   "statements": [
+    "They are often built on a star-shaped plan.",
+    "They are carved in soft soapstone.",
+    "They are carved top-down out of a single rock."
+   ],
+   "tail": "How many of the above statements are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "answer": "Only two",
+   "why": "Top-down carving is the Rashtrakuta Kailasa temple at Ellora.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "b4db229552",
+   "chapter": "01-temple-architecture",
+   "kind": "original",
+   "stem": "The Keshava temple at Somanathapura is a temple of the",
+   "options": [
+    "Hoysalas",
+    "Cholas",
+    "Chandelas",
+    "Eastern Gangas"
+   ],
+   "answer": "Hoysalas",
+   "why": "It is part of the Sacred Ensembles of the Hoysalas, listed in 2023.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "373653f50c",
+   "chapter": "01-temple-architecture",
+   "kind": "original",
+   "stem": "The Ramappa temple at Palampet is known for \"floating bricks\", which are",
+   "options": [
+    "light bricks used in its shikhara",
+    "bricks set in water tanks",
+    "carved wooden blocks",
+    "terracotta tiles"
+   ],
+   "answer": "light bricks used in its shikhara",
+   "why": "The Kakatiya temple became a World Heritage site in 2021.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "9ba38e6415",
+   "chapter": "01-temple-architecture",
+   "kind": "original",
+   "stem": "Curved chala roofs copying thatched huts are typical of temples in",
+   "options": [
+    "Bengal",
+    "Kerala",
+    "Kashmir",
+    "Odisha"
+   ],
+   "answer": "Bengal",
+   "why": "The Malla kings built terracotta temples at Bishnupur.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "acb5d70104",
+   "chapter": "01-temple-architecture",
+   "kind": "original",
+   "stem": "Trefoil arches and Greek-style columns are seen in the",
+   "options": [
+    "Martand Sun temple",
+    "Hidimba Devi temple",
+    "Vadakkunnathan temple",
+    "Jor Bangla temple"
+   ],
+   "answer": "Martand Sun temple",
+   "why": "It was built by Lalitaditya in Kashmir.",
+   "difficulty": "hard"
+  },
+  {
+   "id": "d4edf8d772",
+   "chapter": "02-buddhist-art-stupas-caves",
+   "kind": "original",
+   "stem": "Ashokan pillars were mostly made of",
+   "options": [
+    "Chunar sandstone",
+    "grey schist",
+    "white marble",
+    "basalt"
+   ],
+   "answer": "Chunar sandstone",
+   "why": "They carry a mirror-like polish.",
+   "difficulty": "easy"
+  },
+  {
+   "id": "f0e2e82190",
+   "chapter": "02-buddhist-art-stupas-caves",
+   "kind": "original",
+   "stem": "On the abacus of the Sarnath lion capital, the four animals shown between wheels are",
+   "options": [
+    "elephant, horse, bull and lion",
+    "elephant, deer, bull and lion",
+    "horse, camel, bull and lion",
+    "elephant, horse, deer and peacock"
+   ],
+   "answer": "elephant, horse, bull and lion",
+   "why": "The capital, with four lions back to back, is India's State emblem.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "cd171542a1",
+   "chapter": "02-buddhist-art-stupas-caves",
+   "kind": "original",
+   "stem": "The Didarganj Yakshi, a polished Mauryan figure, holds",
+   "options": [
+    "a chauri (fly-whisk)",
+    "a lotus",
+    "a lamp",
+    "a water pot"
+   ],
+   "answer": "a chauri (fly-whisk)",
+   "why": "It was found near Patna; the Parkham Yaksha comes from Mathura.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "c9546de60b",
+   "chapter": "02-buddhist-art-stupas-caves",
+   "kind": "original",
+   "stem": "The carved entrance of the Lomas Rishi cave is important because it",
+   "options": [
+    "copies the form of wooden huts in stone",
+    "shows the first image of the Buddha",
+    "is the earliest Jain inscription",
+    "was carved by the Guptas"
+   ],
+   "answer": "copies the form of wooden huts in stone",
+   "why": "The Barabar and Nagarjuni caves were given to the Ajivikas.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "caabc13e22",
+   "chapter": "02-buddhist-art-stupas-caves",
+   "kind": "original",
+   "stem": "In a stupa, the harmika is",
+   "options": [
+    "the box-like railing on top of the dome",
+    "the dome itself",
+    "the circular terrace",
+    "the gateway"
+   ],
+   "answer": "the box-like railing on top of the dome",
+   "why": "The anda is the dome, the medhi the terrace and the torana the gateway.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "5cbdcbf55b",
+   "chapter": "02-buddhist-art-stupas-caves",
+   "kind": "original",
+   "stem": "Consider the following about stupas.",
+   "statements": [
+    "Burial mounds existed before Buddhism.",
+    "Jains also built stupas.",
+    "The stupa is purely Buddhist in origin."
+   ],
+   "tail": "How many of the above statements are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "answer": "Only two",
+   "why": "Buddhism adopted an older form; it did not invent it.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "c1b0c92261",
+   "chapter": "02-buddhist-art-stupas-caves",
+   "kind": "original",
+   "stem": "A paribhogika stupa enshrines",
+   "options": [
+    "objects used by the Buddha",
+    "bodily relics",
+    "no relics, only a memory",
+    "small offerings of pilgrims"
+   ],
+   "answer": "objects used by the Buddha",
+   "why": "Sharirika stupas hold body relics and uddeshika ones are commemorative.",
+   "difficulty": "hard"
+  },
+  {
+   "id": "0477fba617",
+   "chapter": "02-buddhist-art-stupas-caves",
+   "kind": "original",
+   "stem": "Donor inscriptions at Sanchi show that the stupas were paid for largely by",
+   "options": [
+    "merchants, guilds, monks, nuns and ordinary people",
+    "Mauryan kings alone",
+    "Greek governors",
+    "Gupta emperors"
+   ],
+   "answer": "merchants, guilds, monks, nuns and ordinary people",
+   "why": "The ivory carvers of Vidisha are among the named donors.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "b2e3b50986",
+   "chapter": "02-buddhist-art-stupas-caves",
+   "kind": "original",
+   "stem": "The earliest carved stupa railings with labelled Jataka panels are at",
+   "options": [
+    "Bharhut",
+    "Amaravati",
+    "Sarnath",
+    "Kesariya"
+   ],
+   "answer": "Bharhut",
+   "why": "Bharhut in Madhya Pradesh belongs to the Shunga period.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "22508f4ceb",
+   "chapter": "02-buddhist-art-stupas-caves",
+   "kind": "original",
+   "stem": "Salabhanjika, a popular figure on the Sanchi gateways, shows",
+   "options": [
+    "a woman holding a tree branch",
+    "the Buddha teaching",
+    "a yaksha with a fly-whisk",
+    "a horse without a rider"
+   ],
+   "answer": "a woman holding a tree branch",
+   "why": "The Sanchi toranas were carved in Satavahana times.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "b98786d82e",
+   "chapter": "02-buddhist-art-stupas-caves",
+   "kind": "original",
+   "stem": "In the carvings at Sanchi, the Buddha is shown",
+   "options": [
+    "only through symbols",
+    "as a Greek-style figure",
+    "as a seated image in meditation",
+    "as a standing giant"
+   ],
+   "answer": "only through symbols",
+   "why": "Early Buddhist art was aniconic.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "595621ea58",
+   "chapter": "02-buddhist-art-stupas-caves",
+   "kind": "original",
+   "stem": "The Dhamek stupa stands at",
+   "options": [
+    "Sarnath",
+    "Sanchi",
+    "Kesariya",
+    "Bodh Gaya"
+   ],
+   "answer": "Sarnath",
+   "why": "Its present form dates from Gupta times.",
+   "difficulty": "easy"
+  },
+  {
+   "id": "dfad00ef85",
+   "chapter": "02-buddhist-art-stupas-caves",
+   "kind": "original",
+   "stem": "Buddhist caves were cut mainly in the Western Ghats because",
+   "options": [
+    "the basalt was easy to cut and the sites lay on trade routes",
+    "kings lived there",
+    "the area had no rain",
+    "marble was available"
+   ],
+   "answer": "the basalt was easy to cut and the sites lay on trade routes",
+   "why": "Merchants funded them and monks lived there through the monsoon.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "6a081009da",
+   "chapter": "02-buddhist-art-stupas-caves",
+   "kind": "original",
+   "stem": "The horseshoe-shaped window is a feature of",
+   "options": [
+    "chaitya halls",
+    "viharas",
+    "Hindu temples",
+    "stupa gateways"
+   ],
+   "answer": "chaitya halls",
+   "why": "A chaitya is a prayer hall with a stupa at the far end.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "47aa413608",
+   "chapter": "02-buddhist-art-stupas-caves",
+   "kind": "original",
+   "stem": "The largest rock-cut chaitya hall in India is at",
+   "options": [
+    "Karle",
+    "Bhaja",
+    "Kondane",
+    "Ajanta"
+   ],
+   "answer": "Karle",
+   "why": "Bhaja has one of the oldest chaityas.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "555b10c1e6",
+   "chapter": "02-buddhist-art-stupas-caves",
+   "kind": "original",
+   "stem": "The Gautami Balashri inscription is found in the caves at",
+   "options": [
+    "Nashik",
+    "Kanheri",
+    "Karle",
+    "Ajanta"
+   ],
+   "answer": "Nashik",
+   "why": "The Nashik caves are also called Pandavleni.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "b820842ba5",
+   "chapter": "02-buddhist-art-stupas-caves",
+   "kind": "original",
+   "stem": "The second, Mahayana phase of the Ajanta caves (5th century CE) was supported by the",
+   "options": [
+    "Vakatakas",
+    "Mauryas",
+    "Rashtrakutas",
+    "Chalukyas"
+   ],
+   "answer": "Vakatakas",
+   "why": "The first phase dates to the 2nd century BCE.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "a2d635a010",
+   "chapter": "02-buddhist-art-stupas-caves",
+   "kind": "original",
+   "stem": "The painting known as the \"dying princess\" is in Ajanta",
+   "options": [
+    "Cave 16",
+    "Cave 1",
+    "Cave 10",
+    "Cave 26"
+   ],
+   "answer": "Cave 16",
+   "why": "Padmapani and Vajrapani are in Cave 1.",
+   "difficulty": "hard"
+  },
+  {
+   "id": "0aa1a6cf5f",
+   "chapter": "02-buddhist-art-stupas-caves",
+   "kind": "original",
+   "stem": "Consider the following about Ellora.",
+   "statements": [
+    "It has Buddhist, Hindu and Jain caves.",
+    "The Kailasa temple is cave 16.",
+    "The Indra Sabha is a Buddhist cave."
+   ],
+   "tail": "How many of the above statements are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "answer": "Only two",
+   "why": "The Indra Sabha is among the Jain caves, 30 to 34.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "dbca7f4b31",
+   "chapter": "02-buddhist-art-stupas-caves",
+   "kind": "original",
+   "stem": "The Vishvakarma cave at Ellora is",
+   "options": [
+    "a Buddhist chaitya",
+    "a Jain cave",
+    "a Shaiva temple",
+    "a Vaishnava cave"
+   ],
+   "answer": "a Buddhist chaitya",
+   "why": "It is cave 10.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "09e7e4bf3a",
+   "chapter": "02-buddhist-art-stupas-caves",
+   "kind": "original",
+   "stem": "The great three-headed Shiva, the Maheshmurti, is at",
+   "options": [
+    "Elephanta",
+    "Ellora",
+    "Ajanta",
+    "Badami"
+   ],
+   "answer": "Elephanta",
+   "why": "The caves are probably from the 6th century, under the Kalachuris.",
+   "difficulty": "easy"
+  },
+  {
+   "id": "799ffbefdc",
+   "chapter": "02-buddhist-art-stupas-caves",
+   "kind": "original",
+   "stem": "The Varaha relief at Udayagiri near Vidisha belongs to the reign of",
+   "options": [
+    "Chandragupta II",
+    "Ashoka",
+    "Kharavela",
+    "Krishna I"
+   ],
+   "answer": "Chandragupta II",
+   "why": "Udayagiri has Gupta-era Hindu caves.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "559ad3859f",
+   "chapter": "02-buddhist-art-stupas-caves",
+   "kind": "original",
+   "stem": "The Hathigumpha inscription and the Rani Gumpha are in the Jain caves of",
+   "options": [
+    "Udayagiri-Khandagiri, Odisha",
+    "Sittanavasal",
+    "Ellora",
+    "Badami"
+   ],
+   "answer": "Udayagiri-Khandagiri, Odisha",
+   "why": "The Hathigumpha inscription records Kharavela's reign.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "7fc1756312",
+   "chapter": "02-buddhist-art-stupas-caves",
+   "kind": "original",
+   "stem": "The Jain cave at Sittanavasal is known for paintings of",
+   "options": [
+    "a lotus pond",
+    "the dying princess",
+    "the churning of the ocean",
+    "court dancers"
+   ],
+   "answer": "a lotus pond",
+   "why": "It is in Tamil Nadu.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "4eba4b3c69",
+   "chapter": "02-buddhist-art-stupas-caves",
+   "kind": "original",
+   "stem": "Consider the following pairs (school : material).",
+   "statements": [
+    "Gandhara : grey-blue schist",
+    "Mathura : spotted red sandstone",
+    "Amaravati : black basalt"
+   ],
+   "tail": "How many of the above pairs are correctly matched?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "answer": "Only two",
+   "why": "Amaravati sculptors used white marble-like limestone.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "53550b3cf6",
+   "chapter": "02-buddhist-art-stupas-caves",
+   "kind": "original",
+   "stem": "Which school of sculpture made images for Buddhists, Jains and Hindus alike?",
+   "options": [
+    "Mathura",
+    "Gandhara",
+    "Amaravati",
+    "Sarnath"
+   ],
+   "answer": "Mathura",
+   "why": "Gandhara and Amaravati were mostly Buddhist.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "137f977bb7",
+   "chapter": "02-buddhist-art-stupas-caves",
+   "kind": "original",
+   "stem": "A Buddha with wavy hair, heavy folded robes and a calm, spiritual face is typical of",
+   "options": [
+    "Gandhara",
+    "Mathura",
+    "Amaravati",
+    "Bengal school"
+   ],
+   "answer": "Gandhara",
+   "why": "Mathura Buddhas are shaven-headed, smiling and wear light clinging robes.",
+   "difficulty": "easy"
+  },
+  {
+   "id": "8036953db9",
+   "chapter": "02-buddhist-art-stupas-caves",
+   "kind": "original",
+   "stem": "The Sarnath school of Gupta sculpture is known for",
+   "options": [
+    "transparent, clinging drapery without folds",
+    "heavy Greek-style robes",
+    "crowded narrative panels",
+    "terracotta figures"
+   ],
+   "answer": "transparent, clinging drapery without folds",
+   "why": "Its seated Buddha in the dharmachakra pose is the classic Indian image.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "4da8bbfc91",
+   "chapter": "02-buddhist-art-stupas-caves",
+   "kind": "original",
+   "stem": "The copper Sultanganj Buddha is now kept in",
+   "options": [
+    "Birmingham",
+    "London",
+    "Kolkata",
+    "Patna"
+   ],
+   "answer": "Birmingham",
+   "why": "It is a Gupta-period image.",
+   "difficulty": "hard"
+  },
+  {
+   "id": "4a56b2dc8f",
+   "chapter": "02-buddhist-art-stupas-caves",
+   "kind": "original",
+   "stem": "In the vitarka mudra, the Buddha",
+   "options": [
+    "forms a circle with thumb and index finger, showing teaching",
+    "touches the earth",
+    "rests both hands in the lap",
+    "raises the palm to say fear not"
+   ],
+   "answer": "forms a circle with thumb and index finger, showing teaching",
+   "why": "Abhaya means fear not and dhyana is meditation.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "1760ccffde",
+   "chapter": "02-buddhist-art-stupas-caves",
+   "kind": "original",
+   "stem": "In early Buddhist symbols, the horse stands for the Buddha's",
+   "options": [
+    "renunciation",
+    "birth",
+    "enlightenment",
+    "death"
+   ],
+   "answer": "renunciation",
+   "why": "The lotus marks birth, the Bodhi tree enlightenment and the stupa death.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "c1fa4b4ba3",
+   "chapter": "02-buddhist-art-stupas-caves",
+   "kind": "original",
+   "stem": "The Bodhisattva shown holding a sword, symbol of wisdom, is",
+   "options": [
+    "Manjushri",
+    "Vajrapani",
+    "Avalokiteshvara",
+    "Kshitigarbha"
+   ],
+   "answer": "Manjushri",
+   "why": "Vajrapani holds a thunderbolt.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "dd22439176",
+   "chapter": "02-buddhist-art-stupas-caves",
+   "kind": "original",
+   "stem": "The Visuddhimagga, a Theravada text from Sri Lanka, was written by",
+   "options": [
+    "Buddhaghosa",
+    "Nagarjuna",
+    "Ashvaghosha",
+    "Vasubandhu"
+   ],
+   "answer": "Buddhaghosa",
+   "why": "The Lalitavistara is a Mahayana life of the Buddha.",
+   "difficulty": "hard"
+  },
+  {
+   "id": "28bf0d3cd1",
+   "chapter": "03-paintings",
+   "kind": "original",
+   "stem": "The rock paintings of Bhimbetka were made mostly in",
+   "options": [
+    "red and white, from minerals",
+    "blue and gold",
+    "green and black, from plants",
+    "oils on cloth"
+   ],
+   "answer": "red and white, from minerals",
+   "why": "Haematite gave red and chalk gave white.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "7438bb3625",
+   "chapter": "03-paintings",
+   "kind": "original",
+   "stem": "The Ajanta murals were painted by the method of",
+   "options": [
+    "tempera on dry plaster (fresco-secco)",
+    "oil on canvas",
+    "true fresco on wet plaster only",
+    "watercolour on paper"
+   ],
+   "answer": "tempera on dry plaster (fresco-secco)",
+   "why": "The plaster was clay, cow dung and rice husk covered with lime.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "d826bbf475",
+   "chapter": "03-paintings",
+   "kind": "original",
+   "stem": "In Ajanta paintings, blue colour came from",
+   "options": [
+    "lapis lazuli",
+    "indigo",
+    "glauconite",
+    "lamp black"
+   ],
+   "answer": "lapis lazuli",
+   "why": "Glauconite gave green and lamp black gave black.",
+   "difficulty": "hard"
+  },
+  {
+   "id": "3ea6e0ac17",
+   "chapter": "03-paintings",
+   "kind": "original",
+   "stem": "The painting \"Mother and Child\" at Ajanta is in",
+   "options": [
+    "Cave 17",
+    "Cave 1",
+    "Cave 16",
+    "Cave 10"
+   ],
+   "answer": "Cave 17",
+   "why": "The dying princess is in Cave 16.",
+   "difficulty": "hard"
+  },
+  {
+   "id": "452c8fccf8",
+   "chapter": "03-paintings",
+   "kind": "original",
+   "stem": "Compared with Ajanta, the Bagh paintings are",
+   "options": [
+    "more secular in theme",
+    "older by five centuries",
+    "entirely Jain",
+    "painted on cloth"
+   ],
+   "answer": "more secular in theme",
+   "why": "Bagh is in Madhya Pradesh and dates to the 5th-6th centuries.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "cd9a6c4140",
+   "chapter": "03-paintings",
+   "kind": "original",
+   "stem": "Consider the following pairs (mural site : patrons).",
+   "statements": [
+    "Sittanavasal : Jain, Pandya era",
+    "Lepakshi : Vijayanagara",
+    "Panamalai : Chola"
+   ],
+   "tail": "How many of the above pairs are correctly matched?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "answer": "Only two",
+   "why": "Panamalai paintings are Pallava; Chola murals are at Thanjavur.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "d136aa6a1d",
+   "chapter": "03-paintings",
+   "kind": "original",
+   "stem": "The Pala school of painting is known for",
+   "options": [
+    "palm-leaf Buddhist manuscripts",
+    "Jain cloth scrolls",
+    "Mughal court albums",
+    "oil portraits"
+   ],
+   "answer": "palm-leaf Buddhist manuscripts",
+   "why": "The Prajnaparamita is a commonly illustrated text.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "733fe9b610",
+   "chapter": "03-paintings",
+   "kind": "original",
+   "stem": "A protruding farther eye in profile faces is a mark of the",
+   "options": [
+    "Western Indian (Jain) school",
+    "Pala school",
+    "Kangra school",
+    "Company school"
+   ],
+   "answer": "Western Indian (Jain) school",
+   "why": "It illustrated texts like the Kalpasutra in bright red and yellow.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "2655e250f7",
+   "chapter": "03-paintings",
+   "kind": "original",
+   "stem": "The Nimatnama, an illustrated book from Malwa, is",
+   "options": [
+    "a cookbook",
+    "a war chronicle",
+    "a book of ragas",
+    "a Jain text"
+   ],
+   "answer": "a cookbook",
+   "why": "It mixes Persian and local styles.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "404560850b",
+   "chapter": "03-paintings",
+   "kind": "original",
+   "stem": "The Persian masters brought to India by Humayun were",
+   "options": [
+    "Mir Sayyid Ali and Abdus Samad",
+    "Daswanth and Basawan",
+    "Mansur and Abul Hasan",
+    "Nainsukh and Manaku"
+   ],
+   "answer": "Mir Sayyid Ali and Abdus Samad",
+   "why": "They later led Akbar's workshop.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "898ff51886",
+   "chapter": "03-paintings",
+   "kind": "original",
+   "stem": "Akbar's royal painting workshop was called the",
+   "options": [
+    "tasvir khana",
+    "ibadat khana",
+    "maktab khana",
+    "karkhana-i-kitab"
+   ],
+   "answer": "tasvir khana",
+   "why": "Indian artists like Daswanth and Basawan worked there.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "4d4e5febff",
+   "chapter": "03-paintings",
+   "kind": "original",
+   "stem": "The Hamzanama, illustrated under Akbar, consisted of about",
+   "options": [
+    "1,400 large paintings on cloth",
+    "100 small paintings on paper",
+    "50 wall murals",
+    "12 albums of portraits"
+   ],
+   "answer": "1,400 large paintings on cloth",
+   "why": "It tells the adventures of Amir Hamza.",
+   "difficulty": "hard"
+  },
+  {
+   "id": "e297942cab",
+   "chapter": "03-paintings",
+   "kind": "original",
+   "stem": "Which of the following were illustrated in Akbar's workshop?",
+   "statements": [
+    "Hamzanama",
+    "Razmnama",
+    "Tutinama"
+   ],
+   "tail": "Select the correct answer using the code given below.",
+   "options": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": "1, 2 and 3",
+   "why": "The Akbarnama and Baburnama were also illustrated there.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "e4d692fb04",
+   "chapter": "03-paintings",
+   "kind": "original",
+   "stem": "The Mughal painter given the title Nadir-uz-Zaman was",
+   "options": [
+    "Abul Hasan",
+    "Ustad Mansur",
+    "Bishandas",
+    "Basawan"
+   ],
+   "answer": "Abul Hasan",
+   "why": "Jahangir gave him the title.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "f74e48647e",
+   "chapter": "03-paintings",
+   "kind": "original",
+   "stem": "Bishandas, a portrait painter of Jahangir, was sent to Persia",
+   "options": [
+    "with a Mughal embassy",
+    "as a prisoner",
+    "to buy colours",
+    "to train Safavid painters"
+   ],
+   "answer": "with a Mughal embassy",
+   "why": "He was to paint the Shah and his court.",
+   "difficulty": "hard"
+  },
+  {
+   "id": "b52f8d4a9a",
+   "chapter": "03-paintings",
+   "kind": "original",
+   "stem": "Mughal painters moved to provincial and Rajput courts mainly because",
+   "options": [
+    "Aurangzeb gave little patronage",
+    "Shah Jahan banned painting",
+    "Akbar closed the workshop",
+    "the British hired them all"
+   ],
+   "answer": "Aurangzeb gave little patronage",
+   "why": "The move helped Rajput and Pahari schools grow.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "5e06504247",
+   "chapter": "03-paintings",
+   "kind": "original",
+   "stem": "Ragamala paintings depict",
+   "options": [
+    "musical modes as scenes",
+    "the twelve months",
+    "types of heroines",
+    "battle scenes"
+   ],
+   "answer": "musical modes as scenes",
+   "why": "The Barahmasa shows the twelve months and nayika-bheda types of heroines.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "c57e019cc7",
+   "chapter": "03-paintings",
+   "kind": "original",
+   "stem": "The earliest of the Rajasthani schools, linked with the painter Sahibdin, is",
+   "options": [
+    "Mewar",
+    "Bundi",
+    "Kishangarh",
+    "Bikaner"
+   ],
+   "answer": "Mewar",
+   "why": "Mewar's centre was Udaipur.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "81f3e53da7",
+   "chapter": "03-paintings",
+   "kind": "original",
+   "stem": "Hunting scenes in lush green landscapes are typical of the",
+   "options": [
+    "Bundi and Kota schools",
+    "Basohli school",
+    "Pala school",
+    "Deccan school"
+   ],
+   "answer": "Bundi and Kota schools",
+   "why": "Both belong to the Rajasthani tradition.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "9af6d299bb",
+   "chapter": "03-paintings",
+   "kind": "original",
+   "stem": "Raja Sawant Singh, patron of the Bani Thani painting, wrote poetry under the name",
+   "options": [
+    "Nagari Das",
+    "Bihari",
+    "Rahim",
+    "Raskhan"
+   ],
+   "answer": "Nagari Das",
+   "why": "The painting is by Nihal Chand of Kishangarh.",
+   "difficulty": "hard"
+  },
+  {
+   "id": "7663c7a9ef",
+   "chapter": "03-paintings",
+   "kind": "original",
+   "stem": "Pieces of beetle wings used to show jewels are a feature of the",
+   "options": [
+    "Basohli school",
+    "Kangra school",
+    "Mewar school",
+    "Company school"
+   ],
+   "answer": "Basohli school",
+   "why": "Basohli also uses bold primary colours and red borders.",
+   "difficulty": "hard"
+  },
+  {
+   "id": "77fbd0cf89",
+   "chapter": "03-paintings",
+   "kind": "original",
+   "stem": "The most lyrical Pahari school, flourishing under Raja Sansar Chand, is",
+   "options": [
+    "Kangra",
+    "Basohli",
+    "Guler",
+    "Chamba"
+   ],
+   "answer": "Kangra",
+   "why": "It is known for soft colours and the Gita Govinda.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "f585cb1f8a",
+   "chapter": "03-paintings",
+   "kind": "original",
+   "stem": "Nainsukh and Manaku were painters of the",
+   "options": [
+    "Guler school",
+    "Mewar school",
+    "Mughal court",
+    "Bengal school"
+   ],
+   "answer": "Guler school",
+   "why": "Guler marks the change from Basohli to Kangra.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "feeb0b42d9",
+   "chapter": "03-paintings",
+   "kind": "original",
+   "stem": "Mola Ram is associated with the",
+   "options": [
+    "Garhwal school",
+    "Kishangarh school",
+    "Mysore school",
+    "Pala school"
+   ],
+   "answer": "Garhwal school",
+   "why": "Garhwal is one of the Pahari schools.",
+   "difficulty": "hard"
+  },
+  {
+   "id": "59b9972012",
+   "chapter": "03-paintings",
+   "kind": "original",
+   "stem": "The Nujum-ul-Ulum, an illustrated encyclopaedia, comes from the court of",
+   "options": [
+    "Bijapur",
+    "Golconda",
+    "Kangra",
+    "Udaipur"
+   ],
+   "answer": "Bijapur",
+   "why": "It is linked with Ibrahim Adil Shah II.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "378cf6c1a0",
+   "chapter": "03-paintings",
+   "kind": "original",
+   "stem": "Tanjore painting is noted for",
+   "options": [
+    "gold leaf and inlaid gems",
+    "beetle-wing jewels",
+    "white rice-paste figures",
+    "palm-leaf pages"
+   ],
+   "answer": "gold leaf and inlaid gems",
+   "why": "It grew under Maratha patronage at Thanjavur.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "22d5f1e975",
+   "chapter": "03-paintings",
+   "kind": "original",
+   "stem": "The Company School paintings were made mainly",
+   "options": [
+    "in watercolour for British officers",
+    "in oils for Rajput kings",
+    "on palm leaf for monks",
+    "on walls for temples"
+   ],
+   "answer": "in watercolour for British officers",
+   "why": "They showed Indian trades, castes, festivals and plants.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "916b9593c1",
+   "chapter": "03-paintings",
+   "kind": "original",
+   "stem": "Raja Ravi Varma spread his mythological paintings widely through",
+   "options": [
+    "oleograph prints",
+    "temple murals",
+    "cloth scrolls",
+    "palm-leaf books"
+   ],
+   "answer": "oleograph prints",
+   "why": "He painted in oils.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "581b3692c5",
+   "chapter": "03-paintings",
+   "kind": "original",
+   "stem": "Consider the following about the Bengal School.",
+   "statements": [
+    "Abanindranath Tagore painted Bharat Mata in 1905.",
+    "E. B. Havell supported the movement.",
+    "Nandalal Bose illustrated the original Constitution."
+   ],
+   "tail": "How many of the above statements are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "answer": "All three",
+   "why": "It was a nationalist answer to colonial taste.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "6a65c24c09",
+   "chapter": "03-paintings",
+   "kind": "original",
+   "stem": "Consider the following pairs (folk painting : state).",
+   "statements": [
+    "Manjusha : Bihar",
+    "Paitkar : Jharkhand",
+    "Pithora : Kerala"
+   ],
+   "tail": "How many of the above pairs are correctly matched?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "answer": "Only two",
+   "why": "Pithora is painted by the Rathwa and Bhil of Gujarat and Madhya Pradesh.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "68ad642b56",
+   "chapter": "03-paintings",
+   "kind": "original",
+   "stem": "Phad paintings of Rajasthan are",
+   "options": [
+    "long cloth scrolls of folk deities like Pabuji",
+    "floor drawings",
+    "dotted Gond paintings",
+    "palm-leaf books"
+   ],
+   "answer": "long cloth scrolls of folk deities like Pabuji",
+   "why": "Bhopa singers carry and perform them.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "29c1433ad2",
+   "chapter": "03-paintings",
+   "kind": "original",
+   "stem": "Warli paintings are made with",
+   "options": [
+    "white rice paste on mud walls",
+    "natural dyes on silk",
+    "gold leaf on wood",
+    "oil on canvas"
+   ],
+   "answer": "white rice paste on mud walls",
+   "why": "They use circles, triangles and lines; the tarpa dance is a common theme.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "c1b42f1348",
+   "chapter": "03-paintings",
+   "kind": "original",
+   "stem": "Pen-drawn Kalamkari is linked with Srikalahasti, while block-printed Kalamkari is linked with",
+   "options": [
+    "Machilipatnam",
+    "Madhubani",
+    "Bhagalpur",
+    "Kangra"
+   ],
+   "answer": "Machilipatnam",
+   "why": "Both use natural dyes on cloth.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "a58ff8cfe8",
+   "chapter": "03-paintings",
+   "kind": "original",
+   "stem": "The Saura (Idital) wall drawings, often compared with Warli, come from",
+   "options": [
+    "Odisha",
+    "Gujarat",
+    "Bihar",
+    "Tamil Nadu"
+   ],
+   "answer": "Odisha",
+   "why": "They are made by the Saura tribe.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "53e6c47d79",
+   "chapter": "04-dance-music",
+   "kind": "original",
+   "stem": "The origin of Indian music is traced to the",
+   "options": [
+    "Samaveda",
+    "Rigveda's battle hymns",
+    "Atharvaveda",
+    "Upanishads"
+   ],
+   "answer": "Samaveda",
+   "why": "The Samaveda sets chants to melody.",
+   "difficulty": "easy"
+  },
+  {
+   "id": "05b3bebd8e",
+   "chapter": "04-dance-music",
+   "kind": "original",
+   "stem": "The rasa theory and the four classes of musical instruments are laid out in the",
+   "options": [
+    "Natyashastra",
+    "Sangeet Ratnakara",
+    "Brihaddeshi",
+    "Abhinaya Darpana"
+   ],
+   "answer": "Natyashastra",
+   "why": "It is credited to Bharata Muni.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "dcf6cd5bdf",
+   "chapter": "04-dance-music",
+   "kind": "original",
+   "stem": "The ninth rasa, shanta, was added to the Natyashastra's eight by",
+   "options": [
+    "Abhinavagupta",
+    "Matanga",
+    "Sarangadeva",
+    "Jayadeva"
+   ],
+   "answer": "Abhinavagupta",
+   "why": "Bharata listed eight rasas.",
+   "difficulty": "hard"
+  },
+  {
+   "id": "399c0e21eb",
+   "chapter": "04-dance-music",
+   "kind": "original",
+   "stem": "In the Natyashastra's classes of instruments, the ghatam and cymbals are",
+   "options": [
+    "ghana (solid)",
+    "tata (stringed)",
+    "sushira (wind)",
+    "avanaddha (membrane)"
+   ],
+   "answer": "ghana (solid)",
+   "why": "The tabla and mridangam are avanaddha.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "872dba8384",
+   "chapter": "04-dance-music",
+   "kind": "original",
+   "stem": "The first text to define the word \"raga\" is the",
+   "options": [
+    "Brihaddeshi of Matanga",
+    "Natyashastra of Bharata",
+    "Gita Govinda of Jayadeva",
+    "Sangeet Ratnakara of Sarangadeva"
+   ],
+   "answer": "Brihaddeshi of Matanga",
+   "why": "The Sangeet Ratnakara came later, in the 13th century.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "12aaf523c9",
+   "chapter": "04-dance-music",
+   "kind": "original",
+   "stem": "The Gita Govinda, still sung in Odissi dance, was written by",
+   "options": [
+    "Jayadeva",
+    "Kalidasa",
+    "Sarangadeva",
+    "Bhasa"
+   ],
+   "answer": "Jayadeva",
+   "why": "He wrote it in the 12th century.",
+   "difficulty": "easy"
+  },
+  {
+   "id": "8ecf1df4e3",
+   "chapter": "04-dance-music",
+   "kind": "original",
+   "stem": "Thirteen plays of Bhasa were rediscovered in 1912 in",
+   "options": [
+    "Kerala",
+    "Bengal",
+    "Kashmir",
+    "Gujarat"
+   ],
+   "answer": "Kerala",
+   "why": "Kerala's Kutiyattam still performs his plays.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "dc3cecaef9",
+   "chapter": "04-dance-music",
+   "kind": "original",
+   "stem": "Consider the following pairs (theatre form : region).",
+   "statements": [
+    "Bhand Pather : Kashmir",
+    "Swang : Haryana",
+    "Bhavai : Odisha"
+   ],
+   "tail": "How many of the above pairs are correctly matched?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "answer": "Only two",
+   "why": "Bhavai belongs to Gujarat.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "4589538405",
+   "chapter": "04-dance-music",
+   "kind": "original",
+   "stem": "Ramman, a religious festival and ritual theatre on UNESCO's list, comes from",
+   "options": [
+    "Garhwal",
+    "Kerala",
+    "Assam",
+    "Maharashtra"
+   ],
+   "answer": "Garhwal",
+   "why": "It was listed in 2009.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "ffeffaa7fa",
+   "chapter": "04-dance-music",
+   "kind": "original",
+   "stem": "The oldest surviving form of Sanskrit theatre, on UNESCO's list since 2008, is",
+   "options": [
+    "Kutiyattam",
+    "Yakshagana",
+    "Jatra",
+    "Nautanki"
+   ],
+   "answer": "Kutiyattam",
+   "why": "Mudiyettu, also from Kerala, was listed in 2010.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "bf1de50bf2",
+   "chapter": "04-dance-music",
+   "kind": "original",
+   "stem": "The Hindustani thaat system of 10 parent scales was worked out by",
+   "options": [
+    "V. N. Bhatkhande",
+    "V. D. Paluskar",
+    "Venkatamakhin",
+    "Tansen"
+   ],
+   "answer": "V. N. Bhatkhande",
+   "why": "Carnatic music uses 72 melakarta ragas.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "790af3bf5f",
+   "chapter": "04-dance-music",
+   "kind": "original",
+   "stem": "Consider the following pairs (Hindustani raga : Carnatic equivalent).",
+   "statements": [
+    "Yaman : Kalyani",
+    "Bhairav : Mayamalavagowla",
+    "Kafi : Natabhairavi"
+   ],
+   "tail": "How many of the above pairs are correctly matched?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "answer": "Only two",
+   "why": "Kafi matches Kharaharapriya; Asavari matches Natabhairavi.",
+   "difficulty": "hard"
+  },
+  {
+   "id": "06ec907c87",
+   "chapter": "04-dance-music",
+   "kind": "original",
+   "stem": "Which of the following is NOT a Carnatic music form?",
+   "options": [
+    "Thumri",
+    "Kriti",
+    "Varnam",
+    "Tillana"
+   ],
+   "answer": "Thumri",
+   "why": "Thumri is a light Hindustani form.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "a4fa37bc9f",
+   "chapter": "04-dance-music",
+   "kind": "original",
+   "stem": "Dhrupad was popularised at Gwalior by",
+   "options": [
+    "Raja Man Singh Tomar",
+    "Raja Ramchandra of Rewa",
+    "Muhammad Shah Rangeela",
+    "Wajid Ali Shah"
+   ],
+   "answer": "Raja Man Singh Tomar",
+   "why": "It lives on in the Dagar family and the Gundecha brothers.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "8a73cd5d2e",
+   "chapter": "04-dance-music",
+   "kind": "original",
+   "stem": "Tansen's teacher was",
+   "options": [
+    "Swami Haridas",
+    "Amir Khusrau",
+    "Sadarang",
+    "Baiju Bawra"
+   ],
+   "answer": "Swami Haridas",
+   "why": "Tansen sang at Rewa before joining Akbar's court.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "9d2b9d088d",
+   "chapter": "04-dance-music",
+   "kind": "original",
+   "stem": "Khayal was developed in the 18th century by Sadarang and Adarang at the court of",
+   "options": [
+    "Muhammad Shah Rangeela",
+    "Akbar",
+    "Wajid Ali Shah",
+    "Raja Man Singh Tomar"
+   ],
+   "answer": "Muhammad Shah Rangeela",
+   "why": "The word khayal means imagination.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "6d410af558",
+   "chapter": "04-dance-music",
+   "kind": "original",
+   "stem": "The oldest khayal gharana is",
+   "options": [
+    "Gwalior",
+    "Kirana",
+    "Patiala",
+    "Mewati"
+   ],
+   "answer": "Gwalior",
+   "why": "Haddu and Hassu Khan led it.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "1058a25a4e",
+   "chapter": "04-dance-music",
+   "kind": "original",
+   "stem": "Consider the following pairs (singer : gharana).",
+   "statements": [
+    "Bhimsen Joshi : Kirana",
+    "Kesarbai Kerkar : Jaipur-Atrauli",
+    "Pandit Jasraj : Agra"
+   ],
+   "tail": "How many of the above pairs are correctly matched?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "answer": "Only two",
+   "why": "Pandit Jasraj sang in the Mewati gharana.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "692a768cb8",
+   "chapter": "04-dance-music",
+   "kind": "original",
+   "stem": "Tappa grew out of the songs of",
+   "options": [
+    "camel drivers of Punjab",
+    "boatmen of Bengal",
+    "temple dancers of Odisha",
+    "shepherds of Kashmir"
+   ],
+   "answer": "camel drivers of Punjab",
+   "why": "Shori Miyan refined it.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "ad49b46735",
+   "chapter": "04-dance-music",
+   "kind": "original",
+   "stem": "Tarana, a form sung with rhythmic syllables that carry no meaning, is credited to",
+   "options": [
+    "Amir Khusrau",
+    "Tansen",
+    "Tyagaraja",
+    "Swami Haridas"
+   ],
+   "answer": "Amir Khusrau",
+   "why": "He is also linked with qawwali.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "b978fad95c",
+   "chapter": "04-dance-music",
+   "kind": "original",
+   "stem": "The Lucknow style of thumri grew under",
+   "options": [
+    "Wajid Ali Shah",
+    "Akbar",
+    "Raja Man Singh Tomar",
+    "Ibrahim Adil Shah II"
+   ],
+   "answer": "Wajid Ali Shah",
+   "why": "Girija Devi was a leading singer of the Benaras style.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "0e2c44eab2",
+   "chapter": "04-dance-music",
+   "kind": "original",
+   "stem": "Purandara Dasa set which raga as the first for beginners?",
+   "options": [
+    "Mayamalavagowla",
+    "Shankarabharanam",
+    "Kalyani",
+    "Todi"
+   ],
+   "answer": "Mayamalavagowla",
+   "why": "He also fixed the basic lessons, the sarali varisai.",
+   "difficulty": "hard"
+  },
+  {
+   "id": "349c2b8d11",
+   "chapter": "04-dance-music",
+   "kind": "original",
+   "stem": "Consider the following about the Carnatic Trinity.",
+   "statements": [
+    "All three were born at Tiruvarur.",
+    "Muthuswami Dikshitar composed mainly in Sanskrit.",
+    "Shyama Shastri was a devotee of Lord Rama."
+   ],
+   "tail": "How many of the above statements are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "answer": "Only two",
+   "why": "Shyama Shastri worshipped the goddess Kamakshi; Tyagaraja sang of Rama.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "7ec73175ff",
+   "chapter": "04-dance-music",
+   "kind": "original",
+   "stem": "The Tyagaraja Aradhana festival is held every year at",
+   "options": [
+    "Tiruvaiyaru",
+    "Tirupati",
+    "Madurai",
+    "Kanchipuram"
+   ],
+   "answer": "Tiruvaiyaru",
+   "why": "Tyagaraja's Pancharatna kritis are sung there together.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "8d13f18377",
+   "chapter": "04-dance-music",
+   "kind": "original",
+   "stem": "The first musician to receive the Bharat Ratna (1998) was",
+   "options": [
+    "M. S. Subbulakshmi",
+    "Lata Mangeshkar",
+    "Bismillah Khan",
+    "Ravi Shankar"
+   ],
+   "answer": "M. S. Subbulakshmi",
+   "why": "She was a Carnatic singer.",
+   "difficulty": "easy"
+  },
+  {
+   "id": "fcaae5e2de",
+   "chapter": "04-dance-music",
+   "kind": "original",
+   "stem": "How many classical dances does the Sangeet Natak Akademi recognise?",
+   "options": [
+    "Eight",
+    "Seven",
+    "Nine",
+    "Ten"
+   ],
+   "answer": "Eight",
+   "why": "The Ministry of Culture list adds Chhau, making nine.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "a400e49e77",
+   "chapter": "04-dance-music",
+   "kind": "original",
+   "stem": "Kalakshetra, the institution that revived Bharatanatyam, was founded by",
+   "options": [
+    "Rukmini Devi Arundale",
+    "Vallathol",
+    "Kelucharan Mohapatra",
+    "Birju Maharaj"
+   ],
+   "answer": "Rukmini Devi Arundale",
+   "why": "The Tanjore Quartet had codified the dance earlier.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "d43eb44fa6",
+   "chapter": "04-dance-music",
+   "kind": "original",
+   "stem": "In Kathakali, a green face (pacha) marks",
+   "options": [
+    "noble heroes",
+    "demons",
+    "women",
+    "sages"
+   ],
+   "answer": "noble heroes",
+   "why": "The poet Vallathol founded Kerala Kalamandalam to teach it.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "a12744b9ee",
+   "chapter": "04-dance-music",
+   "kind": "original",
+   "stem": "Gotipuas, boys dressed as girls, are part of the tradition of",
+   "options": [
+    "Odissi",
+    "Kathak",
+    "Manipuri",
+    "Kuchipudi"
+   ],
+   "answer": "Odissi",
+   "why": "The maharis of the Jagannath temple were the other source.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "c9cccab182",
+   "chapter": "04-dance-music",
+   "kind": "original",
+   "stem": "The chauka stance, a square position, is typical of",
+   "options": [
+    "Odissi",
+    "Kathakali",
+    "Bharatanatyam",
+    "Mohiniyattam"
+   ],
+   "answer": "Odissi",
+   "why": "Odissi also uses the tribhanga pose.",
+   "difficulty": "hard"
+  },
+  {
+   "id": "c40d1ea313",
+   "chapter": "04-dance-music",
+   "kind": "original",
+   "stem": "Consider the following about Manipuri dance.",
+   "statements": [
+    "Its Ras Lila shows Radha and Krishna.",
+    "Dancers wear ankle bells (ghungroo).",
+    "The barrel-shaped skirt is called potloi."
+   ],
+   "tail": "How many of the above statements are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "answer": "Only two",
+   "why": "Manipuri dancers do not wear ghungroo.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "15f1124bf9",
+   "chapter": "04-dance-music",
+   "kind": "original",
+   "stem": "Sattriya was recognised as a classical dance in",
+   "options": [
+    "2000",
+    "1958",
+    "2010",
+    "1985"
+   ],
+   "answer": "2000",
+   "why": "It was created by Sankaradeva in the sattras of Assam.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "66c7c34595",
+   "chapter": "04-dance-music",
+   "kind": "original",
+   "stem": "In Chhau dance, masks are used in the styles of",
+   "options": [
+    "Seraikela and Purulia",
+    "Mayurbhanj only",
+    "all three styles",
+    "none of the styles"
+   ],
+   "answer": "Seraikela and Purulia",
+   "why": "The Mayurbhanj style of Odisha is danced without masks.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "bfdaa7b058",
+   "chapter": "04-dance-music",
+   "kind": "original",
+   "stem": "Khongjom Parba, a ballad tradition of Manipur, tells of",
+   "options": [
+    "the Anglo-Manipur war of 1891",
+    "the coming of Vaishnavism",
+    "a harvest festival",
+    "the life of Sankaradeva"
+   ],
+   "answer": "the Anglo-Manipur war of 1891",
+   "why": "Thang-Ta is the martial art of the same state.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "e2e3937736",
+   "chapter": "04-dance-music",
+   "kind": "original",
+   "stem": "Consider the following pairs (martial art : state).",
+   "statements": [
+    "Silambam : Tamil Nadu",
+    "Mardani Khel : Maharashtra",
+    "Gatka : Kerala"
+   ],
+   "tail": "How many of the above pairs are correctly matched?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "answer": "Only two",
+   "why": "Gatka is from Punjab; Kalaripayattu is Kerala's.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "d1b47f9c74",
+   "chapter": "04-dance-music",
+   "kind": "original",
+   "stem": "Ravanachhaya of Odisha is a form of",
+   "options": [
+    "shadow puppetry",
+    "string puppetry",
+    "rod puppetry",
+    "glove puppetry"
+   ],
+   "answer": "shadow puppetry",
+   "why": "Its puppets have no joints and are cut from deer skin.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "dafbc40446",
+   "chapter": "04-dance-music",
+   "kind": "original",
+   "stem": "Pavakoothu of Kerala is a form of",
+   "options": [
+    "glove puppetry",
+    "shadow puppetry",
+    "string puppetry",
+    "rod puppetry"
+   ],
+   "answer": "glove puppetry",
+   "why": "Tolpava Koothu, also from Kerala, uses shadows.",
+   "difficulty": "hard"
+  },
+  {
+   "id": "1094f79839",
+   "chapter": "04-dance-music",
+   "kind": "original",
+   "stem": "Cheraw, the bamboo dance, belongs to",
+   "options": [
+    "Mizoram",
+    "Tripura",
+    "Sikkim",
+    "Assam"
+   ],
+   "answer": "Mizoram",
+   "why": "Hojagiri is from Tripura.",
+   "difficulty": "easy"
+  },
+  {
+   "id": "0057bfecdd",
+   "chapter": "05-unesco-sites-festivals",
+   "kind": "original",
+   "stem": "World Heritage Sites are listed under a UNESCO convention adopted in",
+   "options": [
+    "1972",
+    "1945",
+    "2003",
+    "1992"
+   ],
+   "answer": "1972",
+   "why": "The 2003 convention covers intangible cultural heritage.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "dd039525df",
+   "chapter": "05-unesco-sites-festivals",
+   "kind": "original",
+   "stem": "In India, the nodal body for UNESCO's intangible cultural heritage list is the",
+   "options": [
+    "Sangeet Natak Akademi",
+    "Archaeological Survey of India",
+    "Lalit Kala Akademi",
+    "Sahitya Akademi"
+   ],
+   "answer": "Sangeet Natak Akademi",
+   "why": "The ASI is the nodal agency for World Heritage Sites.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "968eef0fb9",
+   "chapter": "05-unesco-sites-festivals",
+   "kind": "original",
+   "stem": "India's first World Heritage Sites, listed in 1983, were",
+   "options": [
+    "Agra Fort, Ajanta, Ellora and the Taj Mahal",
+    "Hampi, Khajuraho, Konark and Sanchi",
+    "Qutb Minar, Red Fort, Humayun's tomb and Fatehpur Sikri",
+    "Kaziranga, Manas, Keoladeo and Sundarbans"
+   ],
+   "answer": "Agra Fort, Ajanta, Ellora and the Taj Mahal",
+   "why": "The first natural sites came in 1985.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "f84dc84058",
+   "chapter": "05-unesco-sites-festivals",
+   "kind": "original",
+   "stem": "India's only mixed (cultural and natural) World Heritage Site is",
+   "options": [
+    "Khangchendzonga National Park",
+    "Nanda Devi and Valley of Flowers",
+    "Western Ghats",
+    "Sundarbans"
+   ],
+   "answer": "Khangchendzonga National Park",
+   "why": "It was listed in 2016.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "e035efb50f",
+   "chapter": "05-unesco-sites-festivals",
+   "kind": "original",
+   "stem": "The first Indian city to be listed as a World Heritage city was",
+   "options": [
+    "Ahmedabad",
+    "Jaipur",
+    "Varanasi",
+    "Hyderabad"
+   ],
+   "answer": "Ahmedabad",
+   "why": "Ahmedabad was listed in 2017 and Jaipur in 2019.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "daba961289",
+   "chapter": "05-unesco-sites-festivals",
+   "kind": "original",
+   "stem": "Which of the following are part of the Hill Forts of Rajasthan World Heritage Site?",
+   "statements": [
+    "Chittorgarh",
+    "Gagron",
+    "Mehrangarh"
+   ],
+   "tail": "Select the correct answer using the code given below.",
+   "options": [
+    "1 only",
+    "1 and 2 only",
+    "2 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": "1 and 2 only",
+   "why": "The six forts are Chittorgarh, Kumbhalgarh, Ranthambore, Gagron, Amber and Jaisalmer.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "20b32d380f",
+   "chapter": "05-unesco-sites-festivals",
+   "kind": "original",
+   "stem": "The Maratha Military Landscapes World Heritage listing (2025) includes one fort outside Maharashtra, at",
+   "options": [
+    "Gingee in Tamil Nadu",
+    "Golconda in Telangana",
+    "Gwalior in Madhya Pradesh",
+    "Bidar in Karnataka"
+   ],
+   "answer": "Gingee in Tamil Nadu",
+   "why": "The listing covers twelve forts, including Raigad, Pratapgad and Sindhudurg.",
+   "difficulty": "hard"
+  },
+  {
+   "id": "3e0ab51328",
+   "chapter": "05-unesco-sites-festivals",
+   "kind": "original",
+   "stem": "Which of the following are part of the Mountain Railways of India World Heritage Site?",
+   "statements": [
+    "Darjeeling Himalayan Railway",
+    "Nilgiri Mountain Railway",
+    "Kalka-Shimla Railway"
+   ],
+   "tail": "Select the correct answer using the code given below.",
+   "options": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": "1, 2 and 3",
+   "why": "They were added in 1999, 2005 and 2008.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "e85b05cb86",
+   "chapter": "05-unesco-sites-festivals",
+   "kind": "original",
+   "stem": "The Capitol Complex at Chandigarh is part of a transnational World Heritage listing of the work of",
+   "options": [
+    "Le Corbusier",
+    "Edwin Lutyens",
+    "Laurie Baker",
+    "Charles Correa"
+   ],
+   "answer": "Le Corbusier",
+   "why": "It was listed in 2016.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "987ff097e8",
+   "chapter": "05-unesco-sites-festivals",
+   "kind": "original",
+   "stem": "Santiniketan was added to the World Heritage list in",
+   "options": [
+    "2023",
+    "2016",
+    "2019",
+    "2010"
+   ],
+   "answer": "2023",
+   "why": "The Hoysala temples were listed in the same year.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "718b92803d",
+   "chapter": "05-unesco-sites-festivals",
+   "kind": "original",
+   "stem": "Consider the following natural World Heritage Sites of India.",
+   "statements": [
+    "Kaziranga",
+    "Western Ghats",
+    "Great Himalayan National Park"
+   ],
+   "tail": "How many of the above are natural World Heritage Sites?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "answer": "All three",
+   "why": "Manas, Keoladeo, Sundarbans and Nanda Devi with the Valley of Flowers complete the natural list.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "2ba88f8d51",
+   "chapter": "05-unesco-sites-festivals",
+   "kind": "original",
+   "stem": "The first elements from India on the intangible heritage list (2008) included",
+   "options": [
+    "Vedic chanting, Ramlila and Kutiyattam",
+    "Yoga, Kumbh Mela and Garba",
+    "Chhau, Kalbelia and Mudiyettu",
+    "Durga Puja, Nowruz and Sankirtana"
+   ],
+   "answer": "Vedic chanting, Ramlila and Kutiyattam",
+   "why": "Chhau, Kalbelia and Mudiyettu came in 2010.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "a0e76ab180",
+   "chapter": "05-unesco-sites-festivals",
+   "kind": "original",
+   "stem": "The brass and copper craft on UNESCO's intangible heritage list belongs to the Thatheras of",
+   "options": [
+    "Jandiala Guru, Punjab",
+    "Moradabad, Uttar Pradesh",
+    "Bastar, Chhattisgarh",
+    "Kutch, Gujarat"
+   ],
+   "answer": "Jandiala Guru, Punjab",
+   "why": "It was listed in 2014.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "9834227c58",
+   "chapter": "05-unesco-sites-festivals",
+   "kind": "original",
+   "stem": "Consider the following pairs (element : year on the intangible list).",
+   "statements": [
+    "Yoga : 2016",
+    "Kumbh Mela : 2017",
+    "Durga Puja in Kolkata : 2010"
+   ],
+   "tail": "How many of the above pairs are correctly matched?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "answer": "Only two",
+   "why": "Durga Puja in Kolkata was listed in 2021.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "75f22a30b1",
+   "chapter": "05-unesco-sites-festivals",
+   "kind": "original",
+   "stem": "The Buddhist chanting on UNESCO's intangible heritage list is from",
+   "options": [
+    "Ladakh",
+    "Sikkim",
+    "Arunachal Pradesh",
+    "Bodh Gaya"
+   ],
+   "answer": "Ladakh",
+   "why": "It was listed in 2012.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "4508d9e7c0",
+   "chapter": "05-unesco-sites-festivals",
+   "kind": "original",
+   "stem": "The Rigveda manuscripts were added to UNESCO's Memory of the World register in",
+   "options": [
+    "2007",
+    "1997",
+    "2013",
+    "2017"
+   ],
+   "answer": "2007",
+   "why": "The register covers documentary heritage, not sites or practices.",
+   "difficulty": "hard"
+  },
+  {
+   "id": "f576d31745",
+   "chapter": "05-unesco-sites-festivals",
+   "kind": "original",
+   "stem": "The Eighth Schedule of the Constitution now lists",
+   "options": [
+    "22 languages",
+    "18 languages",
+    "14 languages",
+    "24 languages"
+   ],
+   "answer": "22 languages",
+   "why": "It began with 14.",
+   "difficulty": "easy"
+  },
+  {
+   "id": "d2a1a31470",
+   "chapter": "05-unesco-sites-festivals",
+   "kind": "original",
+   "stem": "Konkani, Manipuri and Nepali were added to the Eighth Schedule by the",
+   "options": [
+    "71st Amendment (1992)",
+    "92nd Amendment (2003)",
+    "21st Amendment (1967)",
+    "42nd Amendment (1976)"
+   ],
+   "answer": "71st Amendment (1992)",
+   "why": "Bodo, Dogri, Maithili and Santhali came with the 92nd in 2003.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "7db60af2ae",
+   "chapter": "05-unesco-sites-festivals",
+   "kind": "original",
+   "stem": "The last language added to the Eighth Schedule in 1967 was",
+   "options": [
+    "Sindhi",
+    "Konkani",
+    "Nepali",
+    "Santhali"
+   ],
+   "answer": "Sindhi",
+   "why": "It came through the 21st Amendment.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "81458dc8fa",
+   "chapter": "05-unesco-sites-festivals",
+   "kind": "original",
+   "stem": "The first language declared classical in India (2004) was",
+   "options": [
+    "Tamil",
+    "Sanskrit",
+    "Kannada",
+    "Odia"
+   ],
+   "answer": "Tamil",
+   "why": "Sanskrit followed in 2005.",
+   "difficulty": "easy"
+  },
+  {
+   "id": "1f881b2874",
+   "chapter": "05-unesco-sites-festivals",
+   "kind": "original",
+   "stem": "Which of the following were declared classical languages in October 2024?",
+   "statements": [
+    "Marathi",
+    "Pali",
+    "Bengali"
+   ],
+   "tail": "Select the correct answer using the code given below.",
+   "options": [
+    "1 only",
+    "1 and 2 only",
+    "2 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": "1, 2 and 3",
+   "why": "Prakrit and Assamese were also added, making eleven in all.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "fbfadbca92",
+   "chapter": "05-unesco-sites-festivals",
+   "kind": "original",
+   "stem": "The Ol Chiki script, created by Raghunath Murmu, is used for",
+   "options": [
+    "Santhali",
+    "Ho",
+    "Bodo",
+    "Khasi"
+   ],
+   "answer": "Santhali",
+   "why": "Ho is written in Warang Citi.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "261ba97230",
+   "chapter": "05-unesco-sites-festivals",
+   "kind": "original",
+   "stem": "Kui, a tribal language of Odisha spoken by the Kondhs, belongs to the",
+   "options": [
+    "Dravidian family",
+    "Munda family",
+    "Tibeto-Burman family",
+    "Indo-Aryan family"
+   ],
+   "answer": "Dravidian family",
+   "why": "Ho is a Munda language and Halbi is Indo-Aryan.",
+   "difficulty": "hard"
+  },
+  {
+   "id": "b5b5ced5e2",
+   "chapter": "05-unesco-sites-festivals",
+   "kind": "original",
+   "stem": "Halbi is used as a link language among tribes of",
+   "options": [
+    "Bastar",
+    "Kutch",
+    "the Nilgiris",
+    "Ladakh"
+   ],
+   "answer": "Bastar",
+   "why": "Bastar lies near the Chhattisgarh-Maharashtra-Odisha border.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "2d90237ec4",
+   "chapter": "05-unesco-sites-festivals",
+   "kind": "original",
+   "stem": "The Nanda Devi Raj Jat Yatra, held about once in twelve years, takes place in",
+   "options": [
+    "Uttarakhand",
+    "Madhya Pradesh",
+    "Himachal Pradesh",
+    "Sikkim"
+   ],
+   "answer": "Uttarakhand",
+   "why": "It is a pilgrimage of Garhwal and Kumaon, not a Gond festival.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "1a3429abd1",
+   "chapter": "05-unesco-sites-festivals",
+   "kind": "original",
+   "stem": "The Hemis festival of Ladakh honours",
+   "options": [
+    "Padmasambhava",
+    "Atisha",
+    "the Dalai Lama",
+    "Nagarjuna"
+   ],
+   "answer": "Padmasambhava",
+   "why": "Monks perform the masked Chham dance there.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "d08b33ef93",
+   "chapter": "05-unesco-sites-festivals",
+   "kind": "original",
+   "stem": "Consider the following pairs (festival : state).",
+   "statements": [
+    "Sammakka-Saralamma Jatara : Telangana",
+    "Hareli : Chhattisgarh",
+    "Sekrenyi : Mizoram"
+   ],
+   "tail": "How many of the above pairs are correctly matched?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "answer": "Only two",
+   "why": "Sekrenyi is a festival of the Angami Nagas of Nagaland.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "6a0d862ba5",
+   "chapter": "05-unesco-sites-festivals",
+   "kind": "original",
+   "stem": "India's GI law, the Geographical Indications of Goods Act, was passed in 1999 to meet obligations under",
+   "options": [
+    "the WTO TRIPS agreement",
+    "the UNESCO 1972 convention",
+    "the Berne Convention",
+    "the Paris Agreement"
+   ],
+   "answer": "the WTO TRIPS agreement",
+   "why": "The GI registry is at Chennai.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "9ae3efbf15",
+   "chapter": "05-unesco-sites-festivals",
+   "kind": "original",
+   "stem": "A GI registration in India is valid for",
+   "options": [
+    "10 years, renewable",
+    "5 years, not renewable",
+    "20 years, not renewable",
+    "for ever"
+   ],
+   "answer": "10 years, renewable",
+   "why": "India's first GI was Darjeeling tea in 2004.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "30c6ceca03",
+   "chapter": "05-unesco-sites-festivals",
+   "kind": "original",
+   "stem": "Consider the following pairs (textile : state).",
+   "statements": [
+    "Paithani : Maharashtra",
+    "Kota Doria : Rajasthan",
+    "Pochampally ikat : Odisha"
+   ],
+   "tail": "How many of the above pairs are correctly matched?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "answer": "Only two",
+   "why": "Pochampally ikat is from Telangana; Sambalpuri is Odisha's.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "84dd563724",
+   "chapter": "06-indo-islamic-architecture",
+   "kind": "original",
+   "stem": "The arches of the Quwwat-ul-Islam mosque in Delhi were built as",
+   "options": [
+    "corbelled arches, with stones stepped inward",
+    "true arches with a keystone",
+    "horseshoe arches with squinches",
+    "cusped marble arches"
+   ],
+   "answer": "corbelled arches, with stones stepped inward",
+   "why": "Indian masons did not yet know the true arch.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "96fbabe780",
+   "chapter": "06-indo-islamic-architecture",
+   "kind": "original",
+   "stem": "The Iron Pillar stands in the courtyard of",
+   "options": [
+    "the Quwwat-ul-Islam mosque",
+    "the Jama Masjid, Delhi",
+    "Firoz Shah Kotla",
+    "the Purana Qila"
+   ],
+   "answer": "the Quwwat-ul-Islam mosque",
+   "why": "The mosque was begun by Aibak.",
+   "difficulty": "easy"
+  },
+  {
+   "id": "9947dc5304",
+   "chapter": "06-indo-islamic-architecture",
+   "kind": "original",
+   "stem": "Consider the following about the Qutub Minar.",
+   "statements": [
+    "It was begun by Aibak.",
+    "It was completed by Iltutmish.",
+    "Firoz Tughlaq repaired it and added the top storeys."
+   ],
+   "tail": "How many of the above statements are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "answer": "All three",
+   "why": "It carries bands of calligraphy in red and buff sandstone.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "4fdee39cb2",
+   "chapter": "06-indo-islamic-architecture",
+   "kind": "original",
+   "stem": "Sultan Ghari in Delhi is noted as",
+   "options": [
+    "the first monumental Islamic tomb in India",
+    "the first true dome",
+    "the first double dome",
+    "the first garden tomb"
+   ],
+   "answer": "the first monumental Islamic tomb in India",
+   "why": "It was built by Iltutmish for his son.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "b59da80a61",
+   "chapter": "06-indo-islamic-architecture",
+   "kind": "original",
+   "stem": "The first true arch in India appears in",
+   "options": [
+    "Balban's tomb",
+    "the Alai Darwaza",
+    "Iltutmish's tomb",
+    "the Qutub Minar"
+   ],
+   "answer": "Balban's tomb",
+   "why": "The Alai Darwaza then gave India its first true dome.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "097c7f87e0",
+   "chapter": "06-indo-islamic-architecture",
+   "kind": "original",
+   "stem": "The dome of the Alai Darwaza rests on",
+   "options": [
+    "squinches across the corners",
+    "corbelled stones",
+    "a double shell",
+    "wooden beams"
+   ],
+   "answer": "squinches across the corners",
+   "why": "Squinches turn a square room into a base for a round dome.",
+   "difficulty": "hard"
+  },
+  {
+   "id": "0bbe86f135",
+   "chapter": "06-indo-islamic-architecture",
+   "kind": "original",
+   "stem": "Battered (sloping) walls of plain grey stone are typical of buildings of the",
+   "options": [
+    "Tughlaqs",
+    "Mughals",
+    "Khaljis",
+    "Qutb Shahis"
+   ],
+   "answer": "Tughlaqs",
+   "why": "Money was short and defence mattered, so they built like forts.",
+   "difficulty": "easy"
+  },
+  {
+   "id": "073341c523",
+   "chapter": "06-indo-islamic-architecture",
+   "kind": "original",
+   "stem": "The Begumpuri mosque was part of Muhammad bin Tughlaq's city of",
+   "options": [
+    "Jahanpanah",
+    "Siri",
+    "Firozabad",
+    "Tughlaqabad"
+   ],
+   "answer": "Jahanpanah",
+   "why": "Siri was built by Alauddin Khalji.",
+   "difficulty": "hard"
+  },
+  {
+   "id": "622de15749",
+   "chapter": "06-indo-islamic-architecture",
+   "kind": "original",
+   "stem": "The double dome first appears in Delhi in",
+   "options": [
+    "Sikandar Lodi's tomb",
+    "Balban's tomb",
+    "Iltutmish's tomb",
+    "Ghiyasuddin Tughlaq's tomb"
+   ],
+   "answer": "Sikandar Lodi's tomb",
+   "why": "It has an inner ceiling and a higher outer shell.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "af12a6fa41",
+   "chapter": "06-indo-islamic-architecture",
+   "kind": "original",
+   "stem": "Under the Lodis, octagonal tombs with a verandah were built for",
+   "options": [
+    "rulers",
+    "nobles",
+    "Sufi saints",
+    "queens only"
+   ],
+   "answer": "rulers",
+   "why": "Nobles were given square tombs.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "f25b3db49d",
+   "chapter": "06-indo-islamic-architecture",
+   "kind": "original",
+   "stem": "Bengal's Indo-Islamic buildings mostly used brick and terracotta because",
+   "options": [
+    "good stone was scarce and rain was heavy",
+    "the sultans banned stone",
+    "Persian masons preferred brick",
+    "marble was too costly to cut"
+   ],
+   "answer": "good stone was scarce and rain was heavy",
+   "why": "Curved bangla roofs copy village huts.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "d29b6d39ee",
+   "chapter": "06-indo-islamic-architecture",
+   "kind": "original",
+   "stem": "Which of the following buildings is in Bengal?",
+   "options": [
+    "Dakhil Darwaza, Gaur",
+    "Atala Masjid",
+    "Hindola Mahal",
+    "Ibrahim Rauza"
+   ],
+   "answer": "Dakhil Darwaza, Gaur",
+   "why": "The Adina mosque at Pandua is another Bengal example.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "5c8d3507e8",
+   "chapter": "06-indo-islamic-architecture",
+   "kind": "original",
+   "stem": "A huge screen gateway called a propylon in front of the prayer hall is typical of mosques in",
+   "options": [
+    "Jaunpur",
+    "Bijapur",
+    "Srinagar",
+    "Lucknow"
+   ],
+   "answer": "Jaunpur",
+   "why": "The Atala Masjid is the best example.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "f50c893d64",
+   "chapter": "06-indo-islamic-architecture",
+   "kind": "original",
+   "stem": "The famous \"tree of life\" stone jali is in the",
+   "options": [
+    "Sidi Saiyyed mosque, Ahmedabad",
+    "Jama Masjid, Delhi",
+    "Atala Masjid, Jaunpur",
+    "Adina mosque, Pandua"
+   ],
+   "answer": "Sidi Saiyyed mosque, Ahmedabad",
+   "why": "Gujarat blended temple carving with mosque plans.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "afee87bddc",
+   "chapter": "06-indo-islamic-architecture",
+   "kind": "original",
+   "stem": "The Hindola Mahal at Mandu got its name from its",
+   "options": [
+    "sloping walls that make it look like a swing",
+    "ship-like shape",
+    "five storeys",
+    "marble dome"
+   ],
+   "answer": "sloping walls that make it look like a swing",
+   "why": "The Jahaz Mahal, also at Mandu, looks like a ship.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "87f16e296c",
+   "chapter": "06-indo-islamic-architecture",
+   "kind": "original",
+   "stem": "The Gol Gumbaz at Bijapur is the tomb of",
+   "options": [
+    "Mohammed Adil Shah",
+    "Ibrahim Adil Shah II",
+    "Muhammad Quli Qutb Shah",
+    "Mahmud Gawan"
+   ],
+   "answer": "Mohammed Adil Shah",
+   "why": "It has a famous whispering gallery.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "ab36b58979",
+   "chapter": "06-indo-islamic-architecture",
+   "kind": "original",
+   "stem": "Consider the following pairs (monument : city).",
+   "statements": [
+    "Charminar : Hyderabad",
+    "Ibrahim Rauza : Bijapur",
+    "Mahmud Gawan's madrasa : Golconda"
+   ],
+   "tail": "How many of the above pairs are correctly matched?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "answer": "Only two",
+   "why": "Mahmud Gawan's madrasa is at Bidar.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "f06e331fd6",
+   "chapter": "06-indo-islamic-architecture",
+   "kind": "original",
+   "stem": "The Khanqah-e-Moula (Shah Hamadan) in Srinagar is built mainly of",
+   "options": [
+    "wood, with a pyramidal roof",
+    "white marble",
+    "red sandstone",
+    "brick and terracotta"
+   ],
+   "answer": "wood, with a pyramidal roof",
+   "why": "Kashmir's mosques used timber and sloping roofs.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "33436ae660",
+   "chapter": "06-indo-islamic-architecture",
+   "kind": "original",
+   "stem": "A charbagh is",
+   "options": [
+    "a garden divided into four parts by water channels",
+    "a four-storey tower",
+    "a four-arched gateway",
+    "a tomb with four minarets"
+   ],
+   "answer": "a garden divided into four parts by water channels",
+   "why": "It stood for a paradise garden in Persian-Timurid tradition.",
+   "difficulty": "easy"
+  },
+  {
+   "id": "cdf3cac6d9",
+   "chapter": "06-indo-islamic-architecture",
+   "kind": "original",
+   "stem": "The Ram Bagh (Aram Bagh) garden at Agra is linked with",
+   "options": [
+    "Babur",
+    "Akbar",
+    "Jahangir",
+    "Shah Jahan"
+   ],
+   "answer": "Babur",
+   "why": "Babur also built mosques at Panipat and Ayodhya.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "e15d6fafeb",
+   "chapter": "06-indo-islamic-architecture",
+   "kind": "original",
+   "stem": "The Qila-i-Kuhna mosque stands inside",
+   "options": [
+    "the Purana Qila, Delhi",
+    "the Agra Fort",
+    "the Red Fort",
+    "Fatehpur Sikri"
+   ],
+   "answer": "the Purana Qila, Delhi",
+   "why": "It was built by Sher Shah Suri.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "0c94d9c46e",
+   "chapter": "06-indo-islamic-architecture",
+   "kind": "original",
+   "stem": "Akbar's buildings typically blend",
+   "options": [
+    "Hindu beam-and-pillar work with Islamic arches, in red sandstone",
+    "white marble with pietra dura",
+    "brick and stucco",
+    "wood with pyramid roofs"
+   ],
+   "answer": "Hindu beam-and-pillar work with Islamic arches, in red sandstone",
+   "why": "Marble and pietra dura came to dominate later, under Jahangir and Shah Jahan.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "1856021d8e",
+   "chapter": "06-indo-islamic-architecture",
+   "kind": "original",
+   "stem": "The Panch Mahal at Fatehpur Sikri is",
+   "options": [
+    "a five-storey pillared pavilion",
+    "a five-domed mosque",
+    "a tomb of five queens",
+    "a five-arched gateway"
+   ],
+   "answer": "a five-storey pillared pavilion",
+   "why": "Its plan recalls a Buddhist vihara.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "c399d86f6e",
+   "chapter": "06-indo-islamic-architecture",
+   "kind": "original",
+   "stem": "The Diwan-i-Khas at Fatehpur Sikri is famous for its",
+   "options": [
+    "single central pillar",
+    "whispering gallery",
+    "double dome",
+    "stepwell"
+   ],
+   "answer": "single central pillar",
+   "why": "Its carved pillar supports a platform reached by bridges.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "0101bd4e36",
+   "chapter": "06-indo-islamic-architecture",
+   "kind": "original",
+   "stem": "Akbar's tomb at Sikandra is unusual because",
+   "options": [
+    "it has no dome over the tomb",
+    "it is entirely of white marble",
+    "it stands on an island",
+    "it was built by Shah Jahan"
+   ],
+   "answer": "it has no dome over the tomb",
+   "why": "Jahangir built it, with minarets on the gateway.",
+   "difficulty": "hard"
+  },
+  {
+   "id": "6ef4d29255",
+   "chapter": "06-indo-islamic-architecture",
+   "kind": "original",
+   "stem": "The first Mughal building entirely in white marble is",
+   "options": [
+    "Itimad-ud-Daula's tomb",
+    "Humayun's tomb",
+    "the Taj Mahal",
+    "Akbar's tomb"
+   ],
+   "answer": "Itimad-ud-Daula's tomb",
+   "why": "Nur Jahan built it for her father; it is called the Baby Taj.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "e0b7d0e3d8",
+   "chapter": "06-indo-islamic-architecture",
+   "kind": "original",
+   "stem": "Pietra dura in Mughal buildings is",
+   "options": [
+    "inlay of coloured stones in marble",
+    "painting on wet plaster",
+    "carved wooden screens",
+    "glazed tile work"
+   ],
+   "answer": "inlay of coloured stones in marble",
+   "why": "The name is Italian.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "6022feed95",
+   "chapter": "06-indo-islamic-architecture",
+   "kind": "original",
+   "stem": "Nishat Bagh in Srinagar was laid out by",
+   "options": [
+    "Asaf Khan",
+    "Jahangir",
+    "Dara Shikoh",
+    "Ali Mardan Khan"
+   ],
+   "answer": "Asaf Khan",
+   "why": "Jahangir built the nearby Shalimar Bagh.",
+   "difficulty": "hard"
+  },
+  {
+   "id": "a77f963dfd",
+   "chapter": "06-indo-islamic-architecture",
+   "kind": "original",
+   "stem": "The calligraphy on the Taj Mahal was done by",
+   "options": [
+    "Amanat Khan",
+    "Ustad Ahmad Lahori",
+    "Abdus Samad",
+    "Mir Sayyid Ali"
+   ],
+   "answer": "Amanat Khan",
+   "why": "Ustad Ahmad Lahori is named as the chief architect.",
+   "difficulty": "hard"
+  },
+  {
+   "id": "8ee2ea453e",
+   "chapter": "06-indo-islamic-architecture",
+   "kind": "original",
+   "stem": "The Bibi ka Maqbara at Aurangabad, called the poor man's Taj, was built by",
+   "options": [
+    "Azam Shah for his mother",
+    "Aurangzeb for his daughter",
+    "Shah Jahan for his wife",
+    "Jahangir for Nur Jahan"
+   ],
+   "answer": "Azam Shah for his mother",
+   "why": "His mother was Aurangzeb's wife.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "8059cf55bd",
+   "chapter": "06-indo-islamic-architecture",
+   "kind": "original",
+   "stem": "The Bara Imambara at Lucknow was built in 1784",
+   "options": [
+    "as famine relief, in brick and stucco",
+    "as a Mughal fort in red sandstone",
+    "as a tomb in white marble",
+    "as a British court"
+   ],
+   "answer": "as famine relief, in brick and stucco",
+   "why": "Asaf-ud-daula built it; it has the bhool-bhulaiya maze.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "a51e8e87df",
+   "chapter": "06-indo-islamic-architecture",
+   "kind": "original",
+   "stem": "Safdarjung's tomb in Delhi (1754) is called",
+   "options": [
+    "the last flicker of Mughal architecture",
+    "the Baby Taj",
+    "the first garden tomb",
+    "the poor man's Taj"
+   ],
+   "answer": "the last flicker of Mughal architecture",
+   "why": "It was built for a nawab of Awadh.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "de1a6ede13",
+   "chapter": "06-indo-islamic-architecture",
+   "kind": "original",
+   "stem": "Which of the following are Indo-Saracenic buildings?",
+   "statements": [
+    "Victoria Memorial, Kolkata",
+    "Gateway of India, Mumbai",
+    "Madras High Court"
+   ],
+   "tail": "Select the correct answer using the code given below.",
+   "options": [
+    "1 only",
+    "1 and 2 only",
+    "2 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": "1, 2 and 3",
+   "why": "The style mixes Mughal domes with Gothic features.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "26a7d0ed10",
+   "chapter": "06-indo-islamic-architecture",
+   "kind": "original",
+   "stem": "Arrange the following \"firsts\" of Indo-Islamic architecture in order.",
+   "statements": [
+    "Double dome",
+    "True dome",
+    "True arch",
+    "Grand charbagh garden-tomb"
+   ],
+   "tail": "Select the correct order.",
+   "options": [
+    "3-2-1-4",
+    "2-3-1-4",
+    "3-1-2-4",
+    "3-2-4-1"
+   ],
+   "answer": "3-2-1-4",
+   "why": "Balban's tomb, the Alai Darwaza, Sikandar Lodi's tomb, then Humayun's tomb.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "pyq-2017-8a60c8",
+   "chapter": "04-dance-music",
+   "kind": "pyq",
+   "upsc": "2017",
+   "stem": "With reference to Manipuri Sankirtana, consider the following statements :",
+   "statements": [
+    "It is a song and dance performance.",
+    "Cymbals are the only musical instruments used in the performance.",
+    "It is performed to narrate the life and deeds of Lord Krishna."
+   ],
+   "tail": "Which of the statements given above is/are correct ?",
+   "options": [
+    "1, 2 and 3",
+    "1 and 3 only",
+    "2 and 3 only",
+    "1 only"
+   ],
+   "answer": "1 and 3 only",
+   "why": "Manipuri Sankirtana is a song-and-dance ritual on Krishna's life; drums (pung) as well as cymbals are used."
+  }
+ ]
+}

@@ -1,0 +1,5418 @@
+{
+ "subject": "international-relations",
+ "version": 1,
+ "questions": [
+  {
+   "id": "549c8cf9b6",
+   "chapter": "00-foreign-policy-big-picture",
+   "stem": "\"Strategic autonomy\" in Indian foreign policy means",
+   "options": [
+    "keeping freedom to choose partners issue by issue without joining any military bloc",
+    "joining a military alliance led by one great power",
+    "cutting trade ties with major powers",
+    "staying out of all international organisations"
+   ],
+   "answer": "keeping freedom to choose partners issue by issue without joining any military bloc",
+   "why": "It grew out of non-alignment and today shows up as multi-alignment."
+  },
+  {
+   "id": "f27e62a08d",
+   "chapter": "00-foreign-policy-big-picture",
+   "stem": "The India-US civil nuclear deal allowed India nuclear trade",
+   "options": [
+    "without signing the NPT",
+    "after signing the NPT",
+    "only after signing the CTBT",
+    "only with the United States"
+   ],
+   "answer": "without signing the NPT",
+   "why": "The NSG waiver of 2008 opened nuclear commerce with many countries while India stayed outside the NPT."
+  },
+  {
+   "id": "2d3a124c0e",
+   "chapter": "01-groupings-india-is-in",
+   "stem": "Which of these groupings does India NOT belong to?",
+   "options": [
+    "RCEP",
+    "BIMSTEC",
+    "Shanghai Cooperation Organisation",
+    "Quad"
+   ],
+   "answer": "RCEP",
+   "why": "India walked out of the RCEP talks in 2019, fearing a flood of imports, mainly from China."
+  },
+  {
+   "id": "dc529c454b",
+   "chapter": "01-groupings-india-is-in",
+   "stem": "BIMSTEC links countries around the",
+   "options": [
+    "Bay of Bengal",
+    "Arabian Sea",
+    "Indian Ocean rim as a whole",
+    "Mekong river"
+   ],
+   "answer": "Bay of Bengal",
+   "why": "Its members are Bangladesh, Bhutan, India, Myanmar, Nepal, Sri Lanka and Thailand."
+  },
+  {
+   "id": "502d592ad0",
+   "chapter": "02-un-bodies",
+   "stem": "The UN Charter was signed at",
+   "options": [
+    "San Francisco",
+    "New York",
+    "Geneva",
+    "Yalta"
+   ],
+   "answer": "San Francisco",
+   "why": "It was signed on 26 June 1945 and came into force on 24 October 1945, now UN Day."
+  },
+  {
+   "id": "cbd92efc3c",
+   "chapter": "02-un-bodies",
+   "stem": "The \"Uniting for Consensus\" group in UN Security Council reform",
+   "options": [
+    "opposes new permanent seats",
+    "supports permanent seats for India, Brazil, Germany and Japan",
+    "wants to abolish the veto at once",
+    "represents the African Union"
+   ],
+   "answer": "opposes new permanent seats",
+   "why": "It includes Pakistan, Italy, Argentina and South Korea; the G4 (India, Brazil, Germany, Japan) want permanent seats."
+  },
+  {
+   "id": "7fa2171261",
+   "chapter": "03-india-and-neighbours",
+   "stem": "Under the Indus Waters Treaty (1960), the western rivers allotted mainly to Pakistan are",
+   "options": [
+    "Indus, Jhelum and Chenab",
+    "Ravi, Beas and Sutlej",
+    "Indus, Ravi and Sutlej",
+    "Jhelum, Beas and Chenab"
+   ],
+   "answer": "Indus, Jhelum and Chenab",
+   "why": "India got the eastern rivers (Ravi, Beas, Sutlej); the World Bank brokered the treaty."
+  },
+  {
+   "id": "946cdc2c4d",
+   "chapter": "03-india-and-neighbours",
+   "stem": "The Zaranj-Delaram road, built by India, is in",
+   "options": [
+    "Afghanistan",
+    "Iran",
+    "Myanmar",
+    "Nepal"
+   ],
+   "answer": "Afghanistan",
+   "why": "It links western Afghanistan to Iran's border, toward Chabahar port, bypassing Pakistan."
+  },
+  {
+   "id": "c701002766",
+   "chapter": "04-india-china",
+   "stem": "Aksai Chin, held by China and claimed by India, lies in the",
+   "options": [
+    "western sector of the boundary",
+    "middle sector of the boundary",
+    "eastern sector of the boundary",
+    "Siliguri corridor"
+   ],
+   "answer": "western sector of the boundary",
+   "why": "China built a road through it linking Xinjiang with Tibet; Arunachal Pradesh is the eastern sector dispute."
+  },
+  {
+   "id": "dac3d996f2",
+   "chapter": "04-india-china",
+   "stem": "The McMahon Line was drawn at the",
+   "options": [
+    "Simla Convention (1914)",
+    "Panchsheel Agreement (1954)",
+    "Wuhan summit (2018)",
+    "Treaty of Lhasa (1904)"
+   ],
+   "answer": "Simla Convention (1914)",
+   "why": "China never accepted the Simla Convention, which is the root of the eastern-sector dispute."
+  },
+  {
+   "id": "c7b045302a",
+   "chapter": "05-india-usa-indo-pacific",
+   "stem": "The Quad brings together India and",
+   "options": [
+    "the US, Japan and Australia",
+    "the US, the UK and Australia",
+    "Japan, South Korea and Australia",
+    "the US, France and Japan"
+   ],
+   "answer": "the US, Japan and Australia",
+   "why": "AUKUS is the US-UK-Australia pact; the Quad is not a military alliance."
+  },
+  {
+   "id": "13087fbfba",
+   "chapter": "05-india-usa-indo-pacific",
+   "stem": "Consider the following statements:",
+   "statements": [
+    "India bought the S-400 air defence system from Russia.",
+    "The Quad is a formal military alliance with a mutual defence clause."
+   ],
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "1 only",
+   "why": "The Quad has no mutual defence clause; it works on maritime security, health, technology and supply chains."
+  },
+  {
+   "id": "d19ca2966a",
+   "chapter": "06-russia-europe-japan",
+   "stem": "The Kudankulam nuclear power plant is being built with help from",
+   "options": [
+    "Russia",
+    "France",
+    "Japan",
+    "the United States"
+   ],
+   "answer": "Russia",
+   "why": "France is the partner for the planned Jaitapur plant."
+  },
+  {
+   "id": "8a8f39ba5d",
+   "chapter": "06-russia-europe-japan",
+   "stem": "The Mumbai-Ahmedabad bullet train is being built with help from",
+   "options": [
+    "Japan",
+    "France",
+    "China",
+    "Germany"
+   ],
+   "answer": "Japan",
+   "why": "Japan is funding it with a low-interest loan and Shinkansen technology."
+  },
+  {
+   "id": "179d358467",
+   "chapter": "07-west-asia-central-asia-energy",
+   "stem": "India is developing the Shahid Beheshti terminal at",
+   "options": [
+    "Chabahar, Iran",
+    "Gwadar, Pakistan",
+    "Duqm, Oman",
+    "Bandar Abbas, Iran"
+   ],
+   "answer": "Chabahar, Iran",
+   "why": "Chabahar gives India a route to Afghanistan and Central Asia around Pakistan; Gwadar is China-backed."
+  },
+  {
+   "id": "d528117786",
+   "chapter": "07-west-asia-central-asia-energy",
+   "stem": "India's underground Strategic Petroleum Reserves are at",
+   "options": [
+    "Visakhapatnam, Mangaluru and Padur",
+    "Mumbai, Kandla and Kochi",
+    "Paradip, Haldia and Chennai",
+    "Jamnagar, Panipat and Bina"
+   ],
+   "answer": "Visakhapatnam, Mangaluru and Padur",
+   "why": "They hold crude for emergencies; Chandikhol and Padur phase 2 are planned next."
+  },
+  {
+   "id": "497d91f9c5",
+   "chapter": "08-indian-ocean-africa",
+   "stem": "SAGAR, India's Indian Ocean vision (2015), stands for",
+   "options": [
+    "Security and Growth for All in the Region",
+    "South Asian Growth and Regional cooperation",
+    "Strategic Alliance for Global Advancement and Resilience",
+    "Sea And Ground Assets for Readiness"
+   ],
+   "answer": "Security and Growth for All in the Region",
+   "why": "In 2025 it was widened into MAHASAGAR for the Global South."
+  },
+  {
+   "id": "2580641d01",
+   "chapter": "08-indian-ocean-africa",
+   "stem": "The Indian Navy has run anti-piracy patrols in the Gulf of Aden",
+   "options": [
+    "since 2008",
+    "since 1991",
+    "since 2020",
+    "since 1971"
+   ],
+   "answer": "since 2008",
+   "why": "The patrols began after Somali piracy surged in 2008."
+  },
+  {
+   "id": "e9659f2771",
+   "chapter": "09-diaspora-soft-power",
+   "stem": "Pravasi Bharatiya Divas is marked on 9 January because on that date",
+   "options": [
+    "Gandhi returned to India from South Africa in 1915",
+    "India became a republic",
+    "the first Indians left for Fiji",
+    "the Ministry of Overseas Indian Affairs was set up"
+   ],
+   "answer": "Gandhi returned to India from South Africa in 1915",
+   "why": "Gandhi came back to Bombay on 9 January 1915."
+  },
+  {
+   "id": "dc16b24e3d",
+   "chapter": "09-diaspora-soft-power",
+   "stem": "International Day of Yoga (21 June) was declared by",
+   "options": [
+    "a UN General Assembly resolution of December 2014",
+    "a UNESCO decision of 2016",
+    "a WHO resolution of 2015",
+    "a G20 declaration of 2023"
+   ],
+   "answer": "a UN General Assembly resolution of December 2014",
+   "why": "India proposed it and a record number of countries co-sponsored it."
+  },
+  {
+   "id": "pyq-2026-98e89c",
+   "chapter": "10-prelims-bodies-pacts-places",
+   "kind": "pyq",
+   "upsc": "2026",
+   "stem": "Match List I with List II and select the answer using the code given below the Lists :\nList I (INTERPOL Notice)\nA. Silver Notice\nB. Blue Notice\nC. Black Notice\nD. Green Notice\nList II (Description)\n1. To seek information on unidentified bodies\n2. To collect additional information about a person’s identity, location, or activities in relation to a criminal investigation\n3. To provide warning about a person’s criminal activities, where the person is considered to be a possible threat to public safety\n4. To identify and trace criminal assets\nCode : ABCD",
+   "options": [
+    "3 1 2 4",
+    "3 2 1 4",
+    "4 2 1 3",
+    "4 1 2 3"
+   ],
+   "answer": "4 2 1 3",
+   "why": "INTERPOL Silver notices trace criminal assets, Blue notices seek more information on a person, Black notices identify bodies and Green notices warn of a person's criminal activities.",
+   "key_note": "Unofficial key"
+  },
+  {
+   "id": "pyq-2026-289e61",
+   "chapter": "10-prelims-bodies-pacts-places",
+   "kind": "pyq",
+   "upsc": "2026",
+   "stem": "Which of the following connectivity projects is/are a part of cooperation between India and the ASEAN member countries ?",
+   "statements": [
+    "Kaladan Multi-Modal Transit Transport Project",
+    "IMT Trilateral Highway",
+    "Agartala-Akhaura Rail Line"
+   ],
+   "tail": "Select the answer using the code given below :",
+   "options": [
+    "1 and 2",
+    "2 and 3",
+    "1 and 3",
+    "2 only"
+   ],
+   "answer": "1 and 2",
+   "why": "The Kaladan project and the India-Myanmar-Thailand highway link India with ASEAN members; the Agartala-Akhaura line links India and Bangladesh.",
+   "key_note": "Unofficial key"
+  },
+  {
+   "id": "pyq-2026-852f7a",
+   "chapter": "03-india-and-neighbours",
+   "kind": "pyq",
+   "upsc": "2026",
+   "stem": "Match List I with List II and select the answer using the code given below the Lists :\nList I (Project Supported by India)\nA. Mangdechhu Hydroelectric Project\nB. Restoration of Stor Palace\nC. District Hospital at Dickoya\nD. Institute of Security and Law Enforcement Studies\nList II (Country)\n1. Maldives\n2. Afghanistan\n3. Bhutan\n4. Sri Lanka\nCode : ABCD",
+   "options": [
+    "1 4 2 3",
+    "3 2 4 1",
+    "3 4 2 1",
+    "1 2 4 3"
+   ],
+   "answer": "3 2 4 1",
+   "why": "India built Mangdechhu in Bhutan, restored the Stor Palace in Kabul, built the Dickoya hospital in Sri Lanka and the security and law enforcement institute in the Maldives.",
+   "key_note": "Unofficial key"
+  },
+  {
+   "id": "pyq-2026-f556b8",
+   "chapter": "10-prelims-bodies-pacts-places",
+   "kind": "pyq",
+   "upsc": "2026",
+   "stem": "Consider the following statements about platforms for multilateral co-operation :",
+   "statements": [
+    "The ‘Colombo Process’ is a regional consultative process in which member states take binding decisions by consensus.",
+    "The ‘Abu Dhabi Dialogue’ is a voluntary non-binding consultative process among Asian countries of labour origin and destination to facilitate regional cooperation on contractual labour mobility.",
+    "The ‘Global Forum for Migration and Development’, created upon the proposal of a former UN Secretary General, is a voluntary forum whose decisions are non-binding in nature."
+   ],
+   "tail": "Which of the statements given above is/are correct ?",
+   "options": [
+    "1, 2 and 3",
+    "1 and 3 only",
+    "2 and 3 only",
+    "2 only"
+   ],
+   "answer": "2 and 3 only",
+   "why": "The Colombo Process and the Abu Dhabi Dialogue are voluntary, non-binding forums on labour migration; neither takes binding decisions.",
+   "key_note": "Unofficial key"
+  },
+  {
+   "id": "pyq-2026-3c93a5",
+   "chapter": "10-prelims-bodies-pacts-places",
+   "kind": "pyq",
+   "upsc": "2026",
+   "stem": "Consider the following UN organisations/agencies :",
+   "statements": [
+    "World Food Programme",
+    "United Nations Children’s Fund",
+    "United Nations High Commissioner for Refugees",
+    "International Labour Organisation"
+   ],
+   "tail": "How many of the above has/have been awarded the Nobel Prize twice ?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "answer": "1",
+   "why": "Only the UNHCR has won the Peace Prize twice (1954, 1981); UNICEF, the ILO and the WFP won once each.",
+   "key_note": "Unofficial key"
+  },
+  {
+   "id": "pyq-2026-506213",
+   "chapter": "08-indian-ocean-africa",
+   "kind": "pyq",
+   "upsc": "2026",
+   "stem": "Match List I with List II and select the answer using the code given below the Lists :\nList I (UN Peacekeeping Operation)\nA. UNMIL\nB. MINURCAT\nC. MINUSTAH\nD. UNMISET\nList II (Period of Operation)\n1. 2007 – 2010\n2. 2002 – 2005\n3. 2003 – 2018\n4. 2004 – 2017\nCode : ABCD",
+   "options": [
+    "3 4 1 2",
+    "3 1 4 2",
+    "2 1 4 3",
+    "2 4 1 3"
+   ],
+   "answer": "3 1 4 2",
+   "why": "UNMIL in Liberia ran 2003-2018, MINURCAT in Chad and CAR 2007-2010, MINUSTAH in Haiti 2004-2017 and UNMISET in Timor-Leste 2002-2005.",
+   "key_note": "Unofficial key"
+  },
+  {
+   "id": "pyq-2026-3b0fcc",
+   "chapter": "10-prelims-bodies-pacts-places",
+   "kind": "pyq",
+   "upsc": "2026",
+   "stem": "Match List I with List II and select the answer using the code given below the Lists :\nList I (BIMSTEC Centre / Establishment)\nA. BIMSTEC Cultural Industries Observatory\nB. BIMSTEC Energy Centre\nC. BIMSTEC Centre for Weather and Climate\nD. BIMSTEC Technology Transfer Facility\nList II (Location)\n1. NOIDA\n2. Bengaluru\n3. Colombo\n4. Thimphu\nCode : ABCD",
+   "options": [
+    "3 2 1 4",
+    "3 1 2 4",
+    "4 2 1 3",
+    "4 1 2 3"
+   ],
+   "answer": "4 2 1 3",
+   "why": "The BIMSTEC Cultural Industries Observatory is in Thimphu, the Energy Centre in Bengaluru, the weather and climate centre in Noida and the Technology Transfer Facility in Colombo.",
+   "key_note": "Unofficial key"
+  },
+  {
+   "id": "pyq-2026-3273a9",
+   "chapter": "10-prelims-bodies-pacts-places",
+   "kind": "pyq",
+   "upsc": "2026",
+   "stem": "Which of the following countries are members of the European Union ?",
+   "statements": [
+    "Belarus",
+    "Poland",
+    "Germany",
+    "Switzerland"
+   ],
+   "tail": "Select the answer using the code given below :",
+   "options": [
+    "1, 2 and 4",
+    "1 and 4 only",
+    "2 and 3",
+    "2 and 4 only"
+   ],
+   "answer": "2 and 3",
+   "why": "Poland and Germany are EU members; Belarus and Switzerland are not.",
+   "key_note": "Unofficial key"
+  },
+  {
+   "id": "pyq-2025-e9b647",
+   "chapter": "10-prelims-bodies-pacts-places",
+   "kind": "pyq",
+   "upsc": "2025",
+   "stem": "Consider the following countries :",
+   "statements": [
+    "Austria",
+    "Bulgaria",
+    "Croatia",
+    "Serbia",
+    "Sweden",
+    "North Macedonia"
+   ],
+   "tail": "How many of the above are members of the North Atlantic Treaty Organization?",
+   "options": [
+    "Only three",
+    "Only four",
+    "Only five",
+    "All the six"
+   ],
+   "answer": "Only four",
+   "why": "Bulgaria, Croatia, North Macedonia and Sweden are NATO members; Austria and Serbia are not.",
+   "key_note": "Unofficial key",
+   "numbering": "roman"
+  },
+  {
+   "id": "pyq-2025-2089d8",
+   "chapter": "10-prelims-bodies-pacts-places",
+   "kind": "pyq",
+   "upsc": "2025",
+   "stem": "Consider the following statements in respect of BIMSTEC :",
+   "statements": [
+    "It is a regional organization consisting of seven member States till January 2025.",
+    "It came into existence with the signing of the Dhaka Declaration, 1999.",
+    "Bangladesh, India, Sri Lanka, Thailand and Nepal are founding member States of BIMSTEC.",
+    "In BIMSTEC, the subsector of ‘tourism’ is being led by India."
+   ],
+   "tail": "Which of the statements given above is/are correct?",
+   "options": [
+    "I and II",
+    "II and III",
+    "I and IV",
+    "I only"
+   ],
+   "answer": "I only",
+   "why": "BIMSTEC has seven members, but it was founded by the Bangkok Declaration of 1997 with Bangladesh, India, Sri Lanka and Thailand; Nepal joined later.",
+   "key_note": "Unofficial key",
+   "numbering": "roman"
+  },
+  {
+   "id": "pyq-2025-24dcc0",
+   "chapter": "10-prelims-bodies-pacts-places",
+   "kind": "pyq",
+   "upsc": "2025",
+   "stem": "Consider the following statements regarding AI Action Summit held in Grand Palais, Paris in February 2025 :",
+   "statements": [
+    "Co-chaired with India, the event builds on the advances made at the Bletchley Park Summit held in 2023 and the Seoul Summit held in 2024.",
+    "Along with other countries, US and UK also signed the declaration on inclusive and sustainable AI."
+   ],
+   "tail": "Which of the statements given above is/are correct?",
+   "options": [
+    "I only",
+    "II only",
+    "Both I and II",
+    "Neither I nor II"
+   ],
+   "answer": "I only",
+   "why": "India co-chaired the Paris AI Action Summit, but the US and the UK did not sign its declaration.",
+   "key_note": "Unofficial key",
+   "numbering": "roman"
+  },
+  {
+   "id": "pyq-2025-04ce43",
+   "chapter": "01-groupings-india-is-in",
+   "kind": "pyq",
+   "upsc": "2025",
+   "stem": "Consider the following statements with regard to BRICS :",
+   "statements": [
+    "16th BRICS Summit was held under the Chairship of Russia in Kazan.",
+    "Indonesia has become a full member of BRICS.",
+    "The theme of the 16th BRICS Summit was Strengthening Multiculturalism for Just Global Development and Security."
+   ],
+   "tail": "Which of the statements given above is/are correct?",
+   "options": [
+    "I and II",
+    "II and III",
+    "I and III",
+    "I only"
+   ],
+   "answer": "I and II",
+   "why": "Russia chaired BRICS in 2024 with the summit at Kazan and Indonesia became a full member in January 2025; the theme spoke of multilateralism, not multiculturalism.",
+   "key_note": "Unofficial key",
+   "numbering": "roman"
+  },
+  {
+   "id": "pyq-2024-de8afa",
+   "chapter": "09-diaspora-soft-power",
+   "kind": "pyq",
+   "upsc": "2024",
+   "stem": "Operations undertaken by the Army towards upliftment of the local population in remote areas to include addressing of their basic needs is called :",
+   "options": [
+    "Operation Sankalp",
+    "Operation Maitri",
+    "Operation Sadbhavana",
+    "Operation Madad"
+   ],
+   "answer": "Operation Sadbhavana",
+   "why": "Operation Sadbhavana is the Army's welfare outreach in remote areas such as Jammu and Kashmir and Ladakh."
+  },
+  {
+   "id": "pyq-2024-c7a9e7",
+   "chapter": "10-prelims-bodies-pacts-places",
+   "kind": "pyq",
+   "upsc": "2024",
+   "stem": "Consider the following pairs : Country | Reason for being in the news",
+   "statements": [
+    "Argentina | Worst economic crisis",
+    "Sudan | War between the country's regular army and paramilitary forces",
+    "Turkey | Rescinded its membership of NATO"
+   ],
+   "tail": "How many of the pairs given above are correctly matched ?",
+   "options": [
+    "Only one pair",
+    "Only two pairs",
+    "All three pairs",
+    "None of the pairs"
+   ],
+   "answer": "Only two pairs",
+   "why": "Argentina faced a deep economic crisis and Sudan a war between its army and the RSF; Turkey has not left NATO."
+  },
+  {
+   "id": "pyq-2024-2dc653",
+   "chapter": "10-prelims-bodies-pacts-places",
+   "kind": "pyq",
+   "upsc": "2024",
+   "stem": "Consider the following statements :\nStatement-I : Recently, Venezuela has achieved a rapid recovery from its economic crisis and succeeded in preventing its people from fleeing/emigrating to other countries.\nStatement-II : Venezuela has the world's largest oil reserves.\nWhich one of the following is correct in respect of the above statements ?",
+   "options": [
+    "Both Statement-I and Statement-II are correct and Statement-II explains Statement-I",
+    "Both Statement-I and Statement-II are correct, but Statement-II does <i>not</i> explain Statement-I",
+    "Statement-I is correct, but Statement-II is incorrect",
+    "Statement-I is incorrect, but Statement-II is correct"
+   ],
+   "answer": "Statement-I is incorrect, but Statement-II is correct",
+   "why": "Venezuela has the world's largest proven oil reserves, but millions have emigrated amid its crisis."
+  },
+  {
+   "id": "pyq-2023-0be452",
+   "chapter": "09-diaspora-soft-power",
+   "kind": "pyq",
+   "upsc": "2023",
+   "stem": "Which one of the following countries has been suffering from decades of civil strife and food shortages and was in news in the recent past for its very severe famine?",
+   "options": [
+    "Angola",
+    "Costa Rica",
+    "Ecuador",
+    "Somalia"
+   ],
+   "answer": "Somalia",
+   "why": "Somalia has seen decades of conflict and repeated famine."
+  },
+  {
+   "id": "pyq-2023-4bc716",
+   "chapter": "10-prelims-bodies-pacts-places",
+   "kind": "pyq",
+   "upsc": "2023",
+   "stem": "Consider the following statements :\nStatement–I : Switzerland is one of the leading exporters of gold in terms of value.\nStatement–II : Switzerland has the second largest gold reserves in the world.\nWhich one of the following is correct in respect of the above statements?",
+   "options": [
+    "Both Statement–I and Statement–II are correct and Statement–II is the correct explanation for Statement–I",
+    "Both Statement–I and Statement–II are correct and Statement–II is not the correct explanation for Statement–I",
+    "Statement–I is correct but Statement–II is incorrect",
+    "Statement–I is incorrect but Statement–II is correct"
+   ],
+   "answer": "Statement–I is correct but Statement–II is incorrect",
+   "why": "Switzerland is a top gold exporter as a refining hub, but it does not hold the second largest gold reserves."
+  },
+  {
+   "id": "pyq-2023-ccc2c9",
+   "chapter": "10-prelims-bodies-pacts-places",
+   "kind": "pyq",
+   "upsc": "2023",
+   "stem": "Consider the following statements :\nStatement–I : Recently, the United States of America (USA) and the European Union (EU) have launched the 'Trade and Technology Council'.\nStatement–II : The USA and the EU claim that through this they are trying to bring technological progress and physical productivity under their control.\nWhich one of the following is correct in respect of the above statements?",
+   "options": [
+    "Both Statement–I and Statement–II are correct and Statement–II is the correct explanation for Statement–I",
+    "Both Statement–I and Statement–II are correct and Statement–II is not the correct explanation for Statement–I",
+    "Statement–I is correct but Statement–II is incorrect",
+    "Statement–I is incorrect but Statement–II is correct"
+   ],
+   "answer": "Statement–I is correct but Statement–II is incorrect",
+   "why": "The US-EU Trade and Technology Council was launched in 2021 to coordinate on trade and technology, not to control productivity."
+  },
+  {
+   "id": "pyq-2023-8af228",
+   "chapter": "10-prelims-bodies-pacts-places",
+   "kind": "pyq",
+   "upsc": "2023",
+   "stem": "Consider the following statements :",
+   "statements": [
+    "Recently, all the countries of the United Nations have adopted the first-ever compact for international migration, the 'Global Compact for Safe, Orderly and Regular Migration (GCM)'.",
+    "The objectives and commitments stated in the GCM are binding on the UN member countries.",
+    "The GCM addresses internal migration or internally displaced people also in its objectives and commitments."
+   ],
+   "tail": "How many of the above statements are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "answer": "None",
+   "why": "The migration compact was not adopted by every country, is not binding and does not cover internal displacement."
+  },
+  {
+   "id": "pyq-2023-e66369",
+   "chapter": "07-west-asia-central-asia-energy",
+   "kind": "pyq",
+   "upsc": "2023",
+   "stem": "Consider the following statements :\nStatement–I : Israel has established diplomatic relations with some Arab States.\nStatement–II : The 'Arab Peace Initiative' mediated by Saudi Arabia was signed by Israel and Arab League.\nWhich one of the following is correct in respect of the above statements?",
+   "options": [
+    "Both Statement–I and Statement–II are correct and Statement–II is the correct explanation for Statement–I",
+    "Both Statement–I and Statement–II are correct and Statement–II is not the correct explanation for Statement–I",
+    "Statement–I is correct but Statement–II is incorrect",
+    "Statement–I is incorrect but Statement–II is correct"
+   ],
+   "answer": "Statement–I is correct but Statement–II is incorrect",
+   "why": "Israel has ties with several Arab states (the Abraham Accords), but the Saudi-led Arab Peace Initiative of 2002 was never signed by Israel."
+  },
+  {
+   "id": "pyq-2023-4076fa",
+   "chapter": "10-prelims-bodies-pacts-places",
+   "kind": "pyq",
+   "upsc": "2023",
+   "stem": "Consider the following pairs : Area of conflict mentioned in news",
+   "statements": [
+    "Donbas : Syria",
+    "Kachin : Ethiopia",
+    "Tigray : North Yemen"
+   ],
+   "tail": "How many of the above pairs are correctly matched?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "answer": "None",
+   "why": "Donbas is in Ukraine, Kachin in Myanmar and Tigray in Ethiopia."
+  },
+  {
+   "id": "pyq-2023-ac3426",
+   "chapter": "10-prelims-bodies-pacts-places",
+   "kind": "pyq",
+   "upsc": "2023",
+   "stem": "In the recent years Chad, Guinea, Mali and Sudan caught the international attention for which one of the following reasons common to all of them?",
+   "options": [
+    "Discovery of rich deposits of rare earth elements",
+    "Establishment of Chinese military bases",
+    "Southward expansion of Sahara Desert",
+    "Successful coups"
+   ],
+   "answer": "Successful coups",
+   "why": "Chad, Guinea, Mali and Sudan all saw military coups in recent years."
+  },
+  {
+   "id": "pyq-2023-ce84e5",
+   "chapter": "10-prelims-bodies-pacts-places",
+   "kind": "pyq",
+   "upsc": "2023",
+   "stem": "Consider the following statements about G-20 :",
+   "statements": [
+    "The G-20 group was originally established as a platform for the Finance Ministers and Central Bank Governors to discuss the international economic and financial issues.",
+    "Digital public infrastructure is one of India's G-20 priorities."
+   ],
+   "tail": "Which of the statements given above is/are correct?",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "Both 1 and 2",
+   "why": "The G20 began as a forum of finance ministers and central bank governors, and India made digital public infrastructure a priority of its 2023 presidency."
+  },
+  {
+   "id": "pyq-2022-c7d7c9",
+   "chapter": "10-prelims-bodies-pacts-places",
+   "kind": "pyq",
+   "upsc": "2022",
+   "stem": "With reference to the “G20 Common Framework”, consider the following statements :",
+   "statements": [
+    "It is an initiative endorsed by the G20 together with the Paris Club.",
+    "It is an initiative to support Low Income Countries with unsustainable debt."
+   ],
+   "tail": "Which of the statements given above is/are correct ?",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "Both 1 and 2",
+   "why": "The G20 Common Framework, agreed with the Paris Club, helps low-income countries restructure unsustainable debt."
+  },
+  {
+   "id": "pyq-2022-7b389b",
+   "chapter": "10-prelims-bodies-pacts-places",
+   "kind": "pyq",
+   "upsc": "2022",
+   "stem": "Consider the following :",
+   "statements": [
+    "Asian Infrastructure Investment Bank",
+    "Missile Technology Control Regime",
+    "Shanghai Cooperation Organisation India is a member of which of the above ?"
+   ],
+   "options": [
+    "1 and 2 only",
+    "3 only",
+    "2 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": "1, 2 and 3",
+   "why": "India is a member of the AIIB, the MTCR and the SCO."
+  },
+  {
+   "id": "pyq-2022-08e6c8",
+   "chapter": "05-india-usa-indo-pacific",
+   "kind": "pyq",
+   "upsc": "2022",
+   "stem": "Consider the following statements :",
+   "statements": [
+    "Vietnam has been one of the fastest growing economies in the world in the recent years.",
+    "Vietnam is led by a multi-party political system.",
+    "Vietnam's economic growth is linked to its integration with global supply chains and focus on exports.",
+    "For a long time Vietnam's low labour costs and stable exchange rates have attracted global manufacturers.",
+    "Vietnam has the most productive e-service sector in the Indo-Pacific region."
+   ],
+   "tail": "Which of the statements given above are correct ?",
+   "options": [
+    "2 and 4",
+    "3 and 5",
+    "1, 3 and 4",
+    "1 and 2"
+   ],
+   "answer": "1, 3 and 4",
+   "why": "Vietnam grew fast through export-led integration into supply chains and low labour costs, under one-party rule."
+  },
+  {
+   "id": "pyq-2022-446019",
+   "chapter": "10-prelims-bodies-pacts-places",
+   "kind": "pyq",
+   "upsc": "2022",
+   "stem": "With reference to the \"United Nations Credentials Committee\", consider the following statements :",
+   "statements": [
+    "It is a committee set up by the UN Security Council and works under its supervision.",
+    "It traditionally meets in March, June and September every year.",
+    "It assesses the credentials of all UN members before submitting a report to the General Assembly for approval."
+   ],
+   "tail": "Which of the statements given above is/are correct ?",
+   "options": [
+    "3 only",
+    "1 and 3",
+    "2 and 3",
+    "1 and 2"
+   ],
+   "answer": "3 only",
+   "why": "The Credentials Committee is a General Assembly committee that checks members' credentials, usually once a year."
+  },
+  {
+   "id": "pyq-2022-63fb01",
+   "chapter": "10-prelims-bodies-pacts-places",
+   "kind": "pyq",
+   "upsc": "2022",
+   "stem": "With reference to the United Nations General Assembly, consider the following statements :",
+   "statements": [
+    "The UN General Assembly can grant observer status to the non-member States.",
+    "Inter-governmental organisations can seek observer status in the UN General Assembly.",
+    "Permanent Observers in the UN General Assembly can maintain missions at the UN headquarters."
+   ],
+   "tail": "Which of the statements given above are correct ?",
+   "options": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": "1, 2 and 3",
+   "why": "The General Assembly grants observer status to non-member states and to intergovernmental bodies, and permanent observers keep missions in New York."
+  },
+  {
+   "id": "pyq-2022-ec87ea",
+   "chapter": "10-prelims-bodies-pacts-places",
+   "kind": "pyq",
+   "upsc": "2022",
+   "stem": "Consider the following statements :",
+   "statements": [
+    "Bidibidi is a large refugee settlement in north-western Kenya.",
+    "Some people who fled from South Sudan civil war live in Bidibidi.",
+    "Some people who fled from civil war in Somalia live in Dadaab refugee complex in Kenya."
+   ],
+   "tail": "Which of the statements given above is/are correct ?",
+   "options": [
+    "1 and 2",
+    "2 only",
+    "2 and 3",
+    "3 only"
+   ],
+   "answer": "2 and 3",
+   "why": "Bidibidi is in north-west Uganda and holds South Sudanese refugees; Dadaab in Kenya holds Somalis."
+  },
+  {
+   "id": "pyq-2022-dda86e",
+   "chapter": "10-prelims-bodies-pacts-places",
+   "kind": "pyq",
+   "upsc": "2022",
+   "stem": "Consider the following countries :",
+   "statements": [
+    "Armenia",
+    "Azerbaijan",
+    "Croatia",
+    "Romania",
+    "Uzbekistan"
+   ],
+   "tail": "Which of the above are members of the Organization of Turkic States ?",
+   "options": [
+    "1, 2 and 4",
+    "1 and 3",
+    "2 and 5",
+    "3, 4 and 5"
+   ],
+   "answer": "2 and 5",
+   "why": "Azerbaijan and Uzbekistan are members of the Organization of Turkic States."
+  },
+  {
+   "id": "pyq-2022-df5937",
+   "chapter": "08-indian-ocean-africa",
+   "kind": "pyq",
+   "upsc": "2022",
+   "stem": "Which one of the following statements best reflects the issue with Senkaku Islands, sometimes mentioned in the news ?",
+   "options": [
+    "It is generally believed that they are artificial islands made by a country around South China Sea.",
+    "China and Japan engage in maritime disputes over these islands in East China Sea.",
+    "A permanent American military base has been set up there to help Taiwan to increase its defence capabilities.",
+    "Though International Court of Justice declared them as no man's land, some South-East Asian countries claim them."
+   ],
+   "answer": "China and Japan engage in maritime disputes over these islands in East China Sea.",
+   "why": "China and Japan both claim the Senkaku (Diaoyu) islands in the East China Sea."
+  },
+  {
+   "id": "pyq-2022-e43642",
+   "chapter": "10-prelims-bodies-pacts-places",
+   "kind": "pyq",
+   "upsc": "2022",
+   "stem": "Consider the following pairs : Country : Important reason for being in the news recently",
+   "statements": [
+    "Chad — Setting up of permanent military base by China",
+    "Guinea — Suspension of Constitution and Government by military",
+    "Lebanon — Severe and prolonged economic depression",
+    "Tunisia — Suspension of Parliament by President"
+   ],
+   "tail": "How many pairs given above are correctly matched ?",
+   "options": [
+    "Only one pair",
+    "Only two pairs",
+    "Only three pairs",
+    "All four pairs"
+   ],
+   "answer": "Only three pairs",
+   "why": "Guinea's military suspended its constitution, Lebanon is in deep depression and Tunisia's president suspended parliament; China has no base in Chad."
+  },
+  {
+   "id": "pyq-2021-212993",
+   "chapter": "10-prelims-bodies-pacts-places",
+   "kind": "pyq",
+   "upsc": "2021",
+   "stem": "Consider the following statements :",
+   "statements": [
+    "21st February is declared to be the International Mother Language Day by UNICEF.",
+    "The demand that Bangla has to be one of the national languages was raised in the Constituent Assembly of Pakistan."
+   ],
+   "tail": "Which of the above statements is/are correct?",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "2 only",
+   "why": "UNESCO, not UNICEF, declared 21 February International Mother Language Day, recalling the Bangla language movement in Pakistan."
+  },
+  {
+   "id": "pyq-2020-6a3306",
+   "chapter": "10-prelims-bodies-pacts-places",
+   "kind": "pyq",
+   "upsc": "2020",
+   "stem": "Consider the following pairs : International agreement/set-up — Subject",
+   "statements": [
+    "Alma-Ata Declaration — Healthcare of the people",
+    "Hague Convention — Biological and chemical weapons",
+    "Talanoa Dialogue — Global climate change",
+    "Under2 Coalition — Child rights"
+   ],
+   "tail": "Which of the pairs given above is/are correctly matched ?",
+   "options": [
+    "1 and 2 only",
+    "4 only",
+    "1 and 3 only",
+    "2, 3 and 4 only"
+   ],
+   "answer": "1 and 3 only",
+   "why": "Alma-Ata (1978) was on primary healthcare and Talanoa on climate; the Hague Conventions dealt with the laws of war and Under2 is a climate coalition."
+  },
+  {
+   "id": "pyq-2020-dc8b6b",
+   "chapter": "10-prelims-bodies-pacts-places",
+   "kind": "pyq",
+   "upsc": "2020",
+   "stem": "In which one of the following groups are all the four countries members of G20 ?",
+   "options": [
+    "Argentina, Mexico, South Africa and Turkey",
+    "Australia, Canada, Malaysia and New Zealand",
+    "Brazil, Iran, Saudi Arabia and Vietnam",
+    "Indonesia, Japan, Singapore and South Korea"
+   ],
+   "answer": "Argentina, Mexico, South Africa and Turkey",
+   "why": "Argentina, Mexico, South Africa and Turkey are all G20 members."
+  },
+  {
+   "id": "pyq-2019-dae9ad",
+   "chapter": "10-prelims-bodies-pacts-places",
+   "kind": "pyq",
+   "upsc": "2019",
+   "stem": "Consider the following statements :",
+   "statements": [
+    "The United Nations Convention against Corruption (UNCAC) has a ‘Protocol against the Smuggling of Migrants by Land, Sea and Air’.",
+    "The UNCAC is the ever-first legally binding global anti-corruption instrument.",
+    "A highlight of the United Nations Convention against Transnational Organized Crime (UNTOC) is the inclusion of a specific chapter aimed at returning assets to their rightful owners from whom they had been taken illicitly.",
+    "The United Nations Office on Drugs and Crime (UNODC) is mandated by its member States to assist in the implementation of both UNCAC and UNTOC."
+   ],
+   "tail": "Which of the statements given above are correct?",
+   "options": [
+    "1 and 3 only",
+    "2, 3 and 4 only",
+    "2 and 4 only",
+    "1, 2, 3 and 4"
+   ],
+   "answer": "2 and 4 only",
+   "why": "UNCAC is the first binding global anti-corruption treaty; the migrant smuggling protocol belongs to UNTOC."
+  },
+  {
+   "id": "pyq-2019-155cf5",
+   "chapter": "10-prelims-bodies-pacts-places",
+   "kind": "pyq",
+   "upsc": "2019",
+   "stem": "Recently, India signed a deal known as 'Action Plan for Prioritization and Implementation of Cooperation Areas in the Nuclear Field' with which of the following countries?",
+   "options": [
+    "Japan",
+    "Russia",
+    "The United Kingdom",
+    "The United States of America"
+   ],
+   "answer": "Russia",
+   "why": "India and Russia signed this nuclear cooperation action plan in 2018."
+  },
+  {
+   "id": "pyq-2018-2b7871",
+   "chapter": "10-prelims-bodies-pacts-places",
+   "kind": "pyq",
+   "upsc": "2018",
+   "stem": "\"Rule of Law Index\" is released by which of the following ?",
+   "options": [
+    "Amnesty International",
+    "International Court of Justice",
+    "The Office of UN Commissioner for Human Rights",
+    "World Justice Project"
+   ],
+   "answer": "World Justice Project",
+   "why": "The Rule of Law Index is published by the World Justice Project."
+  },
+  {
+   "id": "pyq-2018-045ec9",
+   "chapter": "09-diaspora-soft-power",
+   "kind": "pyq",
+   "upsc": "2018",
+   "stem": "Very recently, in which of the following countries have lakhs of people either suffered from severe famine/acute malnutrition or died due to starvation caused by war/ethnic conflicts ?",
+   "options": [
+    "Angola and Zambia",
+    "Morocco and Tunisia",
+    "Venezuela and Colombia",
+    "Yemen and South Sudan"
+   ],
+   "answer": "Yemen and South Sudan",
+   "why": "Wars in Yemen and South Sudan caused famine and severe hunger."
+  },
+  {
+   "id": "pyq-2018-bf674b",
+   "chapter": "07-west-asia-central-asia-energy",
+   "kind": "pyq",
+   "upsc": "2018",
+   "stem": "The term \"two-state solution\" is sometimes mentioned in the news in the context of the affairs of",
+   "options": [
+    "China",
+    "Israel",
+    "Iraq",
+    "Yemen"
+   ],
+   "answer": "Israel",
+   "why": "The two-state solution means an Israeli and a Palestinian state side by side."
+  },
+  {
+   "id": "pyq-2018-efb8a2",
+   "chapter": "10-prelims-bodies-pacts-places",
+   "kind": "pyq",
+   "upsc": "2018",
+   "stem": "Consider the following pairs : Regions sometimes mentioned in news — Country",
+   "statements": [
+    "Catalonia — Spain",
+    "Crimea — Hungary",
+    "Mindanao — Philippines",
+    "Oromia — Nigeria"
+   ],
+   "tail": "Which of the pairs given above are correctly matched ?",
+   "options": [
+    "1, 2 and 3",
+    "3 and 4 only",
+    "1 and 3 only",
+    "2 and 4 only"
+   ],
+   "answer": "1 and 3 only",
+   "why": "Catalonia is in Spain and Mindanao in the Philippines; Crimea is in Ukraine and Oromia in Ethiopia."
+  },
+  {
+   "id": "pyq-2017-663f3a",
+   "chapter": "08-indian-ocean-africa",
+   "kind": "pyq",
+   "upsc": "2017",
+   "stem": "Consider the following in respect of Indian Ocean Naval Symposium (IONS) :",
+   "statements": [
+    "Inaugural IONS was held in India in 2015 under the chairmanship of the Indian Navy.",
+    "IONS is a voluntary initiative that seeks to increase maritime co-operation among navies of the littoral states of the Indian Ocean Region."
+   ],
+   "tail": "Which of the above statements is/are correct ?",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "2 only",
+   "why": "IONS links navies of Indian Ocean littoral states; India hosted its first meeting in 2008."
+  },
+  {
+   "id": "pyq-2017-75a3ec",
+   "chapter": "10-prelims-bodies-pacts-places",
+   "kind": "pyq",
+   "upsc": "2017",
+   "stem": "'Broad-based Trade and Investment Agreement (BTIA)' is sometimes seen in the news in the context of negotiations held between India and",
+   "options": [
+    "European Union",
+    "Gulf Cooperation Council",
+    "Organization for Economic Cooperation and Development",
+    "Shanghai Cooperation Organization"
+   ],
+   "answer": "European Union",
+   "why": "The BTIA is the India-EU free trade agreement under negotiation."
+  },
+  {
+   "id": "pyq-2017-bd77ca",
+   "chapter": "07-west-asia-central-asia-energy",
+   "kind": "pyq",
+   "upsc": "2017",
+   "stem": "What is the importance of developing Chabahar Port by India ?",
+   "options": [
+    "India's trade with African countries will enormously increase.",
+    "India's relations with oil-producing Arab countries will be strengthened.",
+    "India will not depend on Pakistan for access to Afghanistan and Central Asia.",
+    "Pakistan will facilitate and protect the installation of a gas pipeline between Iraq and India."
+   ],
+   "answer": "India will not depend on Pakistan for access to Afghanistan and Central Asia.",
+   "why": "Chabahar in Iran gives India a route to Afghanistan and Central Asia that bypasses Pakistan."
+  },
+  {
+   "id": "pyq-2016-2fe27d",
+   "chapter": "03-india-and-neighbours",
+   "kind": "pyq",
+   "upsc": "2016",
+   "stem": "Consider the following pairs : Community sometimes mentioned in the news",
+   "statements": [
+    "Kurd : Bangladesh",
+    "Madhesi : Nepal",
+    "Rohingya : Myanmar"
+   ],
+   "tail": "Which of the pairs given above is/are correctly matched?",
+   "options": [
+    "1 and 2",
+    "2 only",
+    "2 and 3",
+    "3 only"
+   ],
+   "answer": "2 and 3",
+   "why": "Madhesis live in the Nepal Terai and Rohingyas in Myanmar's Rakhine; Kurds are in West Asia, not Bangladesh."
+  },
+  {
+   "id": "pyq-2016-fb74fa",
+   "chapter": "10-prelims-bodies-pacts-places",
+   "kind": "pyq",
+   "upsc": "2016",
+   "stem": "With reference to 'Organization for the Prohibition of Chemical Weapons (OPCW)', consider the following statements :",
+   "statements": [
+    "It is an organization of European Union in working relation with NATO and WHO.",
+    "It monitors chemical industry to prevent new weapons from emerging.",
+    "It provides assistance and protection to States (Parties) against chemical weapons threats."
+   ],
+   "tail": "Which of the statements given above is/are correct?",
+   "options": [
+    "1 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": "2 and 3 only",
+   "why": "The OPCW is the independent body that implements the Chemical Weapons Convention; it is not an EU body."
+  },
+  {
+   "id": "pyq-2016-788086",
+   "chapter": "05-india-usa-indo-pacific",
+   "kind": "pyq",
+   "upsc": "2016",
+   "stem": "With reference to the 'Trans-Pacific Partnership', consider the following statements :",
+   "statements": [
+    "It is an agreement among all the Pacific Rim countries except China and Russia.",
+    "It is a strategic alliance for the purpose of maritime security only."
+   ],
+   "tail": "Which of the statements given above is/are correct?",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "Neither 1 nor 2",
+   "why": "The TPP covered only some Pacific Rim economies and was a trade pact, not a security alliance."
+  },
+  {
+   "id": "pyq-2016-55c75a",
+   "chapter": "10-prelims-bodies-pacts-places",
+   "kind": "pyq",
+   "upsc": "2016",
+   "stem": "Consider the following statements : The India-Africa Summit",
+   "statements": [
+    "held in 2015 was the third such Summit",
+    "was actually initiated by Jawaharlal Nehru in 1951"
+   ],
+   "tail": "Which of the statements given above is/are correct?",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "1 only",
+   "why": "The 2015 India-Africa Forum Summit was the third; the first was held in 2008."
+  },
+  {
+   "id": "pyq-2016-282a2f",
+   "chapter": "10-prelims-bodies-pacts-places",
+   "kind": "pyq",
+   "upsc": "2016",
+   "stem": "'Doctors Without Borders (Medecins Sans Frontieres)', often in the news, is",
+   "options": [
+    "a division of World Health Organization",
+    "a non-governmental international organization",
+    "an inter-governmental agency sponsored by European Union",
+    "a specialized agency of the United Nations"
+   ],
+   "answer": "a non-governmental international organization",
+   "why": "MSF is an independent international NGO for emergency medical aid."
+  },
+  {
+   "id": "pyq-2016-bc5624",
+   "chapter": "07-west-asia-central-asia-energy",
+   "kind": "pyq",
+   "upsc": "2016",
+   "stem": "Which of the following is not a member of 'Gulf Cooperation Council'?",
+   "options": [
+    "Iran",
+    "Saudi Arabia",
+    "Oman",
+    "Kuwait"
+   ],
+   "answer": "Iran",
+   "why": "The Gulf Cooperation Council has six Arab members; Iran is not one."
+  },
+  {
+   "id": "pyq-2016-863922",
+   "chapter": "04-india-china",
+   "kind": "pyq",
+   "upsc": "2016",
+   "stem": "'Belt and Road Initiative' is sometimes mentioned in the news in the context of the affairs of",
+   "options": [
+    "African Union",
+    "Brazil",
+    "European Union",
+    "China"
+   ],
+   "answer": "China",
+   "why": "The Belt and Road Initiative is China's overland and maritime infrastructure plan."
+  },
+  {
+   "id": "pyq-2016-cef966",
+   "chapter": "10-prelims-bodies-pacts-places",
+   "kind": "pyq",
+   "upsc": "2016",
+   "stem": "'European Stability Mechanism', sometimes seen in the news, is an",
+   "options": [
+    "agency created by EU to deal with the impact of millions of refugees arriving from Middle East",
+    "agency of EU that provides financial assistance to eurozone countries",
+    "agency of EU to deal with all the bilateral and multilateral agreements on trade",
+    "agency of EU to deal with the conflicts arising among the member countries"
+   ],
+   "answer": "agency of EU that provides financial assistance to eurozone countries",
+   "why": "The European Stability Mechanism lends to euro area countries in financial trouble."
+  },
+  {
+   "id": "pyq-2015-592ea7",
+   "chapter": "10-prelims-bodies-pacts-places",
+   "kind": "pyq",
+   "upsc": "2015",
+   "stem": "The 'Fortaleza Declaration', recently in the news, is related to the affairs of",
+   "options": [
+    "ASEAN",
+    "BRICS",
+    "OECD",
+    "WTO"
+   ],
+   "answer": "BRICS",
+   "why": "The Fortaleza Declaration (2014) came from the BRICS summit that set up the New Development Bank."
+  },
+  {
+   "id": "pyq-2015-bc3c15",
+   "chapter": "10-prelims-bodies-pacts-places",
+   "kind": "pyq",
+   "upsc": "2015",
+   "stem": "Amnesty International is",
+   "options": [
+    "an agency of the United Nations to help refugees of civil wars",
+    "a global Human Rights Movement",
+    "a non-governmental voluntary organization to help very poor people",
+    "an inter-governmental agency to cater to medical emergencies in war-ravaged regions"
+   ],
+   "answer": "a global Human Rights Movement",
+   "why": "Amnesty International is a global human rights movement."
+  },
+  {
+   "id": "pyq-2015-9845f1",
+   "chapter": "01-groupings-india-is-in",
+   "kind": "pyq",
+   "upsc": "2015",
+   "stem": "India is a member of which among the following?",
+   "statements": [
+    "Asia-Pacific Economic Cooperation",
+    "Association of South-East Asian Nations",
+    "East Asia Summit"
+   ],
+   "tail": "Select the correct answer using the code given below.",
+   "options": [
+    "1 and 2 only",
+    "3 only",
+    "1, 2 and 3",
+    "India is a member of none of them"
+   ],
+   "answer": "3 only",
+   "why": "India is in the East Asia Summit but is not a member of APEC or ASEAN."
+  },
+  {
+   "id": "pyq-2015-9798d7",
+   "chapter": "08-indian-ocean-africa",
+   "kind": "pyq",
+   "upsc": "2015",
+   "stem": "With reference to 'Indian Ocean Rim Association for Regional Cooperation (IOR-ARC)', consider the following statements :",
+   "statements": [
+    "It was established very recently in response to incidents of piracy and accidents of oil spills.",
+    "It is an alliance meant for maritime security only."
+   ],
+   "tail": "Which of the statements given above is/are correct?",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "Neither 1 nor 2",
+   "why": "IORA was set up in 1997 for economic cooperation, not as a maritime security pact."
+  },
+  {
+   "id": "pyq-2015-625a65",
+   "chapter": "10-prelims-bodies-pacts-places",
+   "kind": "pyq",
+   "upsc": "2015",
+   "stem": "'Beijing Declaration and Platform for Action', often seen in the news, is",
+   "options": [
+    "a strategy to tackle the regional terrorism, an outcome of a meeting of the Shanghai Cooperation Organization",
+    "a plan of action for sustainable economic growth in the Asia-Pacific Region, an outcome of the deliberations of the Asia-Pacific Economic Forum",
+    "an agenda for women's empowerment, an outcome of a World Conference convened by the United Nations",
+    "a strategy to combat wildlife trafficking, a declaration of the East Asia Summit"
+   ],
+   "answer": "an agenda for women's empowerment, an outcome of a World Conference convened by the United Nations",
+   "why": "The Beijing Declaration and Platform for Action came from the UN's Fourth World Conference on Women (1995)."
+  },
+  {
+   "id": "pyq-2015-74805e",
+   "chapter": "10-prelims-bodies-pacts-places",
+   "kind": "pyq",
+   "upsc": "2015",
+   "stem": "Consider the following countries :",
+   "statements": [
+    "China",
+    "France",
+    "India",
+    "Israel",
+    "Pakistan"
+   ],
+   "tail": "Which among the above are Nuclear Weapons States as recognized by the Treaty on the Non-Proliferation of Nuclear Weapons, commonly known as Nuclear Non-Proliferation Treaty (NPT)?",
+   "options": [
+    "1 and 2 only",
+    "1, 3, 4 and 5 only",
+    "2, 4 and 5 only",
+    "1, 2, 3, 4 and 5"
+   ],
+   "answer": "1 and 2 only",
+   "why": "The NPT recognises only the US, Russia, the UK, France and China as nuclear weapon states."
+  },
+  {
+   "id": "pyq-2014-38399b",
+   "chapter": "09-diaspora-soft-power",
+   "kind": "pyq",
+   "upsc": "2014",
+   "stem": "Consider the following pairs : Region often in news",
+   "statements": [
+    "Chechnya",
+    "Darfur",
+    "Swat Valley"
+   ],
+   "tail": "Which of the above pairs is/are correctly matched?",
+   "options": [
+    "1 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": "1 only",
+   "why": "Chechnya is in Russia; Darfur is in Sudan and Swat in Pakistan."
+  },
+  {
+   "id": "pyq-2011-2c2a6c",
+   "chapter": "00-foreign-policy-big-picture",
+   "kind": "pyq",
+   "upsc": "2011",
+   "stem": "The “New START” treaty was in the news. What is this treaty?",
+   "options": [
+    "It is a bilateral strategic nuclear arms reduction treaty between the USA and the Russian Federation",
+    "It is a multilateral energy security cooperation treaty among the members of the East Asia Summit",
+    "It is a treaty between the Russian Federation and the European Union for energy security cooperation",
+    "It is a multilateral cooperation treaty among the BRICS countries for the promotion of trade"
+   ],
+   "answer": "It is a bilateral strategic nuclear arms reduction treaty between the USA and the Russian Federation",
+   "why": "New START is the US-Russia treaty that caps deployed strategic nuclear warheads and launchers."
+  },
+  {
+   "id": "pyq-2011-e797b4",
+   "chapter": "07-west-asia-central-asia-energy",
+   "kind": "pyq",
+   "upsc": "2011",
+   "stem": "With reference to “Look East Policy” of India, consider the following statements:",
+   "statements": [
+    "India wants to establish itself as an important regional player in the East Asian affairs.",
+    "India wants to plug the vacuum created by the termination of Cold War.",
+    "India wants to restore the historical and cultural ties with its neighbours in Southeast and East Asia."
+   ],
+   "tail": "Which of the statements given above is/are correct?",
+   "options": [
+    "1 only",
+    "1 and 3 only",
+    "3 only",
+    "1, 2 and 3"
+   ],
+   "answer": "1 and 3 only",
+   "why": "Look East aimed to make India a player in East Asia and renew old cultural ties."
+  },
+  {
+   "id": "pyq-2010-058dc7",
+   "chapter": "10-prelims-bodies-pacts-places",
+   "kind": "pyq",
+   "upsc": "2010",
+   "stem": "With reference to the United Nations Convention on the Rights of the Child, consider the following:",
+   "statements": [
+    "The Right to Development",
+    "The Right to Expression",
+    "The Right to Recreation"
+   ],
+   "tail": "Which of the above is/are the Rights of the child?",
+   "options": [
+    "1 only",
+    "1 and 3 only",
+    "2 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": "1, 2 and 3",
+   "why": "The UN Convention on the Rights of the Child covers development, expression and recreation."
+  },
+  {
+   "id": "pyq-2009-b1097d",
+   "chapter": "10-prelims-bodies-pacts-places",
+   "kind": "pyq",
+   "upsc": "2009",
+   "stem": "Consider the following countries :",
+   "statements": [
+    "Switzerland",
+    "Malta",
+    "Bulgaria"
+   ],
+   "tail": "Which of the above are members of European Union ?",
+   "options": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": "2 and 3 only",
+   "why": "Malta and Bulgaria are EU members; Switzerland is not."
+  },
+  {
+   "id": "pyq-2009-8f8dd7",
+   "chapter": "10-prelims-bodies-pacts-places",
+   "kind": "pyq",
+   "upsc": "2009",
+   "stem": "Consider the following pairs : Organization — Location of Headquarters",
+   "statements": [
+    "Asian Development Bank — Tokyo",
+    "Asia-Pacific Economic Cooperation — Singapore",
+    "Association of South East Asian Nations — Bangkok"
+   ],
+   "tail": "Which of the above pairs is/are correctly matched ?",
+   "options": [
+    "1 and 2 only",
+    "2 only",
+    "2 and 3 only",
+    "3 only"
+   ],
+   "answer": "2 only",
+   "why": "APEC's secretariat is in Singapore; the ADB is in Manila and ASEAN in Jakarta."
+  },
+  {
+   "id": "pyq-2009-bfde1c",
+   "chapter": "02-un-bodies",
+   "kind": "pyq",
+   "upsc": "2009",
+   "stem": "With reference to the United Nations, consider the following statements :",
+   "statements": [
+    "The Economic and Social Council (ECOSOC) of UN consists of 24 member States.",
+    "It is elected by a 2⁄3rd majority of the General Assembly for a 3-year term."
+   ],
+   "tail": "Which of the statements given above is/are correct ?",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "2 only",
+   "why": "ECOSOC has 54 members, elected by the General Assembly for three-year terms."
+  },
+  {
+   "id": "pyq-2009-e5aab0",
+   "chapter": "10-prelims-bodies-pacts-places",
+   "kind": "pyq",
+   "upsc": "2009",
+   "stem": "Who among the following is the founder of World Economic Forum ?",
+   "options": [
+    "Klaus Schwab",
+    "John Kenneth Galbraith",
+    "Robert Zoellick",
+    "Paul Krugman"
+   ],
+   "answer": "Klaus Schwab",
+   "why": "Klaus Schwab founded the World Economic Forum in 1971."
+  },
+  {
+   "id": "pyq-2009-cf9af2",
+   "chapter": "02-un-bodies",
+   "kind": "pyq",
+   "upsc": "2009",
+   "stem": "The Security Council of UN consists of 5 permanent members, and the remaining 10 members are elected by the General Assembly for a term of",
+   "options": [
+    "1 year",
+    "2 years",
+    "3 years",
+    "5 years"
+   ],
+   "answer": "2 years",
+   "why": "The ten non-permanent Security Council members are elected for two-year terms."
+  },
+  {
+   "id": "pyq-2009-2e74e9",
+   "chapter": "10-prelims-bodies-pacts-places",
+   "kind": "pyq",
+   "upsc": "2009",
+   "stem": "A present group of nations known as 'G-8' started first as G-7. Which one among the following was not one of them ?",
+   "options": [
+    "Canada",
+    "Italy",
+    "Japan",
+    "Russia"
+   ],
+   "answer": "Russia",
+   "why": "Russia joined the G7 later to make the G8 and was suspended in 2014."
+  },
+  {
+   "id": "pyq-2009-285e72",
+   "chapter": "10-prelims-bodies-pacts-places",
+   "kind": "pyq",
+   "upsc": "2009",
+   "stem": "NAMA-11 (Nama-11) group of countries frequently appears in the news in the context of the affairs of which one of the following?",
+   "options": [
+    "Nuclear Suppliers Group",
+    "World Bank",
+    "World Economic Forum",
+    "World Trade Organization"
+   ],
+   "answer": "World Trade Organization",
+   "why": "NAMA-11 is a WTO group of developing countries in talks on industrial tariffs."
+  },
+  {
+   "id": "pyq-2008-a047d0",
+   "chapter": "07-west-asia-central-asia-energy",
+   "kind": "pyq",
+   "upsc": "2008",
+   "stem": "Match List-I with List-II and select the correct answer using the code given below the Lists:\nList-I (Service/Agency)\nA. Foreign Intelligence Service\nB. Ministry of State Security\nC. Secret Intelligence Service\nD. The Mossad\nList-II (Country)\n1. Israel\n2. Britain\n3. China\n4. Russia\nCode:",
+   "options": [
+    "A B C D 4 1 2 3",
+    "A B C D 2 3 4 1",
+    "A B C D 4 3 2 1",
+    "A B C D 2 1 4 3"
+   ],
+   "answer": "A B C D 4 3 2 1",
+   "why": "The Foreign Intelligence Service is Russian, the Ministry of State Security Chinese, the Secret Intelligence Service British and Mossad Israeli."
+  },
+  {
+   "id": "pyq-2008-4747c6",
+   "chapter": "10-prelims-bodies-pacts-places",
+   "kind": "pyq",
+   "upsc": "2008",
+   "stem": "Consider the following statements:",
+   "statements": [
+    "The Nuclear Suppliers Group has 24 countries as its members.",
+    "India is a member of the Nuclear Suppliers Group."
+   ],
+   "tail": "Which of the statements given above is/are correct?",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "Neither 1 nor 2",
+   "why": "The Nuclear Suppliers Group has 48 members and India is not one."
+  },
+  {
+   "id": "pyq-2008-a7a8dd",
+   "chapter": "05-india-usa-indo-pacific",
+   "kind": "pyq",
+   "upsc": "2008",
+   "stem": "‘Hand-in-Hand 2007’, a joint anti-terrorism military training was held by the officers of the Indian Army and officers of Army of which one of the following countries?",
+   "options": [
+    "China",
+    "Japan",
+    "Russia",
+    "USA"
+   ],
+   "answer": "China",
+   "why": "Hand-in-Hand is the India-China army exercise against terrorism."
+  },
+  {
+   "id": "pyq-2007-a7d831",
+   "chapter": "10-prelims-bodies-pacts-places",
+   "kind": "pyq",
+   "upsc": "2007",
+   "stem": "Where are the headquarters of the Organization of Islamic Conference (OIC) located?",
+   "options": [
+    "Dubai",
+    "Jeddah",
+    "Islamabad",
+    "Ankara"
+   ],
+   "answer": "Jeddah",
+   "why": "The OIC is headquartered at Jeddah."
+  },
+  {
+   "id": "pyq-2007-5b47e7",
+   "chapter": "10-prelims-bodies-pacts-places",
+   "kind": "pyq",
+   "upsc": "2007",
+   "stem": "Which one of the following is NOT a member of the Shanghai Cooperation Organization?",
+   "options": [
+    "Russia",
+    "Kazakhstan",
+    "Ukraine",
+    "Uzbekistan"
+   ],
+   "answer": "Ukraine",
+   "why": "Ukraine is not a member of the SCO."
+  },
+  {
+   "id": "pyq-2007-d4d439",
+   "chapter": "10-prelims-bodies-pacts-places",
+   "kind": "pyq",
+   "upsc": "2007",
+   "stem": "Consider the following statements:",
+   "statements": [
+    "North Atlantic Co-operation Council (NACC) is the name of the new organization which has replaced the North Atlantic Treaty Organization (NATO).",
+    "The United States of America and the United Kingdom became members of NATO when it was formed in 1949."
+   ],
+   "tail": "Which of the statements given above is/are correct?",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "2 only",
+   "why": "NATO still exists, and the US and UK were founding members in 1949."
+  },
+  {
+   "id": "pyq-2007-f08a5a",
+   "chapter": "07-west-asia-central-asia-energy",
+   "kind": "pyq",
+   "upsc": "2007",
+   "stem": "What was the purpose of Operation Sukoon launched by the Government of India?",
+   "options": [
+    "Helping Indonesia in its efforts to rehabilitate the victims of earthquake in that country",
+    "Evacuating Indian nationals from Lebanon during the conflict in the Middle East",
+    "Assisting United Nations in helping the civil-war victims in the Darfur region of North Africa",
+    "Providing a relief package to farmers after a spate of suicides by farmers in Andhra Pradesh"
+   ],
+   "answer": "Evacuating Indian nationals from Lebanon during the conflict in the Middle East",
+   "why": "Operation Sukoon (2006) evacuated Indians from Lebanon during the Israel-Hezbollah war."
+  },
+  {
+   "id": "pyq-2006-0c3e13",
+   "chapter": "10-prelims-bodies-pacts-places",
+   "kind": "pyq",
+   "upsc": "2006",
+   "stem": "Which one of the following countries is not a member of ASEAN?",
+   "options": [
+    "Vietnam",
+    "Brunei Darussalam",
+    "Bangladesh",
+    "Myanmar"
+   ],
+   "answer": "Bangladesh",
+   "why": "Bangladesh is not in ASEAN."
+  },
+  {
+   "id": "pyq-2006-12cc35",
+   "chapter": "10-prelims-bodies-pacts-places",
+   "kind": "pyq",
+   "upsc": "2006",
+   "stem": "Where is Davos—the venue of the annual meeting of World Economic Forum—located?",
+   "options": [
+    "France",
+    "Germany",
+    "Switzerland",
+    "Luxembourg"
+   ],
+   "answer": "Switzerland",
+   "why": "Davos is in Switzerland."
+  },
+  {
+   "id": "pyq-2006-50b6a1",
+   "chapter": "06-russia-europe-japan",
+   "kind": "pyq",
+   "upsc": "2006",
+   "stem": "Which one of the following countries is not a member of the Nordic Council?",
+   "options": [
+    "Norway",
+    "Denmark",
+    "Iceland",
+    "United Kingdom"
+   ],
+   "answer": "United Kingdom",
+   "why": "The Nordic Council covers Denmark, Finland, Iceland, Norway and Sweden, not the UK."
+  },
+  {
+   "id": "pyq-2005-f2bdb0",
+   "chapter": "10-prelims-bodies-pacts-places",
+   "kind": "pyq",
+   "upsc": "2005",
+   "stem": "Match items in the List-I with List-II and select the correct answer using the codes given below the lists:\nList I (Country)\n(A) Netherlands\n(B) Ukraine\n(C) Poland\n(D) Japan\nList II (Name of Parliament)\n1. Diet\n2. States General\n3. Supreme Council\n4. Sejm",
+   "options": [
+    "A–4 B–1 C–2 D–3",
+    "A–2 B–3 C–4 D–1",
+    "A–4 B–3 C–2 D–1",
+    "A–2 B–1 C–4 D–3"
+   ],
+   "answer": "A–2 B–3 C–4 D–1",
+   "why": "The Netherlands has the States General, Ukraine the Supreme Council (Verkhovna Rada), Poland the Sejm and Japan the Diet."
+  },
+  {
+   "id": "pyq-2005-be3b52",
+   "chapter": "06-russia-europe-japan",
+   "kind": "pyq",
+   "upsc": "2005",
+   "stem": "Consider the following statements :",
+   "statements": [
+    "The Parliament of Russia is called Federal Assembly.",
+    "The Council of the Federation in the Russian Parliament is the lower house",
+    "The name of the upper house in the Russian Parliament is State Duma."
+   ],
+   "tail": "Which of the statements given above is/are correct?",
+   "options": [
+    "1, 2 and 3",
+    "1 and 2",
+    "2 and 3",
+    "1 only"
+   ],
+   "answer": "1 only",
+   "why": "Russia's Federal Assembly has the Federation Council as upper house and the State Duma as lower house."
+  },
+  {
+   "id": "pyq-2005-662e23",
+   "chapter": "00-foreign-policy-big-picture",
+   "kind": "pyq",
+   "upsc": "2005",
+   "stem": "In which country is Bandung, where the Conference of African and Asian nations was held which led to establishing Non-Aligned Movement (NAM), situated?",
+   "options": [
+    "Thailand",
+    "Egypt",
+    "Indonesia",
+    "Philippines"
+   ],
+   "answer": "Indonesia",
+   "why": "Bandung, host of the 1955 Asian-African Conference, is in Indonesia."
+  },
+  {
+   "id": "pyq-2004-b38204",
+   "chapter": "07-west-asia-central-asia-energy",
+   "kind": "pyq",
+   "upsc": "2004",
+   "stem": "Consider the following statements:\n1. P.\nV. Narasimha Rao's Government established diplomatic relations between India and Israel.\n2. Ariel Sharon is the second Prime Minister of Israel to have visited India.\nWhich of these statements given above is/are correct?",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "1 only",
+   "why": "India set up full ties with Israel in 1992 under Narasimha Rao; Ariel Sharon (2003) was the first Israeli prime minister to visit."
+  },
+  {
+   "id": "pyq-2004-e2d197",
+   "chapter": "10-prelims-bodies-pacts-places",
+   "kind": "pyq",
+   "upsc": "2004",
+   "stem": "Match List I with List II and select the correct answer using the codes given below:\nList I (Agency)\n(A) United Nations Development Programme (UNDP)\n(B) United Nations Environment Programme (UNEP)\n(C) United Nations Industrial Development Organization (UNIDO)\n(D) Universal Postal Union (UPU)\nList II (Headquarters)\n1. Nairobi\n2. Vienna\n3. Berne\n4. New York\nCodes:",
+   "options": [
+    "A 2 B 3 C 4 D 1",
+    "A 4 B 1 C 2 D 3",
+    "A 2 B 1 C 4 D 3",
+    "A 4 B 3 C 2 D 1"
+   ],
+   "answer": "A 4 B 1 C 2 D 3",
+   "why": "UNDP is in New York, UNEP in Nairobi, UNIDO in Vienna and the UPU in Berne."
+  },
+  {
+   "id": "pyq-2003-b295e0",
+   "chapter": "03-india-and-neighbours",
+   "kind": "pyq",
+   "upsc": "2003",
+   "stem": "Consider the following statements regarding the relations between India and Pakistan:",
+   "statements": [
+    "During Shimla Agreement, Indira Gandhi and Zulfikar Bhutto agreed to maintain the sanctity of LoC",
+    "Lahore Summit took place in the year 1997",
+    "Islamabad Summit was held between Rajiv Gandhi and Nawaz Sharif"
+   ],
+   "tail": "Which of these statements is/are correct?",
+   "options": [
+    "1, 2 and 3",
+    "1 and 3",
+    "Only 2",
+    "Only 1"
+   ],
+   "answer": "Only 1",
+   "why": "At Shimla (1972) both sides agreed to respect the Line of Control; the Lahore summit was in 1999 and the Islamabad summit was Rajiv Gandhi with Benazir Bhutto."
+  },
+  {
+   "id": "pyq-2003-f6c17f",
+   "chapter": "09-diaspora-soft-power",
+   "kind": "pyq",
+   "upsc": "2003",
+   "stem": "Consider the following statements:",
+   "statements": [
+    "In Macedonia, ethnic Albanians are a minority.",
+    "In Kosovo, Serbians are a majority."
+   ],
+   "tail": "Which of these statements is/are correct?",
+   "options": [
+    "Only 1",
+    "Only 2",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "Only 1",
+   "why": "Ethnic Albanians are a minority in North Macedonia but the majority in Kosovo."
+  },
+  {
+   "id": "pyq-2001-ba2b24",
+   "chapter": "03-india-and-neighbours",
+   "kind": "pyq",
+   "upsc": "2001",
+   "stem": "Mekong Ganga Cooperation Project is",
+   "options": [
+    "an irrigation project involving India and Myanmar",
+    "a joint tourism initiative of some Asian countries",
+    "a hydroelectric power project involving India, Bangladesh and Myanmar",
+    "a defence and security agreement of India with its eastern neighbours"
+   ],
+   "answer": "a joint tourism initiative of some Asian countries",
+   "why": "Mekong-Ganga Cooperation links India with five Mekong countries on tourism, culture, education and transport."
+  },
+  {
+   "id": "pyq-1999-726819",
+   "chapter": "10-prelims-bodies-pacts-places",
+   "kind": "pyq",
+   "upsc": "1999",
+   "stem": "Consider the following statements about the European Union:",
+   "statements": [
+    "The European Union was known earlier as the European Community.",
+    "The Single European Act (1986) and the Maastricht Treaty were milestones in its formation.",
+    "Citizens of European Union countries enjoy dual citizenship.",
+    "Switzerland is a member of the European Union."
+   ],
+   "tail": "Which of the above statements are correct?",
+   "options": [
+    "I and IV",
+    "I and III",
+    "III and IV",
+    "I, II and III"
+   ],
+   "answer": "I, II and III",
+   "why": "The EU grew from the European Community through the Single European Act and the Maastricht Treaty, and its citizens hold EU citizenship beside their own; Switzerland is not a member.",
+   "numbering": "roman"
+  },
+  {
+   "id": "pyq-1998-27496b",
+   "chapter": "10-prelims-bodies-pacts-places",
+   "kind": "pyq",
+   "upsc": "1998",
+   "stem": "The currency of the proposed European Monetary Union will be",
+   "options": [
+    "Dollar",
+    "Euro",
+    "Guilder",
+    "Mark"
+   ],
+   "answer": "Euro",
+   "why": "The euro is the currency of the European monetary union."
+  },
+  {
+   "id": "pyq-1998-aa66f0",
+   "chapter": "06-russia-europe-japan",
+   "kind": "pyq",
+   "upsc": "1998",
+   "stem": "What are the official languages of the U.N.O.?",
+   "options": [
+    "English, French and Russian",
+    "English, French, German and Russian",
+    "English, French, Russian, Chinese and Hindi",
+    "English, French, Chinese, Russian, Arabian and Spanish"
+   ],
+   "answer": "English, French, Chinese, Russian, Arabian and Spanish",
+   "why": "The UN's six official languages are Arabic, Chinese, English, French, Russian and Spanish."
+  },
+  {
+   "id": "pyq-1997-1a5901",
+   "chapter": "10-prelims-bodies-pacts-places",
+   "kind": "pyq",
+   "upsc": "1997",
+   "stem": "The Basque separatist organisation is active in",
+   "options": [
+    "Russia",
+    "Cyprus",
+    "Portugal",
+    "Spain"
+   ],
+   "answer": "Spain",
+   "why": "Basque separatism is centred in northern Spain."
+  },
+  {
+   "id": "pyq-1997-8156fa",
+   "chapter": "00-foreign-policy-big-picture",
+   "kind": "pyq",
+   "upsc": "1997",
+   "stem": "Which one of the following is NOT a principle of “Panchsheel”?",
+   "options": [
+    "Non-alignment",
+    "Peaceful Co-existence",
+    "Mutual respect for each other’s territorial integrity and sovereignty",
+    "Mutual non-interference in each other’s internal affairs"
+   ],
+   "answer": "Non-alignment",
+   "why": "Panchsheel's five principles include peaceful coexistence, mutual respect for territory and sovereignty and non-interference; non-alignment is a separate policy."
+  },
+  {
+   "id": "pyq-1996-24e775",
+   "chapter": "10-prelims-bodies-pacts-places",
+   "kind": "pyq",
+   "upsc": "1996",
+   "stem": "‘They are fantastically diverse. They speak hundreds of languages and dialects. They comprise scores of ethnic groups. They include highly industrialised economies and up-and-coming economies. They span half the surface of the earth and are home to two-fifths of the world’s population.’ The group of countries referred to belongs to",
+   "options": [
+    "SAPTA",
+    "APEC",
+    "EC",
+    "CIS"
+   ],
+   "answer": "APEC",
+   "why": "APEC spans Pacific Rim economies that are hugely diverse and hold a large share of the world's people."
+  },
+  {
+   "id": "pyq-1995-894fd6",
+   "chapter": "10-prelims-bodies-pacts-places",
+   "kind": "pyq",
+   "upsc": "1995",
+   "stem": "Which one of the following countries had in 1994 voted against joining the European Union?",
+   "options": [
+    "Norway",
+    "Sweden",
+    "Finland",
+    "Austria"
+   ],
+   "answer": "Norway",
+   "why": "Norway voted against joining the EU in 1994."
+  },
+  {
+   "id": "fae03c44c9",
+   "chapter": "00-foreign-policy-big-picture",
+   "kind": "original",
+   "stem": "The Panchsheel principles were first set out in the preamble of the 1954 agreement between India and China on",
+   "options": [
+    "trade and intercourse with Tibet",
+    "the border in the western sector",
+    "the Indus waters",
+    "the Korean war"
+   ],
+   "answer": "trade and intercourse with Tibet",
+   "why": "The agreement was signed on 29 April 1954.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "a076f79179",
+   "chapter": "00-foreign-policy-big-picture",
+   "kind": "original",
+   "stem": "Which of the following is NOT one of the five Panchsheel principles?",
+   "options": [
+    "Collective security",
+    "Mutual non-aggression",
+    "Equality and mutual benefit",
+    "Peaceful coexistence"
+   ],
+   "answer": "Collective security",
+   "why": "The other principles are mutual respect for territory and sovereignty and non-interference.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "0ae52e4267",
+   "chapter": "00-foreign-policy-big-picture",
+   "kind": "original",
+   "stem": "The Asian-African Conference that helped shape the Non-Aligned Movement was held in 1955 at",
+   "options": [
+    "Bandung",
+    "Belgrade",
+    "Cairo",
+    "Colombo"
+   ],
+   "answer": "Bandung",
+   "why": "Bandung is in Indonesia.",
+   "difficulty": "easy"
+  },
+  {
+   "id": "da5c517f8c",
+   "chapter": "00-foreign-policy-big-picture",
+   "kind": "original",
+   "stem": "The first summit of the Non-Aligned Movement was held in 1961 at",
+   "options": [
+    "Belgrade",
+    "Bandung",
+    "New Delhi",
+    "Havana"
+   ],
+   "answer": "Belgrade",
+   "why": "Nehru, Nasser, Tito, Sukarno and Nkrumah are seen as its founders.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "b1c73963c8",
+   "chapter": "00-foreign-policy-big-picture",
+   "kind": "original",
+   "stem": "Non-alignment, as practised by India, meant",
+   "options": [
+    "judging each issue on its merits without joining a Cold War bloc",
+    "staying neutral and isolated from world affairs",
+    "refusing all foreign aid",
+    "a military alliance of newly free states"
+   ],
+   "answer": "judging each issue on its merits without joining a Cold War bloc",
+   "why": "It was active engagement, not neutrality.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "cf9a073275",
+   "chapter": "00-foreign-policy-big-picture",
+   "kind": "original",
+   "stem": "The India-Soviet Treaty of Peace, Friendship and Cooperation was signed in",
+   "options": [
+    "August 1971",
+    "October 1962",
+    "May 1974",
+    "June 1991"
+   ],
+   "answer": "August 1971",
+   "why": "It came as the US and China backed Pakistan before the Bangladesh war.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "23c6e27ce7",
+   "chapter": "00-foreign-policy-big-picture",
+   "kind": "original",
+   "stem": "India's first nuclear test, at Pokhran in 1974, was described as",
+   "options": [
+    "a peaceful nuclear explosion",
+    "a weapons test called Shakti",
+    "a joint test with the Soviet Union",
+    "a sub-critical test"
+   ],
+   "answer": "a peaceful nuclear explosion",
+   "why": "The 1998 tests were called Operation Shakti.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "2ce5d84737",
+   "chapter": "00-foreign-policy-big-picture",
+   "kind": "original",
+   "stem": "Which of the following were part of the 1991 crisis that reshaped India's foreign policy?",
+   "statements": [
+    "The Gulf War raised oil prices and hit remittances.",
+    "The Soviet Union collapsed.",
+    "Foreign exchange reserves fell to a few weeks of imports."
+   ],
+   "tail": "How many of the above statements are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "answer": "All three",
+   "why": "India turned to markets, investment and technology, mainly from the West and East Asia.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "a966bbbf6d",
+   "chapter": "00-foreign-policy-big-picture",
+   "kind": "original",
+   "stem": "The Look East Policy was launched in the early 1990s under",
+   "options": [
+    "P. V. Narasimha Rao",
+    "Indira Gandhi",
+    "I. K. Gujral",
+    "Atal Bihari Vajpayee"
+   ],
+   "answer": "P. V. Narasimha Rao",
+   "why": "It was upgraded to Act East in 2014.",
+   "difficulty": "easy"
+  },
+  {
+   "id": "de5cbd23d0",
+   "chapter": "00-foreign-policy-big-picture",
+   "kind": "original",
+   "stem": "The Gujral Doctrine (1996) was mainly about India's relations with",
+   "options": [
+    "its smaller neighbours",
+    "the great powers",
+    "the Gulf states",
+    "Africa"
+   ],
+   "answer": "its smaller neighbours",
+   "why": "India would give without asking for reciprocity and would not interfere in their affairs.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "595f3d8f34",
+   "chapter": "00-foreign-policy-big-picture",
+   "kind": "original",
+   "stem": "Act East Policy was announced in November 2014 at the",
+   "options": [
+    "East Asia Summit in Myanmar",
+    "ASEAN summit in Jakarta",
+    "G20 summit in Brisbane",
+    "BRICS summit in Fortaleza"
+   ],
+   "answer": "East Asia Summit in Myanmar",
+   "why": "It added security and connectivity to the trade focus of Look East.",
+   "difficulty": "hard"
+  },
+  {
+   "id": "5cc0e107a0",
+   "chapter": "00-foreign-policy-big-picture",
+   "kind": "original",
+   "stem": "Under Act East, the main gateway region in India is",
+   "options": [
+    "the North-East",
+    "the Andaman and Nicobar Islands only",
+    "Gujarat",
+    "Ladakh"
+   ],
+   "answer": "the North-East",
+   "why": "Connectivity projects through Myanmar link it to South-east Asia.",
+   "difficulty": "easy"
+  },
+  {
+   "id": "faf95d795f",
+   "chapter": "00-foreign-policy-big-picture",
+   "kind": "original",
+   "stem": "SAGAR, India's Indian Ocean vision announced in Mauritius in 2015, stands for",
+   "options": [
+    "Security and Growth for All in the Region",
+    "South Asian Group for Accelerated Reform",
+    "Strategic Alliance for Global Asian Rights",
+    "Sea and Air Guard for the Region"
+   ],
+   "answer": "Security and Growth for All in the Region",
+   "why": "It casts India as a first responder in the Indian Ocean.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "80d1490781",
+   "chapter": "00-foreign-policy-big-picture",
+   "kind": "original",
+   "stem": "SAGAR was widened in March 2025 into",
+   "options": [
+    "MAHASAGAR",
+    "SAGARMALA",
+    "MAITRI",
+    "NAVIC"
+   ],
+   "answer": "MAHASAGAR",
+   "why": "The new vision was again announced in Mauritius.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "cacd2d0fd8",
+   "chapter": "00-foreign-policy-big-picture",
+   "kind": "original",
+   "stem": "Multi-alignment in India's foreign policy means",
+   "options": [
+    "working with different partners on different issues at the same time",
+    "joining a single military alliance",
+    "staying out of all groupings",
+    "aligning only with the Global South"
+   ],
+   "answer": "working with different partners on different issues at the same time",
+   "why": "India works with the Quad, Russia, BRICS and the Gulf at once.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "fa88f504e5",
+   "chapter": "00-foreign-policy-big-picture",
+   "kind": "original",
+   "stem": "Connect Central Asia, a policy of India, was launched in",
+   "options": [
+    "2012",
+    "1996",
+    "2005",
+    "2019"
+   ],
+   "answer": "2012",
+   "why": "It sits beside Think West for the Gulf, Israel and Iran.",
+   "difficulty": "hard"
+  },
+  {
+   "id": "33a9a0ad2b",
+   "chapter": "00-foreign-policy-big-picture",
+   "kind": "original",
+   "stem": "The theme of India's G20 presidency in 2023 was",
+   "options": [
+    "One Earth, One Family, One Future",
+    "Building for Resilience and Sustainability",
+    "Recover Together, Recover Stronger",
+    "People, Planet, Prosperity"
+   ],
+   "answer": "One Earth, One Family, One Future",
+   "why": "It drew on the idea of Vasudhaiva Kutumbakam.",
+   "difficulty": "easy"
+  },
+  {
+   "id": "88cef765cf",
+   "chapter": "00-foreign-policy-big-picture",
+   "kind": "original",
+   "stem": "At the New Delhi G20 summit of September 2023, which body was admitted as a permanent member?",
+   "options": [
+    "The African Union",
+    "The European Union",
+    "ASEAN",
+    "The Arab League"
+   ],
+   "answer": "The African Union",
+   "why": "The EU was already a member.",
+   "difficulty": "easy"
+  },
+  {
+   "id": "10a7ae0db9",
+   "chapter": "00-foreign-policy-big-picture",
+   "kind": "original",
+   "stem": "After the Pahalgam attack of April 2025, India",
+   "options": [
+    "held the Indus Waters Treaty in abeyance",
+    "withdrew from the Shimla Agreement",
+    "joined a military alliance",
+    "cut all trade with China"
+   ],
+   "answer": "held the Indus Waters Treaty in abeyance",
+   "why": "Operation Sindoor followed on 7 May 2025.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "11d1df9098",
+   "chapter": "00-foreign-policy-big-picture",
+   "kind": "original",
+   "stem": "Consider the following about India's foreign policy since 2014.",
+   "statements": [
+    "Neighbourhood First gives South Asia priority in aid and connectivity.",
+    "Act East replaced the Look East Policy.",
+    "India seeks reform of the UN and WTO."
+   ],
+   "tail": "How many of the above statements are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "answer": "All three",
+   "why": "Reformed multilateralism and the voice of the Global South are stated pillars.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "4933b07eec",
+   "chapter": "01-groupings-india-is-in",
+   "kind": "original",
+   "stem": "\"Minilaterals\" are best described as",
+   "options": [
+    "small groups of states that act together on a single issue",
+    "UN specialised agencies",
+    "bilateral treaties",
+    "regional courts"
+   ],
+   "answer": "small groups of states that act together on a single issue",
+   "why": "They grow when large forums like the Security Council or WTO stall.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "53fd9c45a4",
+   "chapter": "01-groupings-india-is-in",
+   "kind": "original",
+   "stem": "ASEAN was founded in 1967 at",
+   "options": [
+    "Bangkok",
+    "Jakarta",
+    "Manila",
+    "Singapore"
+   ],
+   "answer": "Bangkok",
+   "why": "Its secretariat is in Jakarta.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "2974a27986",
+   "chapter": "01-groupings-india-is-in",
+   "kind": "original",
+   "stem": "India became a Comprehensive Strategic Partner of ASEAN in",
+   "options": [
+    "2022",
+    "1992",
+    "2002",
+    "2012"
+   ],
+   "answer": "2022",
+   "why": "India was a sectoral partner in 1992 and a summit partner in 2002.",
+   "difficulty": "hard"
+  },
+  {
+   "id": "25b023dedf",
+   "chapter": "01-groupings-india-is-in",
+   "kind": "original",
+   "stem": "Timor-Leste joined ASEAN in 2025, making the group",
+   "options": [
+    "eleven members",
+    "ten members",
+    "twelve members",
+    "nine members"
+   ],
+   "answer": "eleven members",
+   "why": "It was ASEAN's first new member since Cambodia in 1999.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "2964a1439e",
+   "chapter": "01-groupings-india-is-in",
+   "kind": "original",
+   "stem": "The secretariat of SAARC is at",
+   "options": [
+    "Kathmandu",
+    "Dhaka",
+    "New Delhi",
+    "Colombo"
+   ],
+   "answer": "Kathmandu",
+   "why": "SAARC was founded in 1985 and has been stalled since 2014.",
+   "difficulty": "easy"
+  },
+  {
+   "id": "190cb3838c",
+   "chapter": "01-groupings-india-is-in",
+   "kind": "original",
+   "stem": "India walked out of RCEP in November 2019 mainly because of",
+   "options": [
+    "fear of cheap Chinese goods and harm to dairy and farming",
+    "a dispute with Japan over tariffs",
+    "RCEP's ban on defence trade",
+    "US pressure"
+   ],
+   "answer": "fear of cheap Chinese goods and harm to dairy and farming",
+   "why": "India's trade deficit with the region was also widening.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "3bab1c8686",
+   "chapter": "01-groupings-india-is-in",
+   "kind": "original",
+   "stem": "The term BRIC was coined in 2001 by",
+   "options": [
+    "an economist at Goldman Sachs",
+    "the Russian foreign minister",
+    "the IMF",
+    "the Chinese president"
+   ],
+   "answer": "an economist at Goldman Sachs",
+   "why": "Leaders first met in 2009 at Yekaterinburg.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "380b456d56",
+   "chapter": "01-groupings-india-is-in",
+   "kind": "original",
+   "stem": "South Africa joined the BRIC group in",
+   "options": [
+    "2010",
+    "2006",
+    "2014",
+    "2024"
+   ],
+   "answer": "2010",
+   "why": "The name then became BRICS.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "2504853607",
+   "chapter": "01-groupings-india-is-in",
+   "kind": "original",
+   "stem": "The New Development Bank set up by BRICS is headquartered at",
+   "options": [
+    "Shanghai",
+    "New Delhi",
+    "Moscow",
+    "Johannesburg"
+   ],
+   "answer": "Shanghai",
+   "why": "Its founders hold equal shares.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "6396a4acfd",
+   "chapter": "01-groupings-india-is-in",
+   "kind": "original",
+   "stem": "Consider the following countries that joined BRICS as members in 2024.",
+   "statements": [
+    "Egypt",
+    "Ethiopia",
+    "Argentina"
+   ],
+   "tail": "Which of the above joined?",
+   "options": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": "1 and 2 only",
+   "why": "Egypt, Ethiopia, Iran and the UAE joined; Argentina declined.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "1831a4ced7",
+   "chapter": "01-groupings-india-is-in",
+   "kind": "original",
+   "stem": "India's stated line on BRICS is that the group is",
+   "options": [
+    "non-West, not anti-West",
+    "a military alliance",
+    "a single-currency union",
+    "a free trade area"
+   ],
+   "answer": "non-West, not anti-West",
+   "why": "India opposes a common BRICS currency.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "36379221cf",
+   "chapter": "01-groupings-india-is-in",
+   "kind": "original",
+   "stem": "The Shanghai Five, forerunner of the SCO, began in",
+   "options": [
+    "1996",
+    "2001",
+    "1991",
+    "2005"
+   ],
+   "answer": "1996",
+   "why": "It became the Shanghai Cooperation Organisation in 2001.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "6a0fbac802",
+   "chapter": "01-groupings-india-is-in",
+   "kind": "original",
+   "stem": "The SCO's Regional Anti-Terrorist Structure (RATS) is based in",
+   "options": [
+    "Tashkent",
+    "Beijing",
+    "Astana",
+    "Moscow"
+   ],
+   "answer": "Tashkent",
+   "why": "The SCO secretariat is in Beijing.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "8671ac9a54",
+   "chapter": "01-groupings-india-is-in",
+   "kind": "original",
+   "stem": "India and Pakistan became full members of the SCO in",
+   "options": [
+    "2017",
+    "2001",
+    "2010",
+    "2023"
+   ],
+   "answer": "2017",
+   "why": "Iran joined later, in 2023.",
+   "difficulty": "easy"
+  },
+  {
+   "id": "5c1eba66f0",
+   "chapter": "01-groupings-india-is-in",
+   "kind": "original",
+   "stem": "The working languages of the SCO are",
+   "options": [
+    "Russian and Chinese",
+    "English and Chinese",
+    "English and Russian",
+    "Russian, Chinese and English"
+   ],
+   "answer": "Russian and Chinese",
+   "why": "English is not an official SCO language.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "209a894274",
+   "chapter": "01-groupings-india-is-in",
+   "kind": "original",
+   "stem": "The G20 was raised from a finance ministers' forum to a leaders' summit after",
+   "options": [
+    "the 2008 financial crisis",
+    "the 1997 Asian crisis",
+    "the 2001 attacks",
+    "the 2020 pandemic"
+   ],
+   "answer": "the 2008 financial crisis",
+   "why": "Finance ministers had met since 1999.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "06fa64dc3e",
+   "chapter": "01-groupings-india-is-in",
+   "kind": "original",
+   "stem": "The G20 works through a troika, which is",
+   "options": [
+    "the past, present and next presidencies",
+    "the three largest economies",
+    "three permanent secretariats",
+    "the US, EU and China"
+   ],
+   "answer": "the past, present and next presidencies",
+   "why": "The G20 has no permanent secretariat.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "54d809c020",
+   "chapter": "01-groupings-india-is-in",
+   "kind": "original",
+   "stem": "Which of the following came out of India's G20 presidency in 2023?",
+   "statements": [
+    "The Global Biofuels Alliance",
+    "The India-Middle East-Europe Economic Corridor (IMEC) announcement",
+    "The New Development Bank"
+   ],
+   "tail": "Select the correct answer using the code given below.",
+   "options": [
+    "1 only",
+    "1 and 2 only",
+    "2 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": "1 and 2 only",
+   "why": "The New Development Bank is a BRICS body set up in 2015.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "ab0c90e465",
+   "chapter": "01-groupings-india-is-in",
+   "kind": "original",
+   "stem": "The Quad, revived in 2017, brings together India with",
+   "options": [
+    "the US, Japan and Australia",
+    "the US, UK and Australia",
+    "Japan, South Korea and the US",
+    "France, Australia and Japan"
+   ],
+   "answer": "the US, Japan and Australia",
+   "why": "It was first formed in 2007.",
+   "difficulty": "easy"
+  },
+  {
+   "id": "5de4bc0b4b",
+   "chapter": "01-groupings-india-is-in",
+   "kind": "original",
+   "stem": "I2U2, formed in 2022, includes",
+   "options": [
+    "India, Israel, the UAE and the US",
+    "India, Iran, the UK and the US",
+    "India, Indonesia, the UAE and the UK",
+    "India, Israel, the UK and Uzbekistan"
+   ],
+   "answer": "India, Israel, the UAE and the US",
+   "why": "It funds food and energy projects.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "4da734f2da",
+   "chapter": "01-groupings-india-is-in",
+   "kind": "original",
+   "stem": "The Indo-Pacific Economic Framework (IPEF), which India joined in 2022, was launched by",
+   "options": [
+    "the United States",
+    "Japan",
+    "ASEAN",
+    "China"
+   ],
+   "answer": "the United States",
+   "why": "It has four pillars and is not a free trade agreement.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "6ee2893c68",
+   "chapter": "02-un-bodies",
+   "kind": "original",
+   "stem": "The UN Charter was signed at San Francisco on",
+   "options": [
+    "26 June 1945",
+    "24 October 1945",
+    "10 December 1948",
+    "15 August 1947"
+   ],
+   "answer": "26 June 1945",
+   "why": "It came into force on 24 October 1945, now kept as UN Day.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "f152d0d03e",
+   "chapter": "02-un-bodies",
+   "kind": "original",
+   "stem": "How many members did the UN have when it was founded?",
+   "options": [
+    "51",
+    "193",
+    "45",
+    "75"
+   ],
+   "answer": "51",
+   "why": "It has 193 members today.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "d2571e27b7",
+   "chapter": "02-un-bodies",
+   "kind": "original",
+   "stem": "The size of the Security Council was last changed in",
+   "options": [
+    "1965",
+    "1945",
+    "1971",
+    "1992"
+   ],
+   "answer": "1965",
+   "why": "Elected seats rose from six to ten then; the five permanent seats have never changed.",
+   "difficulty": "hard"
+  },
+  {
+   "id": "e3e2d7caaa",
+   "chapter": "02-un-bodies",
+   "kind": "original",
+   "stem": "An amendment to the UN Charter needs",
+   "options": [
+    "a two-thirds vote of the General Assembly and ratification by all five permanent members",
+    "a simple majority of the Security Council",
+    "consent of the Secretary-General",
+    "a two-thirds vote of the Security Council only"
+   ],
+   "answer": "a two-thirds vote of the General Assembly and ratification by all five permanent members",
+   "why": "This is why any one permanent member can block Council reform.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "03707a4c0e",
+   "chapter": "02-un-bodies",
+   "kind": "original",
+   "stem": "The G4 group seeking permanent Security Council seats consists of",
+   "options": [
+    "India, Brazil, Germany and Japan",
+    "India, Brazil, South Africa and Japan",
+    "India, Germany, Italy and Japan",
+    "India, Brazil, Germany and Nigeria"
+   ],
+   "answer": "India, Brazil, Germany and Japan",
+   "why": "The four back each other's claims.",
+   "difficulty": "easy"
+  },
+  {
+   "id": "e6d433bb38",
+   "chapter": "02-un-bodies",
+   "kind": "original",
+   "stem": "The \"Uniting for Consensus\" group on Security Council reform",
+   "options": [
+    "opposes new permanent members",
+    "supports veto for Africa only",
+    "wants to abolish the veto",
+    "supports the G4"
+   ],
+   "answer": "opposes new permanent members",
+   "why": "Pakistan, Italy, Argentina and South Korea are in it.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "04fe53b81e",
+   "chapter": "02-un-bodies",
+   "kind": "original",
+   "stem": "The Ezulwini Consensus is the African Union's demand for",
+   "options": [
+    "two permanent seats with veto and five elected seats for Africa",
+    "abolition of the veto",
+    "a single African seat",
+    "an African Secretary-General"
+   ],
+   "answer": "two permanent seats with veto and five elected seats for Africa",
+   "why": "Africa has 54 states but no permanent seat.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "7141249a6f",
+   "chapter": "02-un-bodies",
+   "kind": "original",
+   "stem": "Talks on Security Council reform in the General Assembly, running since 2009, are called",
+   "options": [
+    "Intergovernmental Negotiations (IGN)",
+    "the Doha Round",
+    "the Coffee Club talks",
+    "the Ezulwini process"
+   ],
+   "answer": "Intergovernmental Negotiations (IGN)",
+   "why": "They have not produced a negotiating text.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "cfdff6dd5d",
+   "chapter": "02-un-bodies",
+   "kind": "original",
+   "stem": "India has served as an elected Security Council member",
+   "options": [
+    "eight times",
+    "four times",
+    "six times",
+    "ten times"
+   ],
+   "answer": "eight times",
+   "why": "Its latest term was 2021-22.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "dc7b1fd50e",
+   "chapter": "02-un-bodies",
+   "kind": "original",
+   "stem": "The Comprehensive Convention on International Terrorism (CCIT) was proposed in 1996 by",
+   "options": [
+    "India",
+    "the United States",
+    "Russia",
+    "France"
+   ],
+   "answer": "India",
+   "why": "It is stuck because states cannot agree on a definition of terrorism.",
+   "difficulty": "easy"
+  },
+  {
+   "id": "020b5baba6",
+   "chapter": "02-un-bodies",
+   "kind": "original",
+   "stem": "The UN Counter-Terrorism Committee was set up under Security Council Resolution",
+   "options": [
+    "1373 (2001)",
+    "1267 (1999)",
+    "242 (1967)",
+    "2231 (2015)"
+   ],
+   "answer": "1373 (2001)",
+   "why": "The 1267 Committee keeps the ISIL and Al-Qaida sanctions list.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "70ed18a851",
+   "chapter": "02-un-bodies",
+   "kind": "original",
+   "stem": "The Delhi Declaration of October 2022, adopted by the UN Counter-Terrorism Committee, dealt with",
+   "options": [
+    "terrorist use of new technologies like drones and crypto",
+    "nuclear disarmament",
+    "climate refugees",
+    "piracy off Somalia"
+   ],
+   "answer": "terrorist use of new technologies like drones and crypto",
+   "why": "India chaired the committee in 2022.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "ce8c0fa5f6",
+   "chapter": "02-un-bodies",
+   "kind": "original",
+   "stem": "The WTO replaced the GATT in",
+   "options": [
+    "1995",
+    "1947",
+    "1986",
+    "2001"
+   ],
+   "answer": "1995",
+   "why": "The Doha Development Round began in 2001.",
+   "difficulty": "easy"
+  },
+  {
+   "id": "9da063df4f",
+   "chapter": "02-un-bodies",
+   "kind": "original",
+   "stem": "The \"peace clause\" agreed at the WTO's Bali ministerial (2013) protects",
+   "options": [
+    "public stockholding of grain for food security",
+    "fishing subsidies",
+    "textile quotas",
+    "vaccine patents"
+   ],
+   "answer": "public stockholding of grain for food security",
+   "why": "It shields India's support-price buying for the PDS until a permanent solution.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "8fff49cb70",
+   "chapter": "02-un-bodies",
+   "kind": "original",
+   "stem": "The WTO Appellate Body has not worked since December 2019 because",
+   "options": [
+    "the United States blocks the appointment of its judges",
+    "China left the WTO",
+    "India vetoed its budget",
+    "it was merged with the ICJ"
+   ],
+   "answer": "the United States blocks the appointment of its judges",
+   "why": "Losing parties can appeal \"into the void\".",
+   "difficulty": "medium"
+  },
+  {
+   "id": "f03908175f",
+   "chapter": "02-un-bodies",
+   "kind": "original",
+   "stem": "The WTO's 13th Ministerial Conference (2024) was held at",
+   "options": [
+    "Abu Dhabi",
+    "Geneva",
+    "Nairobi",
+    "Buenos Aires"
+   ],
+   "answer": "Abu Dhabi",
+   "why": "MC12 at Geneva in 2022 gave a partial TRIPS waiver for Covid vaccines.",
+   "difficulty": "hard"
+  },
+  {
+   "id": "0aaa090bfd",
+   "chapter": "02-un-bodies",
+   "kind": "original",
+   "stem": "Under the International Health Regulations (2005), the WHO can",
+   "options": [
+    "declare a Public Health Emergency of International Concern",
+    "impose sanctions on countries",
+    "enforce lockdowns",
+    "take over national health systems"
+   ],
+   "answer": "declare a Public Health Emergency of International Concern",
+   "why": "It coordinates and advises but cannot enforce.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "bf353ff385",
+   "chapter": "02-un-bodies",
+   "kind": "original",
+   "stem": "The WHO Global Centre for Traditional Medicine is located at",
+   "options": [
+    "Jamnagar",
+    "Geneva",
+    "Pune",
+    "Haridwar"
+   ],
+   "answer": "Jamnagar",
+   "why": "India hosts it in Gujarat.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "b6ecdd3d97",
+   "chapter": "02-un-bodies",
+   "kind": "original",
+   "stem": "The McBride Commission report \"Many Voices, One World\" (1980) called for",
+   "options": [
+    "a New World Information and Communication Order",
+    "a New International Economic Order",
+    "universal primary education",
+    "a ban on nuclear tests"
+   ],
+   "answer": "a New World Information and Communication Order",
+   "why": "Developing countries said a few Western agencies dominated world news.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "b2ffe676b2",
+   "chapter": "02-un-bodies",
+   "kind": "original",
+   "stem": "UNESCO's headquarters is in",
+   "options": [
+    "Paris",
+    "Geneva",
+    "New York",
+    "Vienna"
+   ],
+   "answer": "Paris",
+   "why": "It covers education, science, culture and communication.",
+   "difficulty": "easy"
+  },
+  {
+   "id": "fbc6290319",
+   "chapter": "02-un-bodies",
+   "kind": "original",
+   "stem": "Consider the following about ECOSOC.",
+   "statements": [
+    "It has 54 members.",
+    "Members are elected for three years.",
+    "It has the power of veto."
+   ],
+   "tail": "How many of the above statements are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "answer": "Only two",
+   "why": "The veto belongs only to the five permanent members of the Security Council.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "c772bd45bb",
+   "chapter": "02-un-bodies",
+   "kind": "original",
+   "stem": "Which of the following is a functional commission of ECOSOC?",
+   "options": [
+    "Commission on the Status of Women",
+    "International Law Commission",
+    "Human Rights Council",
+    "Peacebuilding Commission"
+   ],
+   "answer": "Commission on the Status of Women",
+   "why": "The International Law Commission reports to the General Assembly.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "fb2a98c9ea",
+   "chapter": "02-un-bodies",
+   "kind": "original",
+   "stem": "The International Maritime Organization, which runs the SOLAS and MARPOL conventions, is based in",
+   "options": [
+    "London",
+    "Geneva",
+    "Hamburg",
+    "Nairobi"
+   ],
+   "answer": "London",
+   "why": "It was set up in 1948.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "33f24799e5",
+   "chapter": "03-india-and-neighbours",
+   "kind": "original",
+   "stem": "Under the Simla Agreement of 1972, India and Pakistan agreed to settle disputes",
+   "options": [
+    "bilaterally",
+    "through the UN",
+    "through US mediation",
+    "by a plebiscite"
+   ],
+   "answer": "bilaterally",
+   "why": "This is why India rejects outside mediation on Kashmir.",
+   "difficulty": "easy"
+  },
+  {
+   "id": "c33060a52a",
+   "chapter": "03-india-and-neighbours",
+   "kind": "original",
+   "stem": "The Indus Waters Treaty of 1960 was brokered by",
+   "options": [
+    "the World Bank",
+    "the United Nations",
+    "the United States",
+    "the Commonwealth"
+   ],
+   "answer": "the World Bank",
+   "why": "It survived three wars.",
+   "difficulty": "easy"
+  },
+  {
+   "id": "87212709e8",
+   "chapter": "03-india-and-neighbours",
+   "kind": "original",
+   "stem": "Under the Indus Waters Treaty, the eastern rivers allotted to India are",
+   "options": [
+    "Ravi, Beas and Sutlej",
+    "Indus, Jhelum and Chenab",
+    "Ravi, Chenab and Jhelum",
+    "Beas, Sutlej and Indus"
+   ],
+   "answer": "Ravi, Beas and Sutlej",
+   "why": "The western rivers go mainly to Pakistan, with run-of-river hydropower allowed to India.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "c201555532",
+   "chapter": "03-india-and-neighbours",
+   "kind": "original",
+   "stem": "Arrange the following events in order.",
+   "statements": [
+    "Balakot air strike",
+    "Kargil war",
+    "Mumbai 26/11 attack",
+    "Uri attack"
+   ],
+   "tail": "Select the correct order.",
+   "options": [
+    "2-3-4-1",
+    "3-2-4-1",
+    "2-4-3-1",
+    "2-3-1-4"
+   ],
+   "answer": "2-3-4-1",
+   "why": "Kargil 1999, Mumbai 2008, Uri 2016, Balakot 2019.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "629b6b055f",
+   "chapter": "03-india-and-neighbours",
+   "kind": "original",
+   "stem": "India rejects the China-Pakistan Economic Corridor mainly because",
+   "options": [
+    "it passes through Pakistan-occupied Kashmir",
+    "it carries oil to Europe",
+    "it competes with Chabahar",
+    "it is a UN project"
+   ],
+   "answer": "it passes through Pakistan-occupied Kashmir",
+   "why": "CPEC is part of China's Belt and Road Initiative.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "b00cb1f240",
+   "chapter": "03-india-and-neighbours",
+   "kind": "original",
+   "stem": "Which of the following were built in Afghanistan with Indian help?",
+   "statements": [
+    "The Afghan Parliament building",
+    "The Salma Dam",
+    "The Zaranj-Delaram road"
+   ],
+   "tail": "Select the correct answer using the code given below.",
+   "options": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": "1, 2 and 3",
+   "why": "The Zaranj-Delaram road links Afghanistan to the Iranian port of Chabahar.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "8095a74bdd",
+   "chapter": "03-india-and-neighbours",
+   "kind": "original",
+   "stem": "The 1950 India-Nepal Treaty of Peace and Friendship provides for",
+   "options": [
+    "an open border where Nepalis can live and work in India",
+    "a joint army",
+    "a common currency",
+    "Indian control of Nepal's foreign policy"
+   ],
+   "answer": "an open border where Nepalis can live and work in India",
+   "why": "The open border runs about 1,751 km.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "d807193999",
+   "chapter": "03-india-and-neighbours",
+   "kind": "original",
+   "stem": "In 2020 Nepal issued a map claiming",
+   "options": [
+    "Kalapani, Lipulekh and Limpiyadhura",
+    "Doklam and Siliguri",
+    "Darjeeling and Sikkim",
+    "Susta and Tanakpur"
+   ],
+   "answer": "Kalapani, Lipulekh and Limpiyadhura",
+   "why": "The claim came after India opened a road to Lipulekh.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "f4a8eee93e",
+   "chapter": "03-india-and-neighbours",
+   "kind": "original",
+   "stem": "In 2024 India agreed to buy from Nepal, within ten years, about",
+   "options": [
+    "10,000 MW of electricity",
+    "1,000 MW of electricity",
+    "50,000 MW of electricity",
+    "500 MW of electricity"
+   ],
+   "answer": "10,000 MW of electricity",
+   "why": "Nepal also sells power to Bangladesh through India.",
+   "difficulty": "hard"
+  },
+  {
+   "id": "9ef45fe57a",
+   "chapter": "03-india-and-neighbours",
+   "kind": "original",
+   "stem": "The India-Bhutan friendship treaty of 1949 was revised in 2007 to",
+   "options": [
+    "drop the clause on India guiding Bhutan's foreign affairs",
+    "let Indian troops be based in Bhutan",
+    "adopt a common currency",
+    "end hydropower cooperation"
+   ],
+   "answer": "drop the clause on India guiding Bhutan's foreign affairs",
+   "why": "Bhutan now runs its foreign policy fully on its own.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "030dc9cac7",
+   "chapter": "03-india-and-neighbours",
+   "kind": "original",
+   "stem": "Which of the following are hydropower projects in Bhutan built with India?",
+   "statements": [
+    "Chukha",
+    "Tala",
+    "Kishanganga"
+   ],
+   "tail": "Select the correct answer using the code given below.",
+   "options": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": "1 and 2 only",
+   "why": "Kishanganga is in Jammu and Kashmir; Mangdechhu and Punatsangchhu are in Bhutan.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "89700eeb3a",
+   "chapter": "03-india-and-neighbours",
+   "kind": "original",
+   "stem": "The Doklam standoff of 2017 worried India because the plateau overlooks",
+   "options": [
+    "the Siliguri Corridor",
+    "the Nathu La pass",
+    "the Brahmaputra dam",
+    "the Chumbi valley rail line"
+   ],
+   "answer": "the Siliguri Corridor",
+   "why": "The narrow \"Chicken's Neck\" is India's only land link to the North-East.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "27e10934a4",
+   "chapter": "03-india-and-neighbours",
+   "kind": "original",
+   "stem": "The India-Bangladesh Land Boundary Agreement was implemented through the",
+   "options": [
+    "100th Constitutional Amendment (2015)",
+    "9th Amendment (1960)",
+    "101st Amendment (2016)",
+    "73rd Amendment (1992)"
+   ],
+   "answer": "100th Constitutional Amendment (2015)",
+   "why": "111 Indian enclaves were exchanged for 51 Bangladeshi ones.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "759cbbd981",
+   "chapter": "03-india-and-neighbours",
+   "kind": "original",
+   "stem": "Teesta water sharing with Bangladesh has been stuck since 2011 mainly because",
+   "options": [
+    "West Bengal objects",
+    "Assam objects",
+    "China controls the river's flow",
+    "the World Bank withdrew"
+   ],
+   "answer": "West Bengal objects",
+   "why": "The 1996 Ganga treaty shared the river's dry-season flow at Farakka.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "a86f940e56",
+   "chapter": "03-india-and-neighbours",
+   "kind": "original",
+   "stem": "In 1974 India ceded to Sri Lanka the islet of",
+   "options": [
+    "Katchatheevu",
+    "Mannar",
+    "Delft",
+    "Rameswaram"
+   ],
+   "answer": "Katchatheevu",
+   "why": "Tamil Nadu fishermen still fish near it and get arrested.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "f7a4a74f45",
+   "chapter": "03-india-and-neighbours",
+   "kind": "original",
+   "stem": "Consider the following about the India-Sri Lanka Accord of 1987.",
+   "statements": [
+    "It sent the Indian Peace Keeping Force to Sri Lanka.",
+    "Sri Lanka passed the 13th Amendment to devolve power to provinces.",
+    "The 13th Amendment has been fully implemented."
+   ],
+   "tail": "How many of the above statements are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "answer": "Only two",
+   "why": "Devolution under the 13th Amendment remains incomplete.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "8eef512917",
+   "chapter": "03-india-and-neighbours",
+   "kind": "original",
+   "stem": "Sri Lanka leased Hambantota port to a Chinese firm for 99 years in",
+   "options": [
+    "2017",
+    "2009",
+    "2022",
+    "2005"
+   ],
+   "answer": "2017",
+   "why": "It is the standard example cited for \"debt-trap diplomacy\".",
+   "difficulty": "medium"
+  },
+  {
+   "id": "f8ae758768",
+   "chapter": "03-india-and-neighbours",
+   "kind": "original",
+   "stem": "During Sri Lanka's 2022 economic collapse, India gave aid worth about",
+   "options": [
+    "$4 billion",
+    "$400 million",
+    "$40 billion",
+    "$1 billion"
+   ],
+   "answer": "$4 billion",
+   "why": "It came as credit lines, a currency swap, fuel and food before the IMF stepped in.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "52daea9980",
+   "chapter": "03-india-and-neighbours",
+   "kind": "original",
+   "stem": "Modi's April 2025 visit to Sri Lanka produced a plan for an energy hub at",
+   "options": [
+    "Trincomalee",
+    "Hambantota",
+    "Jaffna",
+    "Colombo port city"
+   ],
+   "answer": "Trincomalee",
+   "why": "The first India-Sri Lanka defence cooperation MoU was also signed.",
+   "difficulty": "hard"
+  },
+  {
+   "id": "39b3bc3443",
+   "chapter": "03-india-and-neighbours",
+   "kind": "original",
+   "stem": "Operation Cactus (1988) was India's military action to",
+   "options": [
+    "foil a coup attempt in the Maldives",
+    "evacuate Indians from Kuwait",
+    "fight the LTTE",
+    "help Nepal after an earthquake"
+   ],
+   "answer": "foil a coup attempt in the Maldives",
+   "why": "Mercenaries had tried to seize Male.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "dfc4184a55",
+   "chapter": "03-india-and-neighbours",
+   "kind": "original",
+   "stem": "India and Myanmar share a land border of about",
+   "options": [
+    "1,643 km",
+    "4,096 km",
+    "699 km",
+    "3,488 km"
+   ],
+   "answer": "1,643 km",
+   "why": "It runs along four North-Eastern states.",
+   "difficulty": "hard"
+  },
+  {
+   "id": "9ac408e87b",
+   "chapter": "03-india-and-neighbours",
+   "kind": "original",
+   "stem": "The Free Movement Regime that India scrapped on the Myanmar border in 2024 allowed",
+   "options": [
+    "border residents to cross without visas for short distances",
+    "free trade without duties",
+    "joint army patrols",
+    "refugee resettlement"
+   ],
+   "answer": "border residents to cross without visas for short distances",
+   "why": "Fencing of the border has begun.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "07203487e6",
+   "chapter": "03-india-and-neighbours",
+   "kind": "original",
+   "stem": "The Kaladan Multi-Modal Transit Transport Project links Kolkata by sea to the Myanmar port of",
+   "options": [
+    "Sittwe",
+    "Yangon",
+    "Kyaukphyu",
+    "Dawei"
+   ],
+   "answer": "Sittwe",
+   "why": "From Sittwe it runs by river and road to Mizoram.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "c52be67669",
+   "chapter": "03-india-and-neighbours",
+   "kind": "original",
+   "stem": "SAARC was founded in 1985 at",
+   "options": [
+    "Dhaka",
+    "Kathmandu",
+    "New Delhi",
+    "Islamabad"
+   ],
+   "answer": "Dhaka",
+   "why": "Its secretariat is in Kathmandu.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "41a38ec624",
+   "chapter": "03-india-and-neighbours",
+   "kind": "original",
+   "stem": "Which of the following is a member of BIMSTEC but NOT of SAARC?",
+   "options": [
+    "Thailand",
+    "Nepal",
+    "Bhutan",
+    "Sri Lanka"
+   ],
+   "answer": "Thailand",
+   "why": "Myanmar is the other non-SAARC member of BIMSTEC.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "e4ad895de7",
+   "chapter": "03-india-and-neighbours",
+   "kind": "original",
+   "stem": "Which of the following is a member of SAARC but NOT of BIMSTEC?",
+   "options": [
+    "Maldives",
+    "Bhutan",
+    "Nepal",
+    "Bangladesh"
+   ],
+   "answer": "Maldives",
+   "why": "Pakistan and Afghanistan are also in SAARC but not in BIMSTEC.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "c30f3bf7ee",
+   "chapter": "04-india-china",
+   "kind": "original",
+   "stem": "The McMahon Line was drawn at the Simla Convention of",
+   "options": [
+    "1914",
+    "1947",
+    "1954",
+    "1962"
+   ],
+   "answer": "1914",
+   "why": "China never ratified it and claims Arunachal Pradesh as \"South Tibet\".",
+   "difficulty": "medium"
+  },
+  {
+   "id": "bf47d67eee",
+   "chapter": "04-india-china",
+   "kind": "original",
+   "stem": "The Aksai Chin dispute lies in which sector of the India-China border?",
+   "options": [
+    "Western",
+    "Middle",
+    "Eastern",
+    "Central Sikkim"
+   ],
+   "answer": "Western",
+   "why": "China built a road across the plateau in the 1950s.",
+   "difficulty": "easy"
+  },
+  {
+   "id": "d7d3b6e4d8",
+   "chapter": "04-india-china",
+   "kind": "original",
+   "stem": "The Dalai Lama fled to India and was given asylum in",
+   "options": [
+    "1959",
+    "1950",
+    "1962",
+    "1954"
+   ],
+   "answer": "1959",
+   "why": "China had taken control of Tibet in 1950.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "02f6df3f61",
+   "chapter": "04-india-china",
+   "kind": "original",
+   "stem": "The 1967 clashes at Nathu La took place in",
+   "options": [
+    "Sikkim",
+    "Ladakh",
+    "Arunachal Pradesh",
+    "Uttarakhand"
+   ],
+   "answer": "Sikkim",
+   "why": "India held its ground there five years after the 1962 war.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "cc107c671f",
+   "chapter": "04-india-china",
+   "kind": "original",
+   "stem": "The thaw in India-China ties began with the 1988 visit of",
+   "options": [
+    "Rajiv Gandhi",
+    "Atal Bihari Vajpayee",
+    "P. V. Narasimha Rao",
+    "Indira Gandhi"
+   ],
+   "answer": "Rajiv Gandhi",
+   "why": "The formula was to leave the border to talks and grow other ties.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "6c821f12b2",
+   "chapter": "04-india-china",
+   "kind": "original",
+   "stem": "Arrange the following India-China border agreements in order.",
+   "statements": [
+    "Special Representatives mechanism",
+    "Agreement on peace and tranquillity along the LAC",
+    "Border Defence Cooperation Agreement",
+    "Military confidence-building measures"
+   ],
+   "tail": "Select the correct order.",
+   "options": [
+    "2-4-1-3",
+    "4-2-1-3",
+    "2-1-4-3",
+    "2-4-3-1"
+   ],
+   "answer": "2-4-1-3",
+   "why": "1993, 1996, 2003, 2013.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "313020881f",
+   "chapter": "04-india-china",
+   "kind": "original",
+   "stem": "The middle sector of the LAC lies along",
+   "options": [
+    "Himachal Pradesh and Uttarakhand",
+    "Ladakh",
+    "Sikkim and Arunachal Pradesh",
+    "Nepal's border"
+   ],
+   "answer": "Himachal Pradesh and Uttarakhand",
+   "why": "The western sector is Ladakh and the eastern sector is Sikkim and Arunachal.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "4b7c4b05d3",
+   "chapter": "04-india-china",
+   "kind": "original",
+   "stem": "The Belt and Road Initiative was launched by Xi Jinping in",
+   "options": [
+    "2013",
+    "2008",
+    "2017",
+    "2001"
+   ],
+   "answer": "2013",
+   "why": "India refuses to join its forums because of CPEC.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "510ea383a3",
+   "chapter": "04-india-china",
+   "kind": "original",
+   "stem": "The Doklam standoff of 2017 lasted about",
+   "options": [
+    "73 days",
+    "7 days",
+    "7 months",
+    "2 years"
+   ],
+   "answer": "73 days",
+   "why": "It began when China built a road on land claimed by Bhutan.",
+   "difficulty": "hard"
+  },
+  {
+   "id": "65ecf0c538",
+   "chapter": "04-india-china",
+   "kind": "original",
+   "stem": "The two informal India-China summits after Doklam were held at",
+   "options": [
+    "Wuhan and Mamallapuram",
+    "Beijing and New Delhi",
+    "Kazan and Tianjin",
+    "Shanghai and Ahmedabad"
+   ],
+   "answer": "Wuhan and Mamallapuram",
+   "why": "They were held in 2018 and 2019.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "5a177ec3a9",
+   "chapter": "04-india-china",
+   "kind": "original",
+   "stem": "The Galwan Valley clash of 15 June 2020, in which 20 Indian soldiers died, took place in",
+   "options": [
+    "eastern Ladakh",
+    "Sikkim",
+    "Arunachal Pradesh",
+    "Himachal Pradesh"
+   ],
+   "answer": "eastern Ladakh",
+   "why": "They were the first combat deaths on this border since 1975.",
+   "difficulty": "easy"
+  },
+  {
+   "id": "fe1ce139e8",
+   "chapter": "04-india-china",
+   "kind": "original",
+   "stem": "Press Note 3 (2020) requires government approval for",
+   "options": [
+    "investment from countries sharing a land border with India",
+    "all foreign investment above $1 billion",
+    "Chinese apps on phones",
+    "imports of solar panels"
+   ],
+   "answer": "investment from countries sharing a land border with India",
+   "why": "It was part of India's economic pushback after Galwan.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "57fd927cfa",
+   "chapter": "04-india-china",
+   "kind": "original",
+   "stem": "The India-China agreement of 21 October 2024 restored patrolling at",
+   "options": [
+    "Depsang and Demchok",
+    "Galwan and Pangong",
+    "Doklam and Nathu La",
+    "Tawang and Yangtse"
+   ],
+   "answer": "Depsang and Demchok",
+   "why": "These were the last two friction points from 2020.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "543bfda217",
+   "chapter": "04-india-china",
+   "kind": "original",
+   "stem": "Consider the following about India-China ties after October 2024.",
+   "statements": [
+    "The Kailash Mansarovar Yatra resumed in 2025.",
+    "Large troop numbers still remain near the LAC.",
+    "Both sides have fully de-escalated and pulled troops back to 2020 levels."
+   ],
+   "tail": "How many of the above statements are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "answer": "Only two",
+   "why": "Disengagement is done but de-escalation is not.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "ff8dbb7209",
+   "chapter": "04-india-china",
+   "kind": "original",
+   "stem": "India's stated approach to economic ties with China is",
+   "options": [
+    "de-risk, don't decouple",
+    "full decoupling",
+    "free trade",
+    "joining BRI"
+   ],
+   "answer": "de-risk, don't decouple",
+   "why": "India aims to cut dependence in electronics, solar, drug ingredients and rare earths.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "0c8b61f7bb",
+   "chapter": "04-india-china",
+   "kind": "original",
+   "stem": "The Vibrant Villages Programme (2023) is meant to",
+   "options": [
+    "develop border villages along the northern frontier",
+    "build smart cities",
+    "train villagers for jobs abroad",
+    "promote tourism in the Andamans"
+   ],
+   "answer": "develop border villages along the northern frontier",
+   "why": "Roads and tunnels like Sela strengthen the border.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "43d4957da4",
+   "chapter": "04-india-china",
+   "kind": "original",
+   "stem": "In 2025 China used trade as leverage by restricting exports of",
+   "options": [
+    "rare earth magnets",
+    "crude oil",
+    "rice",
+    "cotton"
+   ],
+   "answer": "rare earth magnets",
+   "why": "Specialty fertilisers were also restricted.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "cd61860850",
+   "chapter": "05-india-usa-indo-pacific",
+   "kind": "original",
+   "stem": "In December 1971 the US sent which aircraft carrier into the Bay of Bengal to pressure India?",
+   "options": [
+    "USS Enterprise",
+    "USS Nimitz",
+    "USS Kitty Hawk",
+    "USS Ronald Reagan"
+   ],
+   "answer": "USS Enterprise",
+   "why": "It marked a low point in India-US ties.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "fda69bf21c",
+   "chapter": "05-india-usa-indo-pacific",
+   "kind": "original",
+   "stem": "The NSG waiver that let India trade in nuclear fuel and technology was granted in",
+   "options": [
+    "September 2008",
+    "May 1998",
+    "July 2005",
+    "March 2006"
+   ],
+   "answer": "September 2008",
+   "why": "India got it without signing the NPT.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "82e671b6c7",
+   "chapter": "05-india-usa-indo-pacific",
+   "kind": "original",
+   "stem": "The India-US civil nuclear framework was agreed in 2005 between",
+   "options": [
+    "Manmohan Singh and George W. Bush",
+    "Vajpayee and Bill Clinton",
+    "Narendra Modi and Barack Obama",
+    "Rajiv Gandhi and Ronald Reagan"
+   ],
+   "answer": "Manmohan Singh and George W. Bush",
+   "why": "The 123 Agreement followed.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "91fda0e8c7",
+   "chapter": "05-india-usa-indo-pacific",
+   "kind": "original",
+   "stem": "Consider the following pairs (India-US foundational agreement : purpose).",
+   "statements": [
+    "LEMOA : logistics support at each other's bases",
+    "COMCASA : encrypted communications",
+    "BECA : protection of shared military information"
+   ],
+   "tail": "How many of the above pairs are correctly matched?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "answer": "Only two",
+   "why": "BECA covers geospatial intelligence; GSOMIA protects shared military information.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "72e80045ac",
+   "chapter": "05-india-usa-indo-pacific",
+   "kind": "original",
+   "stem": "Arrange the India-US foundational agreements in the order they were signed.",
+   "statements": [
+    "BECA",
+    "GSOMIA",
+    "COMCASA",
+    "LEMOA"
+   ],
+   "tail": "Select the correct order.",
+   "options": [
+    "2-4-3-1",
+    "4-2-3-1",
+    "2-3-4-1",
+    "2-4-1-3"
+   ],
+   "answer": "2-4-3-1",
+   "why": "GSOMIA 2002, LEMOA 2016, COMCASA 2018, BECA 2020.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "82735a9cc9",
+   "chapter": "05-india-usa-indo-pacific",
+   "kind": "original",
+   "stem": "The US named India a Major Defence Partner in",
+   "options": [
+    "2016",
+    "2008",
+    "2020",
+    "2005"
+   ],
+   "answer": "2016",
+   "why": "Strategic Trade Authorisation-1 status followed in 2018.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "09579654ed",
+   "chapter": "05-india-usa-indo-pacific",
+   "kind": "original",
+   "stem": "Strategic Trade Authorisation-1 status gives India",
+   "options": [
+    "licence-free access to many US dual-use technologies",
+    "NATO membership",
+    "a US security guarantee",
+    "duty-free trade"
+   ],
+   "answer": "licence-free access to many US dual-use technologies",
+   "why": "India got it in 2018.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "eb13c7f75e",
+   "chapter": "05-india-usa-indo-pacific",
+   "kind": "original",
+   "stem": "NISAR, launched in July 2025, is a joint earth-observation satellite of",
+   "options": [
+    "NASA and ISRO",
+    "ESA and ISRO",
+    "JAXA and ISRO",
+    "NASA and JAXA"
+   ],
+   "answer": "NASA and ISRO",
+   "why": "It uses radar to map changes on the earth's surface.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "e4a279ae24",
+   "chapter": "05-india-usa-indo-pacific",
+   "kind": "original",
+   "stem": "The navies of India, the US, Japan and Australia first worked together on relief after",
+   "options": [
+    "the 2004 Indian Ocean tsunami",
+    "the 2015 Nepal earthquake",
+    "the 1991 Gulf War",
+    "Cyclone Nargis in 2008"
+   ],
+   "answer": "the 2004 Indian Ocean tsunami",
+   "why": "The group met as a dialogue in 2007 and was revived in 2017.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "cff11e3ad4",
+   "chapter": "05-india-usa-indo-pacific",
+   "kind": "original",
+   "stem": "In 2018 the US renamed its Pacific Command the",
+   "options": [
+    "Indo-Pacific Command",
+    "Asia-Pacific Command",
+    "Indian Ocean Command",
+    "Eastern Command"
+   ],
+   "answer": "Indo-Pacific Command",
+   "why": "The renaming reflected a wider view of the region.",
+   "difficulty": "easy"
+  },
+  {
+   "id": "b508c61811",
+   "chapter": "05-india-usa-indo-pacific",
+   "kind": "original",
+   "stem": "Consider the following about the Quad.",
+   "statements": [
+    "It is a treaty-based military alliance with a mutual defence clause.",
+    "It works on vaccines, critical technologies and maritime awareness.",
+    "Its members are India, the US, Japan and Australia."
+   ],
+   "tail": "How many of the above statements are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "answer": "Only two",
+   "why": "The Quad has no treaty and no promise of mutual defence.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "d169ca8384",
+   "chapter": "05-india-usa-indo-pacific",
+   "kind": "original",
+   "stem": "The Indo-Pacific Partnership for Maritime Domain Awareness (IPMDA) mainly helps",
+   "options": [
+    "track \"dark\" ships such as illegal fishing fleets using satellite data",
+    "build ports in Africa",
+    "fund undersea cables",
+    "patrol the Strait of Hormuz"
+   ],
+   "answer": "track \"dark\" ships such as illegal fishing fleets using satellite data",
+   "why": "It was launched by the Quad in 2022.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "18b6c0dc66",
+   "chapter": "05-india-usa-indo-pacific",
+   "kind": "original",
+   "stem": "AUKUS, announced in September 2021, will give Australia",
+   "options": [
+    "nuclear-powered submarines",
+    "aircraft carriers",
+    "nuclear weapons",
+    "a seat on the UN Security Council"
+   ],
+   "answer": "nuclear-powered submarines",
+   "why": "Its members are Australia, the UK and the US.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "3bbdc5961a",
+   "chapter": "05-india-usa-indo-pacific",
+   "kind": "original",
+   "stem": "CAATSA, the US law that put India's S-400 purchase at risk of sanctions, was passed in",
+   "options": [
+    "2017",
+    "2008",
+    "2014",
+    "2022"
+   ],
+   "answer": "2017",
+   "why": "It targets dealings with Russia, Iran and North Korea.",
+   "difficulty": "hard"
+  },
+  {
+   "id": "42ad97a644",
+   "chapter": "05-india-usa-indo-pacific",
+   "kind": "original",
+   "stem": "The US withdrew India's trade benefits under the Generalised System of Preferences (GSP) in",
+   "options": [
+    "2019",
+    "2014",
+    "2023",
+    "2008"
+   ],
+   "answer": "2019",
+   "why": "Trade friction rose further with US tariffs in 2025.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "3befdcac79",
+   "chapter": "05-india-usa-indo-pacific",
+   "kind": "original",
+   "stem": "In August 2025 the combined US tariff on many Indian goods reached",
+   "options": [
+    "50%",
+    "25%",
+    "10%",
+    "100%"
+   ],
+   "answer": "50%",
+   "why": "It was a 25% \"reciprocal\" duty plus a 25% penalty for buying Russian oil.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "85d4240b24",
+   "chapter": "05-india-usa-indo-pacific",
+   "kind": "original",
+   "stem": "The iCET initiative between India and the US, launched in 2023, was renamed in 2025 as",
+   "options": [
+    "TRUST",
+    "COMPACT",
+    "SHAKTI",
+    "BRIDGE"
+   ],
+   "answer": "TRUST",
+   "why": "It covers critical and emerging technologies such as semiconductors.",
+   "difficulty": "hard"
+  },
+  {
+   "id": "412bedd953",
+   "chapter": "06-russia-europe-japan",
+   "kind": "original",
+   "stem": "India and Russia upgraded their ties to a Special and Privileged Strategic Partnership in",
+   "options": [
+    "2010",
+    "2000",
+    "1971",
+    "2017"
+   ],
+   "answer": "2010",
+   "why": "The Strategic Partnership itself dates from 2000.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "d20a15bcb8",
+   "chapter": "06-russia-europe-japan",
+   "kind": "original",
+   "stem": "The name BrahMos comes from",
+   "options": [
+    "the Brahmaputra and Moskva rivers",
+    "Brahma and Moscow",
+    "a Sanskrit word for fire",
+    "two Russian scientists"
+   ],
+   "answer": "the Brahmaputra and Moskva rivers",
+   "why": "It is an India-Russia cruise missile.",
+   "difficulty": "easy"
+  },
+  {
+   "id": "c21c7e1354",
+   "chapter": "06-russia-europe-japan",
+   "kind": "original",
+   "stem": "AK-203 rifles are made in India under an India-Russia venture at",
+   "options": [
+    "Amethi",
+    "Kanpur",
+    "Nashik",
+    "Bengaluru"
+   ],
+   "answer": "Amethi",
+   "why": "Russia also built the Kudankulam nuclear plant.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "25674569c0",
+   "chapter": "06-russia-europe-japan",
+   "kind": "original",
+   "stem": "India bought the S-400 air defence system from Russia in",
+   "options": [
+    "2018",
+    "2010",
+    "2022",
+    "2014"
+   ],
+   "answer": "2018",
+   "why": "The deal was worth about $5.4 billion despite the risk of US sanctions.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "e3f7901ca1",
+   "chapter": "06-russia-europe-japan",
+   "kind": "original",
+   "stem": "After Russia invaded Ukraine in 2022, India",
+   "options": [
+    "abstained on UN votes condemning Russia and bought more Russian oil",
+    "joined Western sanctions",
+    "voted with Russia on every resolution",
+    "cut all trade with Russia"
+   ],
+   "answer": "abstained on UN votes condemning Russia and bought more Russian oil",
+   "why": "Russian crude rose from about 2% to over a third of India's imports.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "1059b91e1f",
+   "chapter": "06-russia-europe-japan",
+   "kind": "original",
+   "stem": "The International North-South Transport Corridor was agreed in 2000 by",
+   "options": [
+    "India, Iran and Russia",
+    "India, Iran and Afghanistan",
+    "India, Russia and Kazakhstan",
+    "India, Oman and Iran"
+   ],
+   "answer": "India, Iran and Russia",
+   "why": "It runs from Mumbai to Bandar Abbas and on across the Caspian to Russia.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "33a38db450",
+   "chapter": "06-russia-europe-japan",
+   "kind": "original",
+   "stem": "The EU-India Trade and Technology Council was set up in",
+   "options": [
+    "2022",
+    "2015",
+    "2019",
+    "2025"
+   ],
+   "answer": "2022",
+   "why": "The US-EU council of the same name came earlier, in 2021.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "8497fe3730",
+   "chapter": "06-russia-europe-japan",
+   "kind": "original",
+   "stem": "The India-EFTA Trade and Economic Partnership Agreement is notable because it",
+   "options": [
+    "includes a pledge of $100 billion of investment over 15 years",
+    "created a customs union",
+    "covers only services",
+    "allows free movement of workers"
+   ],
+   "answer": "includes a pledge of $100 billion of investment over 15 years",
+   "why": "It came into force on 1 October 2025.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "4c52da202e",
+   "chapter": "06-russia-europe-japan",
+   "kind": "original",
+   "stem": "Which of the following countries are members of EFTA?",
+   "statements": [
+    "Switzerland",
+    "Norway",
+    "United Kingdom"
+   ],
+   "tail": "Select the correct answer using the code given below.",
+   "options": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": "1 and 2 only",
+   "why": "EFTA is Switzerland, Norway, Iceland and Liechtenstein.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "6100d7d196",
+   "chapter": "06-russia-europe-japan",
+   "kind": "original",
+   "stem": "The India-UK Comprehensive Economic and Trade Agreement was signed in",
+   "options": [
+    "July 2025",
+    "January 2024",
+    "October 2025",
+    "March 2023"
+   ],
+   "answer": "July 2025",
+   "why": "It was signed on 24 July 2025.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "e1a23b3c3d",
+   "chapter": "06-russia-europe-japan",
+   "kind": "original",
+   "stem": "The EU's Carbon Border Adjustment Mechanism worries India mainly because it",
+   "options": [
+    "charges importers for carbon in goods like steel and aluminium",
+    "bans Indian textiles",
+    "taxes software exports",
+    "sets limits on Indian students"
+   ],
+   "answer": "charges importers for carbon in goods like steel and aluminium",
+   "why": "Cement, fertiliser, electricity and hydrogen are also covered.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "ca734a0612",
+   "chapter": "06-russia-europe-japan",
+   "kind": "original",
+   "stem": "India's roadmap for strategic partnership with France is called",
+   "options": [
+    "Horizon 2047",
+    "Vision 2030",
+    "Mission 500",
+    "Amrit Kaal"
+   ],
+   "answer": "Horizon 2047",
+   "why": "It covers Rafale jets, Scorpene submarines, space and nuclear energy.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "901eec7bd1",
+   "chapter": "06-russia-europe-japan",
+   "kind": "original",
+   "stem": "India and Japan raised their ties to a Special Strategic and Global Partnership in",
+   "options": [
+    "2014",
+    "2000",
+    "2008",
+    "2020"
+   ],
+   "answer": "2014",
+   "why": "They hold a 2+2 dialogue of foreign and defence ministers.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "24b9ac93ce",
+   "chapter": "06-russia-europe-japan",
+   "kind": "original",
+   "stem": "The Mumbai-Ahmedabad high-speed rail corridor, built with Japanese help, is about",
+   "options": [
+    "508 km long",
+    "208 km long",
+    "1,008 km long",
+    "308 km long"
+   ],
+   "answer": "508 km long",
+   "why": "Japan also funded the Delhi Metro and freight corridors.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "1bbeaf6263",
+   "chapter": "06-russia-europe-japan",
+   "kind": "original",
+   "stem": "During Modi's August 2025 visit, Japan set a target of private investment in India over ten years of",
+   "options": [
+    "10 trillion yen",
+    "1 trillion yen",
+    "50 trillion yen",
+    "100 trillion yen"
+   ],
+   "answer": "10 trillion yen",
+   "why": "An economic security initiative on chips, minerals and AI was also launched.",
+   "difficulty": "hard"
+  },
+  {
+   "id": "d897a9e149",
+   "chapter": "07-west-asia-central-asia-energy",
+   "kind": "original",
+   "stem": "India established full diplomatic relations with Israel in",
+   "options": [
+    "1992",
+    "1950",
+    "1971",
+    "2017"
+   ],
+   "answer": "1992",
+   "why": "The first Indian prime minister to visit Israel went in 2017.",
+   "difficulty": "easy"
+  },
+  {
+   "id": "cd1d8f0791",
+   "chapter": "07-west-asia-central-asia-energy",
+   "kind": "original",
+   "stem": "India's policy of dealing with Israel and Palestine separately, not as a pair, is called",
+   "options": [
+    "de-hyphenation",
+    "non-alignment",
+    "strategic ambiguity",
+    "balancing"
+   ],
+   "answer": "de-hyphenation",
+   "why": "India supports a two-state solution on 1967 borders.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "7414675a45",
+   "chapter": "07-west-asia-central-asia-energy",
+   "kind": "original",
+   "stem": "India and the UAE became Comprehensive Strategic Partners in",
+   "options": [
+    "2017",
+    "2008",
+    "2022",
+    "2001"
+   ],
+   "answer": "2017",
+   "why": "India and Saudi Arabia set up a Strategic Partnership Council in 2019.",
+   "difficulty": "hard"
+  },
+  {
+   "id": "77638412ea",
+   "chapter": "07-west-asia-central-asia-energy",
+   "kind": "original",
+   "stem": "The Abraham Accords of 2020 normalised ties between Israel and",
+   "options": [
+    "the UAE and other Arab states",
+    "Iran",
+    "Egypt",
+    "Turkey"
+   ],
+   "answer": "the UAE and other Arab states",
+   "why": "They opened the way for groupings like I2U2.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "b640b10dc3",
+   "chapter": "07-west-asia-central-asia-energy",
+   "kind": "original",
+   "stem": "The India-UAE Comprehensive Economic Partnership Agreement (CEPA) came into force in",
+   "options": [
+    "May 2022",
+    "January 2020",
+    "October 2025",
+    "April 2017"
+   ],
+   "answer": "May 2022",
+   "why": "The UAE is one of India's largest trade partners.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "9c71bb0fd5",
+   "chapter": "07-west-asia-central-asia-energy",
+   "kind": "original",
+   "stem": "Chabahar port lies in Iran's province of",
+   "options": [
+    "Sistan-Baluchestan",
+    "Khuzestan",
+    "Hormozgan",
+    "Bushehr"
+   ],
+   "answer": "Sistan-Baluchestan",
+   "why": "It sits on the Gulf of Oman, outside the Strait of Hormuz.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "7236990b4c",
+   "chapter": "07-west-asia-central-asia-energy",
+   "kind": "original",
+   "stem": "The western terminus of the INSTC sea leg in Iran is",
+   "options": [
+    "Bandar Abbas",
+    "Chabahar",
+    "Bushehr",
+    "Jask"
+   ],
+   "answer": "Bandar Abbas",
+   "why": "From there goods go by road and rail and across the Caspian to Russia.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "89c7a92a7e",
+   "chapter": "07-west-asia-central-asia-energy",
+   "kind": "original",
+   "stem": "India stopped buying Iranian oil in",
+   "options": [
+    "2019",
+    "2012",
+    "2015",
+    "2024"
+   ],
+   "answer": "2019",
+   "why": "US sanctions on Iran forced the halt.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "ecf4b11131",
+   "chapter": "07-west-asia-central-asia-energy",
+   "kind": "original",
+   "stem": "Operation Sindhu (June 2025) was India's evacuation of nationals during",
+   "options": [
+    "the Israel-Iran war",
+    "the Sudan civil war",
+    "the Ukraine war",
+    "the Gaza war of 2023"
+   ],
+   "answer": "the Israel-Iran war",
+   "why": "Operation Kaveri (2023) evacuated Indians from Sudan.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "0dc09cf31f",
+   "chapter": "07-west-asia-central-asia-energy",
+   "kind": "original",
+   "stem": "India's Strategic Petroleum Reserves are located at",
+   "options": [
+    "Visakhapatnam, Mangaluru and Padur",
+    "Jamnagar, Kochi and Paradip",
+    "Mumbai, Chennai and Haldia",
+    "Barmer, Mathura and Panipat"
+   ],
+   "answer": "Visakhapatnam, Mangaluru and Padur",
+   "why": "Phase one holds about 5.33 million tonnes.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "17fce16127",
+   "chapter": "07-west-asia-central-asia-energy",
+   "kind": "original",
+   "stem": "The Saudi-Pakistan Strategic Mutual Defence Agreement, signed in September 2025, provides that",
+   "options": [
+    "an attack on one is an attack on both",
+    "Saudi Arabia will fund CPEC",
+    "Pakistan will station troops in Yemen",
+    "the two will share a currency"
+   ],
+   "answer": "an attack on one is an attack on both",
+   "why": "India's response has been to deepen economic ties with Riyadh.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "815e81a253",
+   "chapter": "07-west-asia-central-asia-energy",
+   "kind": "original",
+   "stem": "The TAPI gas pipeline is planned to bring gas to India from",
+   "options": [
+    "Turkmenistan",
+    "Iran",
+    "Qatar",
+    "Kazakhstan"
+   ],
+   "answer": "Turkmenistan",
+   "why": "It would run through Afghanistan and Pakistan and remains stalled.",
+   "difficulty": "easy"
+  },
+  {
+   "id": "0f4e58d496",
+   "chapter": "07-west-asia-central-asia-energy",
+   "kind": "original",
+   "stem": "India joined the Ashgabat Agreement, a transport corridor deal, in",
+   "options": [
+    "February 2018",
+    "January 2022",
+    "June 2017",
+    "March 2012"
+   ],
+   "answer": "February 2018",
+   "why": "It links Iran, Turkmenistan, Uzbekistan and Oman to the INSTC.",
+   "difficulty": "hard"
+  },
+  {
+   "id": "83c0df9c32",
+   "chapter": "07-west-asia-central-asia-energy",
+   "kind": "original",
+   "stem": "The first India-Central Asia Summit was held, virtually, in",
+   "options": [
+    "January 2022",
+    "June 2017",
+    "February 2018",
+    "September 2023"
+   ],
+   "answer": "January 2022",
+   "why": "Connect Central Asia (2012) set the policy direction.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "e1a7e8c69f",
+   "chapter": "07-west-asia-central-asia-energy",
+   "kind": "original",
+   "stem": "Kazakhstan matters to India's energy security mainly as a supplier of",
+   "options": [
+    "uranium",
+    "crude oil",
+    "LNG",
+    "coal"
+   ],
+   "answer": "uranium",
+   "why": "Central Asia's main handicap for India is the lack of land access.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "169215dc81",
+   "chapter": "07-west-asia-central-asia-energy",
+   "kind": "original",
+   "stem": "Before 2026, about how much of India's LPG imports passed through the Strait of Hormuz?",
+   "options": [
+    "Around 90%",
+    "Around 10%",
+    "Around 50%",
+    "Around 25%"
+   ],
+   "answer": "Around 90%",
+   "why": "About 45% of crude imports and half of LNG also came that way.",
+   "difficulty": "hard"
+  },
+  {
+   "id": "00af6dc3ad",
+   "chapter": "08-indian-ocean-africa",
+   "kind": "original",
+   "stem": "Which of the following channels lie close to the Maldives and Lakshadweep?",
+   "statements": [
+    "Eight Degree Channel",
+    "One and a Half Degree Channel",
+    "Ten Degree Channel"
+   ],
+   "tail": "Select the correct answer using the code given below.",
+   "options": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": "1 and 2 only",
+   "why": "The Ten Degree Channel separates the Andaman and Nicobar groups.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "d3f12fc870",
+   "chapter": "08-indian-ocean-africa",
+   "kind": "original",
+   "stem": "Operation Neer (2014) was India's help to",
+   "options": [
+    "the Maldives during a drinking water crisis",
+    "Sri Lanka after floods",
+    "Mauritius after an oil spill",
+    "Seychelles after a cyclone"
+   ],
+   "answer": "the Maldives during a drinking water crisis",
+   "why": "It added to India's record as a first responder.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "fe5889786f",
+   "chapter": "08-indian-ocean-africa",
+   "kind": "original",
+   "stem": "The Indian Ocean Rim Association (IORA) was set up in",
+   "options": [
+    "1997",
+    "2008",
+    "1985",
+    "2015"
+   ],
+   "answer": "1997",
+   "why": "Its secretariat is in Mauritius.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "ead513b585",
+   "chapter": "08-indian-ocean-africa",
+   "kind": "original",
+   "stem": "China's first overseas military base, opened in 2017, is at",
+   "options": [
+    "Djibouti",
+    "Gwadar",
+    "Hambantota",
+    "Kyaukphyu"
+   ],
+   "answer": "Djibouti",
+   "why": "It followed China's anti-piracy deployments from 2008.",
+   "difficulty": "easy"
+  },
+  {
+   "id": "b6f98b67ec",
+   "chapter": "08-indian-ocean-africa",
+   "kind": "original",
+   "stem": "The Information Fusion Centre-Indian Ocean Region (IFC-IOR) is located at",
+   "options": [
+    "Gurugram",
+    "Kochi",
+    "Port Blair",
+    "Visakhapatnam"
+   ],
+   "answer": "Gurugram",
+   "why": "It opened in 2018 to share shipping data with partner navies.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "6689646b4a",
+   "chapter": "08-indian-ocean-africa",
+   "kind": "original",
+   "stem": "An airstrip and jetty built with India's help on Agalega were inaugurated in 2024. Agalega belongs to",
+   "options": [
+    "Mauritius",
+    "Seychelles",
+    "the Maldives",
+    "Madagascar"
+   ],
+   "answer": "Mauritius",
+   "why": "India also has access arrangements at Duqm, Sabang and Changi.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "7aba0f31b2",
+   "chapter": "08-indian-ocean-africa",
+   "kind": "original",
+   "stem": "Duqm port, where Indian ships have access, is in",
+   "options": [
+    "Oman",
+    "Indonesia",
+    "Singapore",
+    "Iran"
+   ],
+   "answer": "Oman",
+   "why": "Sabang is in Indonesia and Changi in Singapore.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "9a0d35dfa0",
+   "chapter": "08-indian-ocean-africa",
+   "kind": "original",
+   "stem": "The Colombo Security Conclave includes India, Sri Lanka, the Maldives and",
+   "options": [
+    "Mauritius and Bangladesh",
+    "Pakistan and Nepal",
+    "Myanmar and Thailand",
+    "Seychelles and Oman"
+   ],
+   "answer": "Mauritius and Bangladesh",
+   "why": "Its secretariat is in Colombo.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "4678da04be",
+   "chapter": "08-indian-ocean-africa",
+   "kind": "original",
+   "stem": "When a 2014 UNCLOS tribunal gave Bangladesh more sea area in the Bay of Bengal, India",
+   "options": [
+    "accepted the award",
+    "rejected the award",
+    "took the case to the UN Security Council",
+    "withdrew from UNCLOS"
+   ],
+   "answer": "accepted the award",
+   "why": "China, by contrast, rejected the 2016 South China Sea ruling.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "5e7848a90c",
+   "chapter": "08-indian-ocean-africa",
+   "kind": "original",
+   "stem": "Under the UK-Mauritius treaty of May 2025 on the Chagos islands, Diego Garcia",
+   "options": [
+    "stays leased to the UK and US for 99 years",
+    "passes to India",
+    "becomes a UN territory",
+    "is closed as a base"
+   ],
+   "answer": "stays leased to the UK and US for 99 years",
+   "why": "Sovereignty over the Chagos islands returns to Mauritius; India backed its claim.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "1cc4143d91",
+   "chapter": "08-indian-ocean-africa",
+   "kind": "original",
+   "stem": "How many India-Africa Forum Summits have been held so far?",
+   "options": [
+    "Three",
+    "One",
+    "Five",
+    "Seven"
+   ],
+   "answer": "Three",
+   "why": "They were in 2008, 2011 and 2015.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "8855627d65",
+   "chapter": "08-indian-ocean-africa",
+   "kind": "original",
+   "stem": "The Pan-African e-Network project of India is now continued as",
+   "options": [
+    "e-VidyaBharati and e-ArogyaBharati",
+    "SWAYAM and e-Sanjeevani",
+    "Digital Africa",
+    "Vaccine Maitri"
+   ],
+   "answer": "e-VidyaBharati and e-ArogyaBharati",
+   "why": "It provides tele-education and tele-medicine.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "808da187f1",
+   "chapter": "08-indian-ocean-africa",
+   "kind": "original",
+   "stem": "ITEC, India's main programme for training officials of partner countries, stands for",
+   "options": [
+    "Indian Technical and Economic Cooperation",
+    "International Trade and Export Council",
+    "Indian Training and Education Centre",
+    "India-Tanzania Economic Corridor"
+   ],
+   "answer": "Indian Technical and Economic Cooperation",
+   "why": "It was started in 1964.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "75f6b9012b",
+   "chapter": "08-indian-ocean-africa",
+   "kind": "original",
+   "stem": "India's principles for engagement with Africa, stressing demand-driven, no-condition help, are known as the",
+   "options": [
+    "Kampala Principles",
+    "Bandung Principles",
+    "Delhi Principles",
+    "Durban Principles"
+   ],
+   "answer": "Kampala Principles",
+   "why": "They were stated in 2018.",
+   "difficulty": "hard"
+  },
+  {
+   "id": "4ea6e956a1",
+   "chapter": "08-indian-ocean-africa",
+   "kind": "original",
+   "stem": "The first Africa-India Key Maritime Engagement (AIKEYME) was held in",
+   "options": [
+    "2025",
+    "2015",
+    "2008",
+    "2020"
+   ],
+   "answer": "2025",
+   "why": "AFINDEX is the India-Africa field training exercise.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "c6e500f197",
+   "chapter": "09-diaspora-soft-power",
+   "kind": "original",
+   "stem": "Indentured Indian labour was sent to colonial plantations mainly between",
+   "options": [
+    "1834 and 1917",
+    "1757 and 1857",
+    "1920 and 1947",
+    "1950 and 1970"
+   ],
+   "answer": "1834 and 1917",
+   "why": "Their descendants now lead governments in Mauritius, Guyana, Trinidad and Fiji.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "eb13f6e3de",
+   "chapter": "09-diaspora-soft-power",
+   "kind": "original",
+   "stem": "The High-Level Committee on the Indian diaspora (2001) was headed by",
+   "options": [
+    "L. M. Singhvi",
+    "Jaswant Singh",
+    "Natwar Singh",
+    "Shashi Tharoor"
+   ],
+   "answer": "L. M. Singhvi",
+   "why": "It recommended active engagement with overseas Indians.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "e57e6ea272",
+   "chapter": "09-diaspora-soft-power",
+   "kind": "original",
+   "stem": "Pravasi Bharatiya Divas is held on 9 January because on that day in 1915",
+   "options": [
+    "Gandhi returned from South Africa",
+    "the first indentured ship left India",
+    "India joined the Commonwealth",
+    "Tagore won the Nobel Prize"
+   ],
+   "answer": "Gandhi returned from South Africa",
+   "why": "It has been held since 2003.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "8ffedcdd56",
+   "chapter": "09-diaspora-soft-power",
+   "kind": "original",
+   "stem": "Consider the following about the Overseas Citizenship of India (OCI).",
+   "statements": [
+    "It gives dual citizenship.",
+    "It is a lifelong visa with some rights.",
+    "OCI holders can vote in Indian elections."
+   ],
+   "tail": "How many of the above statements are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "answer": "Only one",
+   "why": "The Constitution does not allow dual citizenship, and OCI holders cannot vote or hold constitutional posts.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "8378733fc9",
+   "chapter": "09-diaspora-soft-power",
+   "kind": "original",
+   "stem": "The OCI scheme rests on which section of the Citizenship Act, 1955?",
+   "options": [
+    "Section 7A",
+    "Section 3",
+    "Section 9",
+    "Section 6A"
+   ],
+   "answer": "Section 7A",
+   "why": "It was brought in in 2005.",
+   "difficulty": "hard"
+  },
+  {
+   "id": "7fb6a7c920",
+   "chapter": "09-diaspora-soft-power",
+   "kind": "original",
+   "stem": "In recent years India has received about how much in remittances a year, the highest in the world?",
+   "options": [
+    "$135 billion",
+    "$35 billion",
+    "$500 billion",
+    "$10 billion"
+   ],
+   "answer": "$135 billion",
+   "why": "Remittances exceed India's FDI inflows.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "9ccc239465",
+   "chapter": "09-diaspora-soft-power",
+   "kind": "original",
+   "stem": "The Indian diaspora helped India win approval of which measure in the US Congress in 2008?",
+   "options": [
+    "The civil nuclear deal",
+    "The H-1B expansion",
+    "The GSP restoration",
+    "Quad funding"
+   ],
+   "answer": "The civil nuclear deal",
+   "why": "Diaspora lobbying is one channel of influence.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "d0082543d7",
+   "chapter": "09-diaspora-soft-power",
+   "kind": "original",
+   "stem": "The International Day of Yoga on 21 June was set by a UN General Assembly resolution of",
+   "options": [
+    "December 2014",
+    "June 2015",
+    "September 2013",
+    "January 2016"
+   ],
+   "answer": "December 2014",
+   "why": "It had a record 177 co-sponsors.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "840ba78ef9",
+   "chapter": "09-diaspora-soft-power",
+   "kind": "original",
+   "stem": "The idea of \"soft power\", getting what you want through attraction, was set out by",
+   "options": [
+    "Joseph Nye",
+    "Hans Morgenthau",
+    "Samuel Huntington",
+    "Henry Kissinger"
+   ],
+   "answer": "Joseph Nye",
+   "why": "India's soft power includes yoga, films, Buddhism and digital public infrastructure.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "f5fe324bad",
+   "chapter": "09-diaspora-soft-power",
+   "kind": "original",
+   "stem": "The Indian Council for Cultural Relations (ICCR) was set up in",
+   "options": [
+    "1950",
+    "1964",
+    "1947",
+    "1975"
+   ],
+   "answer": "1950",
+   "why": "ITEC began in 1964.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "7780e8c3ab",
+   "chapter": "09-diaspora-soft-power",
+   "kind": "original",
+   "stem": "Consider the following pairs (evacuation operation : country).",
+   "statements": [
+    "Operation Rahat : Yemen",
+    "Operation Kaveri : Sudan",
+    "Operation Ganga : Israel"
+   ],
+   "tail": "How many of the above pairs are correctly matched?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "answer": "Only two",
+   "why": "Operation Ganga evacuated Indians from Ukraine; Operation Ajay was for Israel.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "5ed39b7daf",
+   "chapter": "09-diaspora-soft-power",
+   "kind": "original",
+   "stem": "The largest evacuation of Indians from abroad, during Covid in 2020, was called",
+   "options": [
+    "Vande Bharat Mission",
+    "Operation Rahat",
+    "Operation Samudra Setu only",
+    "Operation Sukoon"
+   ],
+   "answer": "Vande Bharat Mission",
+   "why": "The Navy's Samudra Setu was part of the wider effort.",
+   "difficulty": "easy"
+  },
+  {
+   "id": "44ab26d76d",
+   "chapter": "09-diaspora-soft-power",
+   "kind": "original",
+   "stem": "Indian workers going abroad are still governed mainly by the",
+   "options": [
+    "Emigration Act, 1983",
+    "Passports Act, 1967",
+    "Foreigners Act, 1946",
+    "Citizenship Act, 1955"
+   ],
+   "answer": "Emigration Act, 1983",
+   "why": "The e-Migrate portal and the MADAD grievance portal support workers.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "c63aac0543",
+   "chapter": "09-diaspora-soft-power",
+   "kind": "original",
+   "stem": "The kafala system in Gulf countries",
+   "options": [
+    "ties a worker's legal status to the employer",
+    "gives citizenship after five years",
+    "is a pension scheme",
+    "is a visa-free regime"
+   ],
+   "answer": "ties a worker's legal status to the employer",
+   "why": "It enables wage theft and passport confiscation.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "b138db0b72",
+   "chapter": "09-diaspora-soft-power",
+   "kind": "original",
+   "stem": "The Madad portal is used by Indians abroad for",
+   "options": [
+    "consular grievances",
+    "sending remittances",
+    "applying for OCI",
+    "booking evacuation flights only"
+   ],
+   "answer": "consular grievances",
+   "why": "The Indian Community Welfare Fund helps distressed workers.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "61c4a86b85",
+   "chapter": "10-prelims-bodies-pacts-places",
+   "kind": "original",
+   "stem": "Which of the following UN bodies are funded mainly by voluntary contributions?",
+   "statements": [
+    "World Food Programme",
+    "UNICEF",
+    "UNHCR"
+   ],
+   "tail": "Select the correct answer using the code given below.",
+   "options": [
+    "1 only",
+    "1 and 2 only",
+    "2 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": "1, 2 and 3",
+   "why": "Specialised agencies like the ILO rely on assessed contributions.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "d16e13dc8e",
+   "chapter": "10-prelims-bodies-pacts-places",
+   "kind": "original",
+   "stem": "The UN Credentials Committee has",
+   "options": [
+    "nine members appointed by the General Assembly",
+    "fifteen members of the Security Council",
+    "five permanent members",
+    "54 members elected by ECOSOC"
+   ],
+   "answer": "nine members appointed by the General Assembly",
+   "why": "It checks who may represent each State at a session.",
+   "difficulty": "hard"
+  },
+  {
+   "id": "b649aef6e3",
+   "chapter": "10-prelims-bodies-pacts-places",
+   "kind": "original",
+   "stem": "The UN body mandated to promote socially and environmentally sustainable towns and cities is",
+   "options": [
+    "UN-Habitat",
+    "UNEP",
+    "UNDP",
+    "UNIDO"
+   ],
+   "answer": "UN-Habitat",
+   "why": "It works with governments, local bodies and civil society.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "1512d2832c",
+   "chapter": "10-prelims-bodies-pacts-places",
+   "kind": "original",
+   "stem": "The protocol against the smuggling of migrants is attached to",
+   "options": [
+    "the UN Convention against Transnational Organized Crime",
+    "the UN Convention against Corruption",
+    "the Refugee Convention",
+    "UNCLOS"
+   ],
+   "answer": "the UN Convention against Transnational Organized Crime",
+   "why": "UNODC looks after both UNTOC and UNCAC.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "22b37038d9",
+   "chapter": "10-prelims-bodies-pacts-places",
+   "kind": "original",
+   "stem": "Under UNCLOS, a coastal State's territorial sea may extend up to",
+   "options": [
+    "12 nautical miles",
+    "24 nautical miles",
+    "200 nautical miles",
+    "350 nautical miles"
+   ],
+   "answer": "12 nautical miles",
+   "why": "Ships of all States enjoy innocent passage through it; the EEZ runs to 200 nautical miles.",
+   "difficulty": "easy"
+  },
+  {
+   "id": "73dcb5ef02",
+   "chapter": "10-prelims-bodies-pacts-places",
+   "kind": "original",
+   "stem": "The Polar Code is a safety code of the",
+   "options": [
+    "International Maritime Organization for ships in polar waters",
+    "Antarctic Treaty for research stations",
+    "Arctic Council for oil drilling",
+    "UNEP for polar bears"
+   ],
+   "answer": "International Maritime Organization for ships in polar waters",
+   "why": "The IMO also runs SOLAS and MARPOL.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "931ca44de5",
+   "chapter": "10-prelims-bodies-pacts-places",
+   "kind": "original",
+   "stem": "The Global Compact for Safe, Orderly and Regular Migration was adopted in 2018 at",
+   "options": [
+    "Marrakesh",
+    "Geneva",
+    "New York",
+    "Paris"
+   ],
+   "answer": "Marrakesh",
+   "why": "It is non-binding and not every UN member adopted it.",
+   "difficulty": "hard"
+  },
+  {
+   "id": "2ac26a0942",
+   "chapter": "10-prelims-bodies-pacts-places",
+   "kind": "original",
+   "stem": "The Rapid Financing Instrument is an emergency lending tool of the",
+   "options": [
+    "IMF",
+    "World Bank",
+    "AIIB",
+    "New Development Bank"
+   ],
+   "answer": "IMF",
+   "why": "The IMF also has a Rapid Credit Facility for poorer members.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "fb87f1683f",
+   "chapter": "10-prelims-bodies-pacts-places",
+   "kind": "original",
+   "stem": "Within the World Bank Group, soft loans to the poorest countries are given by the",
+   "options": [
+    "IDA",
+    "IBRD",
+    "IFC",
+    "MIGA"
+   ],
+   "answer": "IDA",
+   "why": "The IBRD lends to middle-income and creditworthy poorer countries.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "127369f632",
+   "chapter": "10-prelims-bodies-pacts-places",
+   "kind": "original",
+   "stem": "Consider the following about the AIIB.",
+   "statements": [
+    "It is headquartered in Beijing.",
+    "China is its largest shareholder and India the second largest.",
+    "Only Asian countries can be members."
+   ],
+   "tail": "How many of the above statements are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "answer": "Only two",
+   "why": "It has more than 100 members, many from outside Asia.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "5cda903eda",
+   "chapter": "10-prelims-bodies-pacts-places",
+   "kind": "original",
+   "stem": "The EU's Stability and Growth Pact limits a member's budget deficit to",
+   "options": [
+    "3% of GDP",
+    "1% of GDP",
+    "6% of GDP",
+    "10% of GDP"
+   ],
+   "answer": "3% of GDP",
+   "why": "It also caps public debt.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "09af920cf5",
+   "chapter": "10-prelims-bodies-pacts-places",
+   "kind": "original",
+   "stem": "India joined the Missile Technology Control Regime in",
+   "options": [
+    "2016",
+    "2008",
+    "2017",
+    "2010"
+   ],
+   "answer": "2016",
+   "why": "India is also in the Wassenaar Arrangement and the Australia Group.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "75a7d711e8",
+   "chapter": "10-prelims-bodies-pacts-places",
+   "kind": "original",
+   "stem": "India's Additional Protocol with the IAEA applies to",
+   "options": [
+    "civilian nuclear reactors only",
+    "all nuclear facilities including military ones",
+    "uranium mines only",
+    "nuclear submarines"
+   ],
+   "answer": "civilian nuclear reactors only",
+   "why": "Military facilities stay outside IAEA safeguards.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "8db4edb289",
+   "chapter": "10-prelims-bodies-pacts-places",
+   "kind": "original",
+   "stem": "Joining the Nuclear Suppliers Group would",
+   "options": [
+    "give India easier access to nuclear trade but not make it an NPT member",
+    "automatically make India an NPT nuclear weapon state",
+    "require India to give up its weapons",
+    "give India a Security Council seat"
+   ],
+   "answer": "give India easier access to nuclear trade but not make it an NPT member",
+   "why": "China has blocked India's entry.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "e864faf49a",
+   "chapter": "10-prelims-bodies-pacts-places",
+   "kind": "original",
+   "stem": "Which of the following is NOT a member of the Gulf Cooperation Council?",
+   "options": [
+    "Iraq",
+    "Qatar",
+    "Bahrain",
+    "Oman"
+   ],
+   "answer": "Iraq",
+   "why": "The six members are Saudi Arabia, the UAE, Kuwait, Qatar, Bahrain and Oman.",
+   "difficulty": "easy"
+  },
+  {
+   "id": "184e62c715",
+   "chapter": "10-prelims-bodies-pacts-places",
+   "kind": "original",
+   "stem": "The EU's General Data Protection Regulation came into force in",
+   "options": [
+    "May 2018",
+    "January 2016",
+    "December 2020",
+    "May 2024"
+   ],
+   "answer": "May 2018",
+   "why": "It is often cited in debates on India's data law.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "b3f5975b92",
+   "chapter": "10-prelims-bodies-pacts-places",
+   "kind": "original",
+   "stem": "Which of the following countries have a free trade agreement with ASEAN?",
+   "statements": [
+    "India",
+    "Japan",
+    "United States"
+   ],
+   "tail": "Select the correct answer using the code given below.",
+   "options": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": "1 and 2 only",
+   "why": "ASEAN's FTA partners are Australia, China, India, Japan, New Zealand and South Korea.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "61688557b4",
+   "chapter": "10-prelims-bodies-pacts-places",
+   "kind": "original",
+   "stem": "The Trans-Pacific Partnership became the CPTPP after",
+   "options": [
+    "the United States withdrew in 2017",
+    "China joined in 2016",
+    "India joined in 2019",
+    "Japan left in 2018"
+   ],
+   "answer": "the United States withdrew in 2017",
+   "why": "It was signed by twelve Pacific Rim countries.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "5be316c5a5",
+   "chapter": "10-prelims-bodies-pacts-places",
+   "kind": "original",
+   "stem": "The BIMSTEC secretariat is located at",
+   "options": [
+    "Dhaka",
+    "Kathmandu",
+    "Bangkok",
+    "New Delhi"
+   ],
+   "answer": "Dhaka",
+   "why": "BIMSTEC has seven members around the Bay of Bengal.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "2313e7c0a7",
+   "chapter": "10-prelims-bodies-pacts-places",
+   "kind": "original",
+   "stem": "ILO Conventions 138 and 182, which India ratified in 2017, deal with",
+   "options": [
+    "child labour",
+    "forced labour",
+    "maternity protection",
+    "collective bargaining"
+   ],
+   "answer": "child labour",
+   "why": "They cover minimum working age and the worst forms of child labour.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "8ce854eabe",
+   "chapter": "10-prelims-bodies-pacts-places",
+   "kind": "original",
+   "stem": "Which of the following has India NOT ratified?",
+   "options": [
+    "ILO Convention 87 on freedom of association",
+    "ILO Convention 182 on worst forms of child labour",
+    "ILO Convention 105 on abolition of forced labour",
+    "ILO Convention 122 on employment policy"
+   ],
+   "answer": "ILO Convention 87 on freedom of association",
+   "why": "India has also not ratified Convention 98 on collective bargaining.",
+   "difficulty": "hard"
+  },
+  {
+   "id": "edc963e539",
+   "chapter": "10-prelims-bodies-pacts-places",
+   "kind": "original",
+   "stem": "The Abu Dhabi Dialogue brings together",
+   "options": [
+    "Asian countries that send workers and Gulf countries that host them",
+    "Gulf oil producers and OPEC",
+    "India and the UAE only",
+    "Arab states and Israel"
+   ],
+   "answer": "Asian countries that send workers and Gulf countries that host them",
+   "why": "The Colombo Process covers the sending countries alone.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "099a6a30a4",
+   "chapter": "10-prelims-bodies-pacts-places",
+   "kind": "original",
+   "stem": "The Nuclear Security Summits held from 2010 to 2016 were",
+   "options": [
+    "a US initiative outside the UN system",
+    "held by the IAEA",
+    "part of the NPT review process",
+    "organised by the Security Council"
+   ],
+   "answer": "a US initiative outside the UN system",
+   "why": "The International Panel on Fissile Materials is an independent expert group.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "30f5bd4688",
+   "chapter": "10-prelims-bodies-pacts-places",
+   "kind": "original",
+   "stem": "The Global Alliance for Climate-Smart Agriculture (GACSA) was launched at",
+   "options": [
+    "the UN Climate Summit in New York in 2014",
+    "the Paris COP in 2015",
+    "the Rio summit in 1992",
+    "the Glasgow COP in 2021"
+   ],
+   "answer": "the UN Climate Summit in New York in 2014",
+   "why": "Membership creates no binding obligations.",
+   "difficulty": "hard"
+  },
+  {
+   "id": "53216136e5",
+   "chapter": "10-prelims-bodies-pacts-places",
+   "kind": "original",
+   "stem": "Nagorno-Karabakh was fought over by",
+   "options": [
+    "Armenia and Azerbaijan",
+    "Georgia and Russia",
+    "Turkey and Armenia",
+    "Iran and Azerbaijan"
+   ],
+   "answer": "Armenia and Azerbaijan",
+   "why": "It lies in the South Caucasus.",
+   "difficulty": "easy"
+  },
+  {
+   "id": "e5a1217b0e",
+   "chapter": "10-prelims-bodies-pacts-places",
+   "kind": "original",
+   "stem": "Cabo Delgado, a region hit by insurgency, is in",
+   "options": [
+    "Mozambique",
+    "DR Congo",
+    "Ethiopia",
+    "Somalia"
+   ],
+   "answer": "Mozambique",
+   "why": "North Kivu and Ituri are in the DR Congo.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "dc40770c74",
+   "chapter": "10-prelims-bodies-pacts-places",
+   "kind": "original",
+   "stem": "Consider the following pairs (place in news : country).",
+   "statements": [
+    "Mosul : Iraq",
+    "Aleppo : Syria",
+    "Mazar-i-Sharif : Iran"
+   ],
+   "tail": "How many of the above pairs are correctly matched?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "answer": "Only two",
+   "why": "Mazar-i-Sharif is in Afghanistan.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "53beecba52",
+   "chapter": "10-prelims-bodies-pacts-places",
+   "kind": "original",
+   "stem": "The Sumed pipeline carries oil across",
+   "options": [
+    "Egypt from the Red Sea to the Mediterranean",
+    "Turkey from the Caspian to the Mediterranean",
+    "Saudi Arabia from the Gulf to the Red Sea",
+    "Israel from Eilat to Ashkelon"
+   ],
+   "answer": "Egypt from the Red Sea to the Mediterranean",
+   "why": "It lets Gulf oil reach Europe without using the Suez Canal.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "62614522df",
+   "chapter": "10-prelims-bodies-pacts-places",
+   "kind": "original",
+   "stem": "Which of the following countries share a land border with Ukraine?",
+   "statements": [
+    "Hungary",
+    "Romania",
+    "Lithuania"
+   ],
+   "tail": "Select the correct answer using the code given below.",
+   "options": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": "1 and 2 only",
+   "why": "Ukraine borders Poland, Slovakia, Hungary, Romania, Moldova, Belarus and Russia.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "d6c462c5c7",
+   "chapter": "10-prelims-bodies-pacts-places",
+   "kind": "original",
+   "stem": "The Global Gender Gap Index is published by the",
+   "options": [
+    "World Economic Forum",
+    "UN Women",
+    "UNDP",
+    "World Bank"
+   ],
+   "answer": "World Economic Forum",
+   "why": "The Rule of Law Index comes from the World Justice Project.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "d2268339be",
+   "chapter": "10-prelims-bodies-pacts-places",
+   "kind": "original",
+   "stem": "The World Toilet Organization is",
+   "options": [
+    "a non-governmental body founded in Singapore",
+    "a UN specialised agency",
+    "a WHO programme",
+    "an Indian government mission"
+   ],
+   "answer": "a non-governmental body founded in Singapore",
+   "why": "World Toilet Day and the World Toilet Summit are its initiatives.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "9cb4e7b7ef",
+   "chapter": "10-prelims-bodies-pacts-places",
+   "kind": "original",
+   "stem": "An INTERPOL Yellow Notice is issued to",
+   "options": [
+    "help locate missing persons",
+    "seek arrest of a wanted person",
+    "identify unidentified bodies",
+    "trace criminal assets"
+   ],
+   "answer": "help locate missing persons",
+   "why": "Red notices seek wanted persons and Black notices concern unidentified bodies.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "465c4ba66c",
+   "chapter": "10-prelims-bodies-pacts-places",
+   "kind": "original",
+   "stem": "Which of the following countries accept India's UPI for merchant payments?",
+   "statements": [
+    "UAE",
+    "France",
+    "Singapore"
+   ],
+   "tail": "Select the correct answer using the code given below.",
+   "options": [
+    "1 only",
+    "1 and 2 only",
+    "2 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": "1, 2 and 3",
+   "why": "Bhutan, Nepal, Mauritius and Sri Lanka also accept it.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "b433b4900b",
+   "chapter": "10-prelims-bodies-pacts-places",
+   "kind": "original",
+   "stem": "The Su-30 MKI fighter is built in India under licence by HAL at",
+   "options": [
+    "Nashik",
+    "Bengaluru",
+    "Avadi",
+    "Koraput"
+   ],
+   "answer": "Nashik",
+   "why": "The T-90 tank is made at Avadi.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "8213f31c30",
+   "chapter": "10-prelims-bodies-pacts-places",
+   "kind": "original",
+   "stem": "Arrange the global AI summits in order.",
+   "statements": [
+    "AI Action Summit, Paris",
+    "AI Safety Summit, Bletchley Park",
+    "AI Seoul Summit"
+   ],
+   "tail": "Select the correct order.",
+   "options": [
+    "2-3-1",
+    "3-2-1",
+    "2-1-3",
+    "1-2-3"
+   ],
+   "answer": "2-3-1",
+   "why": "Bletchley Park 2023, Seoul 2024, Paris February 2025.",
+   "difficulty": "medium"
+  }
+ ]
+}

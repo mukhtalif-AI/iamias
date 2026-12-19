@@ -1,0 +1,442 @@
+{
+ "subject": "society",
+ "version": 1,
+ "questions": [
+  {
+   "id": "pyq-2019-156841",
+   "chapter": "01-covered-with-polity-and-schemes",
+   "kind": "pyq",
+   "upsc": "2019",
+   "stem": "Consider the following statements about Particularly Vulnerable Tribal Groups (PVTGs) in India :",
+   "statements": [
+    "PVTGs reside in 18 States and one Union Territory.",
+    "A stagnant or declining population is one of the criteria for determining PVTG status.",
+    "There are 95 PVTGs officially notified in the country so far.",
+    "Irular and Konda Reddi tribes are included in the list of PVTGs."
+   ],
+   "tail": "Which of the statements given above are correct?",
+   "options": [
+    "1, 2 and 3",
+    "2, 3 and 4",
+    "1, 2 and 4",
+    "1, 3 and 4"
+   ],
+   "answer": "1, 2 and 4",
+   "why": "There are 75 PVTGs, not 95; the other three statements are right."
+  },
+  {
+   "id": "pyq-2019-348abe",
+   "chapter": "01-covered-with-polity-and-schemes",
+   "kind": "pyq",
+   "upsc": "2019",
+   "stem": "Which of the following statements is/are correct regarding the Maternity Benefit (Amendment) Act, 2017?",
+   "statements": [
+    "Pregnant women are entitled for three months pre-delivery and three months post-delivery paid leave.",
+    "Enterprises with crèches must allow the mother minimum six crèche visits daily.",
+    "Women with two children get reduced entitlements."
+   ],
+   "tail": "Select the correct answer using the code given below.",
+   "options": [
+    "1 and 2 only",
+    "2 only",
+    "3 only",
+    "1, 2 and 3"
+   ],
+   "answer": "3 only",
+   "why": "Paid leave is 26 weeks, crèche visits are four a day, and mothers with two or more children get 12 weeks."
+  },
+  {
+   "id": "428cb25cae",
+   "chapter": "01-covered-with-polity-and-schemes",
+   "kind": "original",
+   "stem": "The Dhebar Commission (1960-61) is known for",
+   "options": [
+    "identifying tribal groups far behind other Scheduled Tribes",
+    "recommending OBC reservation",
+    "drafting the Forest Rights Act",
+    "proposing linguistic States"
+   ],
+   "answer": "identifying tribal groups far behind other Scheduled Tribes",
+   "why": "That finding led to the list of Primitive Tribal Groups in 1975.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "d49984b89a",
+   "chapter": "01-covered-with-polity-and-schemes",
+   "kind": "original",
+   "stem": "The category \"Primitive Tribal Groups\" was renamed \"Particularly Vulnerable Tribal Groups\" in",
+   "options": [
+    "2006",
+    "1975",
+    "1993",
+    "2014"
+   ],
+   "answer": "2006",
+   "why": "52 groups were listed in 1975 and 23 added in 1993, making 75.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "948b210826",
+   "chapter": "01-covered-with-polity-and-schemes",
+   "kind": "original",
+   "stem": "Which of the following is NOT a criterion for identifying a PVTG?",
+   "options": [
+    "Population growth faster than the national average",
+    "Pre-agricultural level of technology",
+    "Very low literacy",
+    "Subsistence-level economy"
+   ],
+   "answer": "Population growth faster than the national average",
+   "why": "The criterion is a stagnant or declining population.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "ffcd01592a",
+   "chapter": "01-covered-with-polity-and-schemes",
+   "kind": "original",
+   "stem": "The State with the largest number of PVTGs is",
+   "options": [
+    "Odisha",
+    "Madhya Pradesh",
+    "Jharkhand",
+    "Andhra Pradesh"
+   ],
+   "answer": "Odisha",
+   "why": "It has 13 of the 75.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "90483e85bf",
+   "chapter": "01-covered-with-polity-and-schemes",
+   "kind": "original",
+   "stem": "Consider the following tribes and their areas.",
+   "statements": [
+    "Irular - Tamil Nadu",
+    "Baiga - Madhya Pradesh",
+    "Toda - Nilgiris"
+   ],
+   "tail": "How many of the above pairs are correctly matched?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "answer": "All three",
+   "why": "All three are PVTGs; others include Konda Reddi, Birhor, Jarawa and Sentinelese.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "c26da2c273",
+   "chapter": "01-covered-with-polity-and-schemes",
+   "kind": "original",
+   "stem": "The only Union Territory with PVTGs is",
+   "options": [
+    "Andaman and Nicobar Islands",
+    "Lakshadweep",
+    "Ladakh",
+    "Jammu and Kashmir"
+   ],
+   "answer": "Andaman and Nicobar Islands",
+   "why": "The Jarawa, Onge, Great Andamanese, Shompen and Sentinelese live there.",
+   "difficulty": "easy"
+  },
+  {
+   "id": "52f358745b",
+   "chapter": "01-covered-with-polity-and-schemes",
+   "kind": "original",
+   "stem": "PM-JANMAN, launched in November 2023, provides",
+   "options": [
+    "housing, roads, water, health and schooling in PVTG habitations",
+    "cash to all farmers",
+    "free coaching for tribal students only",
+    "reservation in private jobs"
+   ],
+   "answer": "housing, roads, water, health and schooling in PVTG habitations",
+   "why": "It runs through nine ministries.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "8c00fcf356",
+   "chapter": "01-covered-with-polity-and-schemes",
+   "kind": "original",
+   "stem": "Janani Suraksha Yojana is best described as",
+   "options": [
+    "a centrally sponsored scheme under the National Health Mission giving cash for institutional delivery",
+    "a State Health Department scheme for sick infants",
+    "an insurance scheme for hospital care",
+    "a wage-loss scheme for working mothers"
+   ],
+   "answer": "a centrally sponsored scheme under the National Health Mission giving cash for institutional delivery",
+   "why": "Free care for sick infants up to one year belongs to JSSK, not JSY.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "2df9ae22ea",
+   "chapter": "01-covered-with-polity-and-schemes",
+   "kind": "original",
+   "stem": "Janani Shishu Suraksha Karyakram (2011) is different from JSY because it",
+   "options": [
+    "makes delivery and care of sick infants free, including drugs, tests, diet and transport",
+    "pays cash to the mother",
+    "covers only private hospitals",
+    "is only for the first child"
+   ],
+   "answer": "makes delivery and care of sick infants free, including drugs, tests, diet and transport",
+   "why": "Cash alone did not cover the costs families still paid.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "b0ee900cd6",
+   "chapter": "01-covered-with-polity-and-schemes",
+   "kind": "original",
+   "stem": "Consider the following statements about the Pradhan Mantri Surakshit Matritva Abhiyan.",
+   "statements": [
+    "It gives a free antenatal check-up on the 9th of every month.",
+    "Private doctors can volunteer at government facilities under it.",
+    "It guarantees six months of care after delivery."
+   ],
+   "tail": "How many of the above statements are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "answer": "Only two",
+   "why": "PMSMA is only about check-ups before birth, for women in their second and third trimesters.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "f4b6096162",
+   "chapter": "01-covered-with-polity-and-schemes",
+   "kind": "original",
+   "stem": "Under the Maternity Benefit (Amendment) Act, 2017, the maximum paid maternity leave for a woman with fewer than two children is",
+   "options": [
+    "26 weeks",
+    "12 weeks",
+    "6 months and 2 weeks",
+    "52 weeks"
+   ],
+   "answer": "26 weeks",
+   "why": "At most 8 of these weeks can be taken before delivery.",
+   "difficulty": "easy"
+  },
+  {
+   "id": "8d9fc9e014",
+   "chapter": "01-covered-with-polity-and-schemes",
+   "kind": "original",
+   "stem": "Under the Maternity Benefit (Amendment) Act, 2017, which of the following get 12 weeks of maternity leave?",
+   "statements": [
+    "A woman who already has two or more children",
+    "A woman adopting a child below three months of age",
+    "A commissioning mother"
+   ],
+   "tail": "Select the correct answer using the code given below.",
+   "options": [
+    "1, 2 and 3",
+    "1 only",
+    "2 and 3 only",
+    "1 and 2 only"
+   ],
+   "answer": "1, 2 and 3",
+   "why": "Only women with fewer than two children get the full 26 weeks.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "ed4dba906c",
+   "chapter": "01-covered-with-polity-and-schemes",
+   "kind": "original",
+   "stem": "Under the Maternity Benefit (Amendment) Act, 2017, a crèche is mandatory for establishments with at least",
+   "options": [
+    "50 employees",
+    "10 employees",
+    "100 employees",
+    "500 employees"
+   ],
+   "answer": "50 employees",
+   "why": "The mother may visit the crèche four times a day.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "3a4fba77a4",
+   "chapter": "01-covered-with-polity-and-schemes",
+   "kind": "original",
+   "stem": "The \"6x6x6\" strategy belongs to",
+   "options": [
+    "Anaemia Mukt Bharat",
+    "POSHAN Abhiyaan",
+    "Mission Indradhanush",
+    "Swachh Bharat Mission"
+   ],
+   "answer": "Anaemia Mukt Bharat",
+   "why": "Six target groups, six interventions and six institutional mechanisms.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "f3e3c23863",
+   "chapter": "01-covered-with-polity-and-schemes",
+   "kind": "original",
+   "stem": "Under Anaemia Mukt Bharat, the supplement given to prevent anaemia is",
+   "options": [
+    "iron and folic acid",
+    "calcium",
+    "vitamin D",
+    "iodine"
+   ],
+   "answer": "iron and folic acid",
+   "why": "The plan also includes deworming, delayed cord clamping and testing.",
+   "difficulty": "easy"
+  },
+  {
+   "id": "7ac56518ec",
+   "chapter": "01-covered-with-polity-and-schemes",
+   "kind": "original",
+   "stem": "Anaemia Mukt Bharat addresses non-nutritional causes of anaemia such as",
+   "options": [
+    "malaria, haemoglobinopathies and fluorosis",
+    "diabetes, cancer and asthma",
+    "tuberculosis only",
+    "road accidents"
+   ],
+   "answer": "malaria, haemoglobinopathies and fluorosis",
+   "why": "Haemoglobinopathies are inherited blood disorders such as sickle cell disease.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "d4a01770d8",
+   "chapter": "01-covered-with-polity-and-schemes",
+   "kind": "original",
+   "stem": "Total fertility rate is",
+   "options": [
+    "the average number of live births a woman would have by the end of her child-bearing years",
+    "births per 1,000 people in a year",
+    "the number of children per family today",
+    "births per 1,000 married women"
+   ],
+   "answer": "the average number of live births a woman would have by the end of her child-bearing years",
+   "why": "Births per 1,000 people is the crude birth rate.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "723afea34c",
+   "chapter": "01-covered-with-polity-and-schemes",
+   "kind": "original",
+   "stem": "The replacement level of fertility is a TFR of about",
+   "options": [
+    "2.1",
+    "1.5",
+    "3.0",
+    "2.5"
+   ],
+   "answer": "2.1",
+   "why": "India's TFR fell to 2.0 in NFHS-5 (2019-21).",
+   "difficulty": "easy"
+  },
+  {
+   "id": "eb1cb6dd7f",
+   "chapter": "01-covered-with-polity-and-schemes",
+   "kind": "original",
+   "stem": "India's population is expected to keep growing for some decades even though TFR is below replacement mainly because",
+   "options": [
+    "a large share of its people are young and entering child-bearing ages",
+    "death rates are rising",
+    "immigration is high",
+    "TFR is still above 3 in every State"
+   ],
+   "answer": "a large share of its people are young and entering child-bearing ages",
+   "why": "This is called population momentum.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "325469950f",
+   "chapter": "01-covered-with-polity-and-schemes",
+   "kind": "original",
+   "stem": "Infant mortality rate is the number of deaths of children under",
+   "options": [
+    "one year of age per 1,000 live births",
+    "one month per 100 live births",
+    "five years per 1,000 children",
+    "one year per 100 births"
+   ],
+   "answer": "one year of age per 1,000 live births",
+   "why": "Deaths within the first month alone give the neonatal mortality rate.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "40967478a9",
+   "chapter": "01-covered-with-polity-and-schemes",
+   "kind": "original",
+   "stem": "The law that banned manual scavenging and also hazardous cleaning of sewers and septic tanks without protective gear is",
+   "options": [
+    "the Prohibition of Employment as Manual Scavengers and their Rehabilitation Act, 2013",
+    "the Employment of Manual Scavengers and Construction of Dry Latrines Act, 1993",
+    "the Protection of Civil Rights Act, 1955",
+    "the SC/ST (Prevention of Atrocities) Act, 1989"
+   ],
+   "answer": "the Prohibition of Employment as Manual Scavengers and their Rehabilitation Act, 2013",
+   "why": "The 1993 Act dealt only with dry latrines.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "60683b03c0",
+   "chapter": "01-covered-with-polity-and-schemes",
+   "kind": "original",
+   "stem": "Rashtriya Garima Abhiyan is",
+   "options": [
+    "a civil society campaign to end manual scavenging and rehabilitate those who did it",
+    "a government pension scheme",
+    "a scheme for women's safety in cities",
+    "a tribal housing scheme"
+   ],
+   "answer": "a civil society campaign to end manual scavenging and rehabilitate those who did it",
+   "why": "It is led by the organisation Jan Sahas, not by the government.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "9d35eb550b",
+   "chapter": "01-covered-with-polity-and-schemes",
+   "kind": "original",
+   "stem": "The NAMASTE scheme of 2023 aims at",
+   "options": [
+    "zero deaths of workers cleaning sewers and septic tanks",
+    "free LPG for poor women",
+    "skill training for weavers",
+    "housing for street vendors"
+   ],
+   "answer": "zero deaths of workers cleaning sewers and septic tanks",
+   "why": "It pushes machines, safety gear and training for sanitation workers.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "4ed5f67209",
+   "chapter": "01-covered-with-polity-and-schemes",
+   "kind": "original",
+   "stem": "Institutional deliveries in India, according to NFHS-5, rose to about",
+   "options": [
+    "89%",
+    "59%",
+    "40%",
+    "99%"
+   ],
+   "answer": "89%",
+   "why": "They were under 40% in the early 2000s.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "f9862d4785",
+   "chapter": "01-covered-with-polity-and-schemes",
+   "kind": "original",
+   "stem": "Which scheme pays Rs 6,000 for a second child only if the child is a girl?",
+   "options": [
+    "PM Matru Vandana Yojana",
+    "Janani Suraksha Yojana",
+    "Sukanya Samriddhi Yojana",
+    "JSSK"
+   ],
+   "answer": "PM Matru Vandana Yojana",
+   "why": "It pays Rs 5,000 for the first child.",
+   "difficulty": "medium"
+  }
+ ]
+}

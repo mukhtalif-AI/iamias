@@ -1,0 +1,453 @@
+{
+  "modern-history": {
+    "name": "Modern India",
+    "span": [
+      1600,
+      1980
+    ],
+    "ages": [
+      {
+        "id": "traders",
+        "name": "Traders arrive",
+        "from": 1600,
+        "to": 1757,
+        "line": "European companies come to trade while the Mughal empire weakens after Aurangzeb (1707)."
+      },
+      {
+        "id": "company",
+        "name": "The Company conquers",
+        "from": 1757,
+        "to": 1857,
+        "line": "From Plassey to the Revolt: the East India Company turns from trader into ruler, war by war and annexation by annexation."
+      },
+      {
+        "id": "crown",
+        "name": "Crown rule, new ideas",
+        "from": 1857,
+        "to": 1885,
+        "line": "The Crown takes over after 1857; reformers, newspapers and new schools create an educated class that starts asking questions."
+      },
+      {
+        "id": "moderates",
+        "name": "Moderates",
+        "from": 1885,
+        "to": 1905,
+        "line": "The Congress is born and petitions politely; the drain theory explains why India is poor."
+      },
+      {
+        "id": "extremists",
+        "name": "Extremists and Swadeshi",
+        "from": 1905,
+        "to": 1917,
+        "line": "The partition of Bengal turns petitions into boycott, swadeshi, Home Rule and revolutionary bombs."
+      },
+      {
+        "id": "gandhi",
+        "name": "Gandhi's mass movements",
+        "from": 1917,
+        "to": 1934,
+        "line": "Satyagraha brings peasants, workers and women in: struggle, truce, struggle again."
+      },
+      {
+        "id": "freedom",
+        "name": "Road to freedom",
+        "from": 1934,
+        "to": 1947,
+        "line": "Provincial autonomy, war, Quit India, the INA and negotiations end in freedom and Partition."
+      },
+      {
+        "id": "nation",
+        "name": "Building the nation",
+        "from": 1947,
+        "to": 1980,
+        "line": "Integration of states, the Constitution, planning, linguistic states, wars and the Emergency."
+      }
+    ],
+    "tracks": [
+      {
+        "id": "rule",
+        "name": "Who rules, and the laws they make"
+      },
+      {
+        "id": "movement",
+        "name": "National movement"
+      },
+      {
+        "id": "resist",
+        "name": "Revolts, peasants, revolutionaries"
+      },
+      {
+        "id": "society",
+        "name": "Society, economy, ideas"
+      }
+    ],
+    "chapters": {
+      "01-advent-of-europeans": {
+        "track": "rule",
+        "from": 1498,
+        "to": 1765
+      },
+      "02-british-expansion": {
+        "track": "rule",
+        "from": 1757,
+        "to": 1856
+      },
+      "08-constitutional-acts-1773-1947": {
+        "track": "rule",
+        "from": 1773,
+        "to": 1947
+      },
+      "03-revolt-of-1857": {
+        "track": "resist",
+        "from": 1763,
+        "to": 1858
+      },
+      "10-peasant-tribal-labour-movements": {
+        "track": "resist",
+        "from": 1855,
+        "to": 1946
+      },
+      "12-revolutionary-nationalism-bose-ina": {
+        "track": "resist",
+        "from": 1897,
+        "to": 1946
+      },
+      "04-socio-religious-reforms": {
+        "track": "society",
+        "from": 1815,
+        "to": 1920
+      },
+      "11-colonial-economy-education-press": {
+        "track": "society",
+        "from": 1765,
+        "to": 1947
+      },
+      "05-rise-of-nationalism-inc": {
+        "track": "movement",
+        "from": 1858,
+        "to": 1905
+      },
+      "06-extremist-phase-swadeshi": {
+        "track": "movement",
+        "from": 1905,
+        "to": 1918
+      },
+      "07-gandhian-era-1917-1934": {
+        "track": "movement",
+        "from": 1915,
+        "to": 1934
+      },
+      "09-road-to-independence-1935-1947": {
+        "track": "movement",
+        "from": 1935,
+        "to": 1947
+      },
+      "13-post-independence-consolidation": {
+        "track": "movement",
+        "from": 1947,
+        "to": 1977
+      }
+    }
+  },
+  "ancient-history": {
+    "name": "Ancient India",
+    "span": [
+      -3300,
+      1250
+    ],
+    "ages": [
+      {
+        "id": "harappa",
+        "name": "Harappan cities",
+        "from": -3300,
+        "to": -1500,
+        "line": "Planned brick cities on the Indus and Ghaggar trade with Mesopotamia, then fade as rivers shift and trade dries up."
+      },
+      {
+        "id": "vedic",
+        "name": "Vedic age",
+        "from": -1500,
+        "to": -600,
+        "line": "Cattle-herding Aryans in Punjab move east to the Ganga; iron, farming and kingdoms grow, and the varna order hardens."
+      },
+      {
+        "id": "janapada",
+        "name": "Mahajanapadas, Buddha, Mahavira",
+        "from": -600,
+        "to": -322,
+        "line": "Sixteen states fight it out; Magadha wins, while new faiths question Vedic ritual."
+      },
+      {
+        "id": "maurya",
+        "name": "Mauryan empire",
+        "from": -322,
+        "to": -185,
+        "line": "Chandragupta builds the first all-India empire; Ashoka turns to dhamma after Kalinga."
+      },
+      {
+        "id": "postmaurya",
+        "name": "Traders and invaders",
+        "from": -185,
+        "to": 320,
+        "line": "Shungas, Indo-Greeks, Kushans and Satavahanas share India; Sangam kingdoms trade with Rome in the south."
+      },
+      {
+        "id": "gupta",
+        "name": "Gupta classical age",
+        "from": 320,
+        "to": 550,
+        "line": "Guptas bring peace and a golden age of Sanskrit, science and temples, until the Huns strike."
+      },
+      {
+        "id": "regional",
+        "name": "Regional kingdoms",
+        "from": 550,
+        "to": 1250,
+        "line": "Harsha in the north; Pallavas, Chalukyas, Rashtrakutas and then the Cholas in the south and Deccan."
+      }
+    ],
+    "tracks": [
+      {
+        "id": "north",
+        "name": "Kingdoms of the north"
+      },
+      {
+        "id": "south",
+        "name": "South India and the Deccan"
+      },
+      {
+        "id": "faith",
+        "name": "Religions and ideas"
+      },
+      {
+        "id": "society",
+        "name": "Cities, society, sources"
+      }
+    ],
+    "chapters": {
+      "00-sources-and-prehistory": {
+        "track": "society",
+        "from": -3300,
+        "to": -1500
+      },
+      "01-harappan": {
+        "track": "society",
+        "from": -3300,
+        "to": -1300
+      },
+      "02-vedic": {
+        "track": "north",
+        "from": -1500,
+        "to": -322
+      },
+      "03-buddhism-jainism": {
+        "track": "faith",
+        "from": -563,
+        "to": 100
+      },
+      "04-mauryas": {
+        "track": "north",
+        "from": -544,
+        "to": -185
+      },
+      "05-post-mauryan-guptas": {
+        "track": "north",
+        "from": -185,
+        "to": 550
+      },
+      "06-sangam-south-india": {
+        "track": "south",
+        "from": -300,
+        "to": 300
+      },
+      "07-post-gupta-kingdoms": {
+        "track": "south",
+        "from": 550,
+        "to": 1250
+      }
+    }
+  },
+  "medieval-history": {
+    "name": "Medieval India",
+    "span": [
+      700,
+      1820
+    ],
+    "ages": [
+      {
+        "id": "knock",
+        "name": "Rajputs and raiders",
+        "from": 700,
+        "to": 1206,
+        "line": "Rajput kingdoms fight each other while Arabs, Ghaznavids and Ghurids raid from the north-west."
+      },
+      {
+        "id": "sultanate",
+        "name": "Delhi Sultanate",
+        "from": 1206,
+        "to": 1526,
+        "line": "Five Turkish and Afghan dynasties rule from Delhi; Vijayanagara and the Bahmanis rise in the south."
+      },
+      {
+        "id": "mughalrise",
+        "name": "Mughals build an empire",
+        "from": 1526,
+        "to": 1605,
+        "line": "Babur wins at Panipat; Akbar builds the empire with mansabdari, zabt and alliances."
+      },
+      {
+        "id": "mughalpeak",
+        "name": "Mughal peak and strain",
+        "from": 1605,
+        "to": 1707,
+        "line": "Jahangir, Shah Jahan and Aurangzeb: the richest court on earth, endless Deccan wars, rising Marathas."
+      },
+      {
+        "id": "successors",
+        "name": "Successor states",
+        "from": 1707,
+        "to": 1820,
+        "line": "The empire breaks into Bengal, Awadh, Hyderabad, the Marathas and the Sikhs; the British pick them off."
+      }
+    ],
+    "tracks": [
+      {
+        "id": "delhi",
+        "name": "Rulers in Delhi"
+      },
+      {
+        "id": "regional",
+        "name": "Regional powers"
+      },
+      {
+        "id": "faith",
+        "name": "Bhakti and Sufi"
+      }
+    ],
+    "chapters": {
+      "01-delhi-sultanate": {
+        "track": "delhi",
+        "from": 1206,
+        "to": 1526
+      },
+      "02-mughals": {
+        "track": "delhi",
+        "from": 1526,
+        "to": 1707
+      },
+      "03-bhakti-sufi": {
+        "track": "faith",
+        "from": 800,
+        "to": 1700
+      },
+      "04-vijayanagara-regional-kingdoms": {
+        "track": "regional",
+        "from": 1336,
+        "to": 1687
+      },
+      "05-marathas-successor-states": {
+        "track": "regional",
+        "from": 1630,
+        "to": 1818
+      }
+    }
+  },
+  "art-culture": {
+    "name": "Art and culture through time",
+    "span": [
+      -2600,
+      1950
+    ],
+    "ages": [
+      {
+        "id": "harappa",
+        "name": "Harappan",
+        "from": -2600,
+        "to": -1500,
+        "line": "Seals, the bronze dancing girl, the bearded priest: art of the first cities."
+      },
+      {
+        "id": "early",
+        "name": "Vedic and early",
+        "from": -1500,
+        "to": -322,
+        "line": "Little survives in stone; chanting, music and ideas carry the culture."
+      },
+      {
+        "id": "maurya",
+        "name": "Mauryan and after",
+        "from": -322,
+        "to": 320,
+        "line": "Ashoka's polished pillars, stupas at Sanchi and Bharhut, Gandhara and Mathura Buddhas."
+      },
+      {
+        "id": "gupta",
+        "name": "Gupta and caves",
+        "from": 320,
+        "to": 600,
+        "line": "The first stone temples, Ajanta paintings and the classical Buddha image."
+      },
+      {
+        "id": "temple",
+        "name": "Age of temples",
+        "from": 600,
+        "to": 1200,
+        "line": "Nagara, Dravida and Vesara temples spread with regional kingdoms: Pallava, Chalukya, Chola, Chandela."
+      },
+      {
+        "id": "islamic",
+        "name": "Sultanate and Mughal",
+        "from": 1200,
+        "to": 1750,
+        "line": "Arches, domes and minarets; Mughal miniatures and gardens; Rajput and Pahari painting."
+      },
+      {
+        "id": "modern",
+        "name": "Colonial and modern",
+        "from": 1750,
+        "to": 1950,
+        "line": "Company painting, Indo-Saracenic buildings, the Bengal School and a national revival."
+      }
+    ],
+    "tracks": [
+      {
+        "id": "build",
+        "name": "Architecture"
+      },
+      {
+        "id": "visual",
+        "name": "Sculpture and painting"
+      },
+      {
+        "id": "perform",
+        "name": "Music and dance"
+      }
+    ],
+    "chapters": {
+      "01-temple-architecture": {
+        "track": "build",
+        "from": 320,
+        "to": 1300
+      },
+      "02-buddhist-art-stupas-caves": {
+        "track": "visual",
+        "from": -250,
+        "to": 700
+      },
+      "03-paintings": {
+        "track": "visual"
+      },
+      "04-dance-music": {
+        "track": "perform"
+      },
+      "05-unesco-sites-festivals": {
+        "track": "build"
+      },
+      "06-indo-islamic-architecture": {
+        "track": "build",
+        "from": 1193,
+        "to": 1750
+      }
+    }
+  }
+}

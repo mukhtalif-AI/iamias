@@ -1,0 +1,3689 @@
+{
+ "subject": "csat",
+ "version": 1,
+ "questions": [
+  {
+   "id": "pyq-2010-aecd86",
+   "chapter": "03-basic-numeracy",
+   "kind": "pyq",
+   "upsc": "2010",
+   "stem": "In a tournament 14 teams play league matches. If each team plays against every other team once only then how many matches are played?",
+   "options": [
+    "105",
+    "91",
+    "85",
+    "78"
+   ],
+   "answer": "91",
+   "why": "Each pair of teams meets once: 14 x 13 / 2 = 91."
+  },
+  {
+   "id": "pyq-2010-4cd207",
+   "chapter": "03-basic-numeracy",
+   "kind": "pyq",
+   "upsc": "2010",
+   "stem": "A question paper had ten questions. Each question could only be answered as True (T) or False (F). Each candidate answered all the questions. Yet, no two candidates wrote the answers in an identical sequence. How many different sequences of answers are possible?",
+   "options": [
+    "20",
+    "40",
+    "512",
+    "1024"
+   ],
+   "answer": "1024",
+   "why": "Each of 10 answers has two choices: 2 to the power 10 = 1024."
+  },
+  {
+   "id": "pyq-2010-6ec29d",
+   "chapter": "02-logical-reasoning",
+   "kind": "pyq",
+   "upsc": "2010",
+   "stem": "Six books A, B, C, D, E and F are placed side by side. B, C and E have blue cover and the other books have red cover. Only D and F are new books and the rest are old. A, C and D are law reports and others are Gazetters. What book is a new law report with a red colour?",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "D",
+   "why": "New books are D and F, red covers are A, D and F, law reports are A, C and D; only D meets all three."
+  },
+  {
+   "id": "pyq-2010-ae513e",
+   "chapter": "03-basic-numeracy",
+   "kind": "pyq",
+   "upsc": "2010",
+   "stem": "Running at a speed of 60 km per hour, a train passed through a 1.5 km long tunnel in two minutes. What is the length of the train?",
+   "options": [
+    "250 m",
+    "500 m",
+    "1000 m",
+    "1500 m"
+   ],
+   "answer": "500 m",
+   "why": "In 2 minutes at 60 km/h the train covers 2 km; less the 1.5 km tunnel, it is 500 m long."
+  },
+  {
+   "id": "pyq-2010-bf0ce1",
+   "chapter": "03-basic-numeracy",
+   "kind": "pyq",
+   "upsc": "2010",
+   "stem": "A person X has four notes of Rupee 1, 2, 5 and 10 denomination. The number of different sums of money she can form from them is",
+   "options": [
+    "16",
+    "15",
+    "12",
+    "8"
+   ],
+   "answer": "15",
+   "why": "Each note is either used or not, 2 x 2 x 2 x 2 = 16, minus the empty choice."
+  },
+  {
+   "id": "pyq-2010-83a4a5",
+   "chapter": "03-basic-numeracy",
+   "kind": "pyq",
+   "upsc": "2010",
+   "stem": "Two numbers X and Y are respectively 20% and 28% less than a third number Z. By what percentage is the number Y less than the number X?",
+   "options": [
+    "8%",
+    "9%",
+    "10%",
+    "12%"
+   ],
+   "answer": "10%",
+   "why": "X = 0.80Z and Y = 0.72Z; Y is 0.08Z less, which is 10% of X."
+  },
+  {
+   "id": "pyq-2010-25ee9b",
+   "chapter": "03-basic-numeracy",
+   "kind": "pyq",
+   "upsc": "2010",
+   "stem": "A person travelled a distance of 50 km in 8 hours. He covered a part of the distance on foot at the rate of 4 km per hour and a part on a bicycle at the rate of 10 km per hour. How much distance did he travel on foot ?",
+   "options": [
+    "10 km",
+    "20 km",
+    "30 km",
+    "40 km"
+   ],
+   "answer": "20 km",
+   "why": "x/4 + (50 - x)/10 = 8 gives x = 20 km on foot."
+  },
+  {
+   "id": "pyq-2010-c6c5bf",
+   "chapter": "03-basic-numeracy",
+   "kind": "pyq",
+   "upsc": "2010",
+   "stem": "How many numbers from 0 to 999 are NOT divisible by either 5 or 7?",
+   "options": [
+    "313",
+    "341",
+    "686",
+    "786"
+   ],
+   "answer": "686",
+   "why": "Of 1,000 numbers, 200 are multiples of 5, 143 of 7 and 29 of 35; 1,000 - 314 = 686."
+  },
+  {
+   "id": "pyq-2010-0e5219",
+   "chapter": "02-logical-reasoning",
+   "kind": "pyq",
+   "upsc": "2010",
+   "stem": "In a group of five persons A, B, C, D and E, there is a professor, a doctor and a lawyer. A and D are unmarried ladies, and do not work. Of the married couple in the group, E is the husband. B is the brother of A and is neither a doctor nor a lawyer. Who is the professor?",
+   "options": [
+    "B",
+    "C",
+    "A",
+    "Cannot be determined with the available data"
+   ],
+   "answer": "B",
+   "why": "A and D do not work and E's wife must be C, so the three jobs go to B, C and E; B is neither doctor nor lawyer, so B is the professor."
+  },
+  {
+   "id": "pyq-2010-02b28c",
+   "chapter": "02-logical-reasoning",
+   "kind": "pyq",
+   "upsc": "2010",
+   "stem": "Half of the villagers of a certain village have their own houses. One-fifth of the villagers cultivate paddy. One-third of the villagers are literate. Four-fifth of the villagers are below twenty-five. Then, which one of the following is certainly true?",
+   "options": [
+    "All the villagers who have their own houses are literate",
+    "Some villagers under twenty-five are literate",
+    "A quarter of the villagers who have their own houses cultivate paddy",
+    "Half of the villagers who cultivate paddy are literate"
+   ],
+   "answer": "Some villagers under twenty-five are literate",
+   "why": "A third are literate and four-fifths are under 25; these add to more than the whole, so at least some under-25s must be literate."
+  },
+  {
+   "id": "pyq-2010-c3be17",
+   "chapter": "03-basic-numeracy",
+   "kind": "pyq",
+   "upsc": "2010",
+   "stem": "Each person's performance compared with all other persons is to be done to rank them subjectively. How many comparisons are needed in total, if there are 11 persons?",
+   "options": [
+    "66",
+    "55",
+    "54",
+    "45"
+   ],
+   "answer": "55",
+   "why": "Every pair is compared once: 11 x 10 / 2 = 55."
+  },
+  {
+   "id": "pyq-2010-fdb5f9",
+   "chapter": "03-basic-numeracy",
+   "kind": "pyq",
+   "upsc": "2010",
+   "stem": "Three men start together to travel the same way around a circular track of 11 km. Their speeds are 4, 5.5 and 8 kmph respectively. When will they meet at the starting point for the first time?",
+   "options": [
+    "After 11 hours",
+    "After 21 hours",
+    "After 22 hours",
+    "After 33 hours"
+   ],
+   "answer": "After 22 hours",
+   "why": "Their lap times are 2.75, 2 and 1.375 hours; the first common multiple is 22 hours."
+  },
+  {
+   "id": "pyq-2010-222e5e",
+   "chapter": "02-logical-reasoning",
+   "kind": "pyq",
+   "upsc": "2010",
+   "stem": "P, Q, R and S are four men. P is the oldest but not the poorest. R is the richest but not the oldest. Q is older than S but not than P or R. P is richer than Q but not than S. The four men can be ordered (descending) in respect of age and richness, respectively, as",
+   "options": [
+    "PQRS, RSPQ",
+    "PRQS, RSPQ",
+    "PRQS, RSQP",
+    "PRSQ, RSPQ"
+   ],
+   "answer": "PRQS, RSPQ",
+   "why": "By age P > R > Q > S; by wealth R > S > P > Q."
+  },
+  {
+   "id": "pyq-2010-899c39",
+   "chapter": "03-basic-numeracy",
+   "kind": "pyq",
+   "upsc": "2010",
+   "stem": "A man fills a basket with eggs in such a way that the number of eggs added on each successive day is the same as the number already present in the basket. This way the basket gets completely filled in 24 days. After how many days was the basket 1⁄4th full?",
+   "options": [
+    "6",
+    "12",
+    "17",
+    "22"
+   ],
+   "answer": "22",
+   "why": "The basket doubles each day, so it was half full on day 23 and a quarter full on day 22."
+  },
+  {
+   "id": "pyq-2010-8e1d0f",
+   "chapter": "03-basic-numeracy",
+   "kind": "pyq",
+   "upsc": "2010",
+   "stem": "The difference between the simple interest received from two banks on Rs. 500 for two years is Rs. 2·50. What is the difference between their rates?",
+   "options": [
+    "0·25%",
+    "0·5%",
+    "1%",
+    "2·5%"
+   ],
+   "answer": "0·25%",
+   "why": "500 x 2 x r / 100 = 2.50 gives r = 0.25%."
+  },
+  {
+   "id": "pyq-2010-3fc9b3",
+   "chapter": "03-basic-numeracy",
+   "kind": "pyq",
+   "upsc": "2010",
+   "stem": "When ten persons shake hands with one another, in how many ways is it possible?",
+   "options": [
+    "20",
+    "25",
+    "40",
+    "45"
+   ],
+   "answer": "45",
+   "why": "Each handshake is a pair: 10 x 9 / 2 = 45."
+  },
+  {
+   "id": "pyq-2010-04fbdc",
+   "chapter": "03-basic-numeracy",
+   "kind": "pyq",
+   "upsc": "2010",
+   "stem": "A candidate attempted 12 questions and secured full marks in all of them. If he obtained 60% marks in the test and all questions carried equal marks, then what is the total number of questions in the test?",
+   "options": [
+    "36",
+    "30",
+    "25",
+    "20"
+   ],
+   "answer": "20",
+   "why": "12 questions are 60% of the paper, so the paper has 20."
+  },
+  {
+   "id": "pyq-2010-c97bba",
+   "chapter": "03-basic-numeracy",
+   "kind": "pyq",
+   "upsc": "2010",
+   "stem": "In how many ways can four children be made to stand in a line such that two of them, A and B, are always together?",
+   "options": [
+    "6",
+    "12",
+    "18",
+    "24"
+   ],
+   "answer": "12",
+   "why": "Treat A and B as one unit: 3! arrangements x 2 orders inside = 12."
+  },
+  {
+   "id": "pyq-2010-000b8f",
+   "chapter": "02-logical-reasoning",
+   "kind": "pyq",
+   "upsc": "2010",
+   "stem": "In a meeting, the map of a village was placed in such a manner that south-east becomes north, north-east becomes west and so on. What will south become?",
+   "options": [
+    "North",
+    "North-east",
+    "North-west",
+    "West"
+   ],
+   "answer": "North-east",
+   "why": "South-east becoming north is a turn of 135 degrees anticlockwise; south turned the same way becomes north-east."
+  },
+  {
+   "id": "pyq-2010-d748b4",
+   "chapter": "02-logical-reasoning",
+   "kind": "pyq",
+   "upsc": "2010",
+   "stem": "Examine the following statements :",
+   "statements": [
+    "All colours are pleasant.",
+    "Some colours are pleasant.",
+    "No colour is pleasant.",
+    "Some colours are not pleasant. Given that the statement 4 is true, what can be definitely concluded ?"
+   ],
+   "options": [
+    "1 and 2 are true",
+    "1 is false",
+    "2 is false",
+    "3 is true"
+   ],
+   "answer": "1 is false",
+   "why": "If some colours are not pleasant, \"all colours are pleasant\" must be false."
+  },
+  {
+   "id": "pyq-2009-e6dc1d",
+   "chapter": "02-logical-reasoning",
+   "kind": "pyq",
+   "upsc": "2009",
+   "stem": "A person travels 12 km due North, then 15 km due East, after that 15 km due West and then 18 km due South. How far is he from the starting point ?",
+   "options": [
+    "6 km",
+    "12 km",
+    "33 km",
+    "60 km"
+   ],
+   "answer": "6 km",
+   "why": "The east and west legs cancel; 12 km north and 18 km south leave him 6 km south."
+  },
+  {
+   "id": "pyq-2009-1c886d",
+   "chapter": "02-logical-reasoning",
+   "kind": "pyq",
+   "upsc": "2009",
+   "stem": "Six persons A, B, C, D, E and F are standing in a row. C and D are standing close to each other alongside E. B is standing beside A only. A is fourth from F. Who are standing on the extremes ?",
+   "options": [
+    "A and F",
+    "B and D",
+    "B and F",
+    "None of the above"
+   ],
+   "answer": "B and F",
+   "why": "B must sit at an end beside A; with A fourth from F and C, D, E together, F takes the other end."
+  },
+  {
+   "id": "pyq-2009-d648f7",
+   "chapter": "03-basic-numeracy",
+   "kind": "pyq",
+   "upsc": "2009",
+   "stem": "How many numbers lie between 300 and 500 in which 4 comes only one time?",
+   "options": [
+    "99",
+    "100",
+    "110",
+    "120"
+   ],
+   "answer": "99",
+   "why": "Between 300 and 399 there are 18 numbers with one 4; from 400 to 499 there are 9 x 9 = 81 with no other 4; total 99."
+  },
+  {
+   "id": "pyq-2009-021905",
+   "chapter": "02-logical-reasoning",
+   "kind": "pyq",
+   "upsc": "2009",
+   "stem": "How many letters of the English alphabet (capitals) appear same when looked at in a mirror?",
+   "options": [
+    "9",
+    "10",
+    "11",
+    "12"
+   ],
+   "answer": "11",
+   "why": "A, H, I, M, O, T, U, V, W, X and Y look the same in a mirror: 11 letters."
+  },
+  {
+   "id": "pyq-2009-2ce207",
+   "chapter": "03-basic-numeracy",
+   "kind": "pyq",
+   "upsc": "2009",
+   "stem": "How many three-digit numbers can be generated from 1, 2, 3, 4, 5, 6, 7, 8, 9 such that the digits are in ascending order?",
+   "options": [
+    "80",
+    "81",
+    "83",
+    "84"
+   ],
+   "answer": "84",
+   "why": "Any 3 distinct digits can be written in ascending order in one way: 9C3 = 84."
+  },
+  {
+   "id": "pyq-2009-13e11e",
+   "chapter": "03-basic-numeracy",
+   "kind": "pyq",
+   "upsc": "2009",
+   "stem": "There are four persons A, B, C, D; and A has some coins. A gave half of the coins to B and 4 more besides. B gave half of the coins to C and 4 more besides. C gave half of the coins to D and 4 more besides. Both B and D end up with same number of coins. How many coins did A have originally?",
+   "options": [
+    "96",
+    "84",
+    "72",
+    "64"
+   ],
+   "answer": "72",
+   "why": "Working the gifts through, B ends with x/4 - 2 and D with x/8 + 7; equal when x = 72."
+  },
+  {
+   "id": "pyq-2009-56c2e1",
+   "chapter": "03-basic-numeracy",
+   "kind": "pyq",
+   "upsc": "2009",
+   "stem": "While adding the first few continuous natural numbers, a candidate missed one of the numbers and wrote the answer as 177. What was the number missed?",
+   "options": [
+    "11",
+    "12",
+    "13",
+    "14"
+   ],
+   "answer": "13",
+   "why": "1 to 19 adds to 190; 190 - 177 = 13 was missed."
+  },
+  {
+   "id": "pyq-2009-4f624d",
+   "chapter": "03-basic-numeracy",
+   "kind": "pyq",
+   "upsc": "2009",
+   "stem": "Four metal rods of lengths 78 cm, 104 cm, 117 cm and 169 cm are to be cut into parts of equal length. Each part must be as long as possible. What is the maximum number of pieces that can be cut?",
+   "options": [
+    "27",
+    "36",
+    "43",
+    "480"
+   ],
+   "answer": "36",
+   "why": "The longest common piece is 13 cm (their HCF), giving 6 + 8 + 9 + 13 = 36 pieces."
+  },
+  {
+   "id": "pyq-2009-add084",
+   "chapter": "03-basic-numeracy",
+   "kind": "pyq",
+   "upsc": "2009",
+   "stem": "In an examination, there are three subjects A, B and C. A student has to pass in each subject. 20% students failed in A, 22% students failed in B and 16% failed in C. The total number of students passing the whole examination lies between",
+   "options": [
+    "42% and 84%",
+    "42% and 78%",
+    "58% and 78%",
+    "58% and 84%"
+   ],
+   "answer": "42% and 78%",
+   "why": "At best all failures overlap, leaving 78% passing; at worst none overlap, leaving 100 - 58 = 42%."
+  },
+  {
+   "id": "pyq-2009-3ce7e4",
+   "chapter": "03-basic-numeracy",
+   "kind": "pyq",
+   "upsc": "2009",
+   "stem": "There are 240 balls and n number of boxes B1, B2, B3, … , Bn. The balls are to be placed in the boxes such that B1 should contain 4 balls more than B2, B2 should contain 4 balls more than B3, and so on. Which one of the following cannot be the possible value of n?",
+   "options": [
+    "4",
+    "5",
+    "6",
+    "7"
+   ],
+   "answer": "7",
+   "why": "n boxes in steps of 4 hold n x B_last + 2n(n - 1) balls; for n = 7 this gives 7 x B_last = 156, not a whole number."
+  },
+  {
+   "id": "pyq-2009-eea994",
+   "chapter": "02-logical-reasoning",
+   "kind": "pyq",
+   "upsc": "2009",
+   "stem": "There are three cans A, B and C. The capacities of A, B and C are 6 litres, 10 litres and 16 litres respectively. The can C contains 16 litres of milk. The milk has to be divided in them using these three cans only. Consider the following statements :",
+   "statements": [
+    "It is possible to have 6 litres of milk each in can A and can B.",
+    "It is possible to have 8 litres of milk each in can B and can C."
+   ],
+   "tail": "Which of the statements given above is/are correct ?",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "Both 1 and 2",
+   "why": "Both splits can be reached by pouring: for example C to A, A to B, C to A gives 6, 6 and 4."
+  },
+  {
+   "id": "pyq-2008-5b8851",
+   "chapter": "02-logical-reasoning",
+   "kind": "pyq",
+   "upsc": "2008",
+   "stem": "In the series AABABCABCDABCDE... which letter occupies the 100th position?",
+   "options": [
+    "H",
+    "I",
+    "J",
+    "K"
+   ],
+   "answer": "I",
+   "why": "Blocks of 1, 2, 3 ... letters fill 91 places by the 13th block; the 100th place is the 9th letter of the next block, I."
+  },
+  {
+   "id": "pyq-2008-e48f15",
+   "chapter": "03-basic-numeracy",
+   "kind": "pyq",
+   "upsc": "2008",
+   "stem": "What is the number of terms in the series 117, 120, 123, 126, ..., 333?",
+   "options": [
+    "72",
+    "73",
+    "76",
+    "79"
+   ],
+   "answer": "73",
+   "why": "(333 - 117)/3 + 1 = 73 terms."
+  },
+  {
+   "id": "pyq-2008-9ffb8b",
+   "chapter": "03-basic-numeracy",
+   "kind": "pyq",
+   "upsc": "2008",
+   "stem": "In how many different ways can four books A, B, C and D be arranged one above another in a vertical order such that the books A and B are never in continuous position?",
+   "options": [
+    "9",
+    "12",
+    "14",
+    "18"
+   ],
+   "answer": "12",
+   "why": "Of 24 orders, 12 have A and B side by side; the other 12 keep them apart."
+  },
+  {
+   "id": "pyq-2008-4cb2fb",
+   "chapter": "03-basic-numeracy",
+   "kind": "pyq",
+   "upsc": "2008",
+   "stem": "Carpenter A can make a chair in 6 hours, carpenter B in 7 hours and carpenter C in 8 hours. If each carpenter works for 8 hours per day, how many chairs will be made in 21 days?",
+   "options": [
+    "61",
+    "67",
+    "73",
+    "79"
+   ],
+   "answer": "73",
+   "why": "In 168 working hours A makes 28 chairs, B 24 and C 21: 73."
+  },
+  {
+   "id": "pyq-2008-1ee8ec",
+   "chapter": "03-basic-numeracy",
+   "kind": "pyq",
+   "upsc": "2008",
+   "stem": "A person purchases 100 pens at a discount of 10%. The net amount of money spent by the person to purchase the pens is Rs 600. The selling expenses incurred by the person are 15% on the net cost price. What should be the selling price for 100 pens in order to earn a profit of 25%?",
+   "options": [
+    "Rs 802·50",
+    "Rs 811·25",
+    "Rs 862·50",
+    "Rs 875"
+   ],
+   "answer": "Rs 862·50",
+   "why": "Cost with 15% selling expense is Rs 690; a 25% profit on that is Rs 862.50."
+  },
+  {
+   "id": "pyq-2008-1a0630",
+   "chapter": "03-basic-numeracy",
+   "kind": "pyq",
+   "upsc": "2008",
+   "stem": "A schoolteacher has to select the maximum possible number of different groups of 3 students out of a total of 6 students. In how many groups any particular student will be included?",
+   "options": [
+    "6",
+    "8",
+    "10",
+    "12"
+   ],
+   "answer": "10",
+   "why": "Fix the student and choose 2 of the other 5: 5C2 = 10."
+  },
+  {
+   "id": "pyq-2008-529509",
+   "chapter": "03-basic-numeracy",
+   "kind": "pyq",
+   "upsc": "2008",
+   "stem": "In an examination, 70% of the students passed in the Paper I, and 60% of the students passed in the Paper II. 15% of the students failed in both the papers while 270 students passed in both the papers. What is the total number of students?",
+   "options": [
+    "600",
+    "580",
+    "560",
+    "540"
+   ],
+   "answer": "600",
+   "why": "Passing both = 70 + 60 - 85 = 45%; 270 is 45% of 600."
+  },
+  {
+   "id": "pyq-2008-0d69b8",
+   "chapter": "03-basic-numeracy",
+   "kind": "pyq",
+   "upsc": "2008",
+   "stem": "March 1, 2008 was Saturday. Which day was it on March 1, 2002?",
+   "options": [
+    "Thursday",
+    "Friday",
+    "Saturday",
+    "Sunday"
+   ],
+   "answer": "Friday",
+   "why": "Six years with two leap days (2004, 2008) shift the day by 8, i.e. by 1; one day before Saturday is Friday."
+  },
+  {
+   "id": "pyq-2008-71c431",
+   "chapter": "03-basic-numeracy",
+   "kind": "pyq",
+   "upsc": "2008",
+   "stem": "Which one of the following is the correct sequence in respect of the Roman numerals—C, D, L and M?",
+   "options": [
+    "C > D > L > M",
+    "M > L > D > C",
+    "M > D > C > L",
+    "L > C > D > M"
+   ],
+   "answer": "M > D > C > L",
+   "why": "M = 1000, D = 500, C = 100, L = 50."
+  },
+  {
+   "id": "pyq-2008-f3312f",
+   "chapter": "03-basic-numeracy",
+   "kind": "pyq",
+   "upsc": "2008",
+   "stem": "There are 6 different letters and 6 correspondingly addressed envelopes. If the letters are randomly put in the envelopes, what is the probability that exactly 5 letters go into the correctly addressed envelopes?",
+   "options": [
+    "Zero",
+    "1/6",
+    "1/2",
+    "5/6"
+   ],
+   "answer": "Zero",
+   "why": "If five letters are right, the sixth must be right too, so exactly five correct is impossible."
+  },
+  {
+   "id": "pyq-2007-8ce791",
+   "chapter": "03-basic-numeracy",
+   "kind": "pyq",
+   "upsc": "2007",
+   "stem": "In the figure shown above, what is the maximum number of different ways in which 8 identical balls can be placed in small triangles 1, 2, 3 and 4 such that each triangle contains at least one ball?",
+   "options": [
+    "32",
+    "35",
+    "44",
+    "56"
+   ],
+   "answer": "35",
+   "why": "Give each triangle one ball, then share the other 4 freely: 7C3 = 35 ways."
+  },
+  {
+   "id": "pyq-2007-68ec0e",
+   "chapter": "03-basic-numeracy",
+   "kind": "pyq",
+   "upsc": "2007",
+   "stem": "Amit has five friends: 3 girls and 2 boys. Amit’s wife also has five friends: 3 boys and 2 girls. In how many maximum different ways can they invite 2 boys and 2 girls such that two of them are Amit’s friends and two are his wife’s friends?",
+   "options": [
+    "24",
+    "38",
+    "46",
+    "48"
+   ],
+   "answer": "46",
+   "why": "Two girls from Amit and two boys from his wife (9), two boys from Amit and two girls from his wife (1), or one of each from each side (36): 46."
+  },
+  {
+   "id": "pyq-2007-70beb0",
+   "chapter": "03-basic-numeracy",
+   "kind": "pyq",
+   "upsc": "2007",
+   "stem": "Five balls of different colours are to be placed in three different boxes such that any box contains at least one ball. What is the maximum number of different ways in which this can be done?",
+   "options": [
+    "90",
+    "120",
+    "150",
+    "180"
+   ],
+   "answer": "150",
+   "why": "All 3^5 = 243 placements minus those leaving a box empty (96 - 3) = 150."
+  },
+  {
+   "id": "pyq-2007-bcef6c",
+   "chapter": "03-basic-numeracy",
+   "kind": "pyq",
+   "upsc": "2007",
+   "stem": "All six letters of the name SACHIN are arranged to form different words without repeating any letter in any one word. The words so formed are then arranged as a dictionary. What will be the position of the word SACHIN in that sequence?",
+   "options": [
+    "436",
+    "590",
+    "601",
+    "751"
+   ],
+   "answer": "601",
+   "why": "Words starting with A, C, H, I or N fill 5 x 120 = 600 places; SACHIN is the first word starting with S."
+  },
+  {
+   "id": "pyq-2007-4568b4",
+   "chapter": "03-basic-numeracy",
+   "kind": "pyq",
+   "upsc": "2007",
+   "stem": "Three dice (each having six faces with each face showing one number from 1 to 6) are rolled. What is the number of possible outcomes such that at least one die shows the number 2?",
+   "options": [
+    "36",
+    "81",
+    "91",
+    "116"
+   ],
+   "answer": "91",
+   "why": "All 216 outcomes minus the 125 with no 2 = 91."
+  },
+  {
+   "id": "pyq-2007-d4e7b0",
+   "chapter": "03-basic-numeracy",
+   "kind": "pyq",
+   "upsc": "2007",
+   "stem": "Groups, each containing 3 boys, are to be formed out of 5 boys – A, B, C, D and E – such that no one group contains both C and D together. What is the maximum number of different groups?",
+   "options": [
+    "5",
+    "6",
+    "7",
+    "8"
+   ],
+   "answer": "7",
+   "why": "10 possible groups of 3, minus the 3 that contain both C and D."
+  },
+  {
+   "id": "pyq-2007-c90fb0",
+   "chapter": "02-logical-reasoning",
+   "kind": "pyq",
+   "upsc": "2007",
+   "stem": "Six faces of a cube are numbered from 1 to 6, each face carrying one different number. Further,",
+   "statements": [
+    "The face 2 is opposite to the face 6.",
+    "The face 1 is opposite to the face 5.",
+    "The face 3 is between the face 1 and face 5.",
+    "The face 4 is adjacent to the face 2."
+   ],
+   "tail": "Which one of the following is correct?",
+   "options": [
+    "The face 2 is adjacent to the face 3",
+    "The face 6 is between the face 2 and the face 4",
+    "The face 1 is between the face 5 and the face 6",
+    "None of the above"
+   ],
+   "answer": "The face 2 is adjacent to the face 3",
+   "why": "With 2-6 and 1-5 opposite, 3 is opposite 4, so 3 touches every face except 4, including 2."
+  },
+  {
+   "id": "pyq-2007-8c98ce",
+   "chapter": "03-basic-numeracy",
+   "kind": "pyq",
+   "upsc": "2007",
+   "stem": "Each of the 3 persons is to be given some identical items such that the product of the numbers of items received by each of the three persons is equal to 30. In how many maximum different ways can this distribution be done?",
+   "options": [
+    "21",
+    "24",
+    "27",
+    "33"
+   ],
+   "answer": "27",
+   "why": "30 = 2 x 3 x 5, and each prime can go to any of the three persons: 3 x 3 x 3 = 27."
+  },
+  {
+   "id": "pyq-2007-82631a",
+   "chapter": "03-basic-numeracy",
+   "kind": "pyq",
+   "upsc": "2007",
+   "stem": "Six equidistant vertical lines are drawn on a board. Six equidistant horizontal lines are also drawn on the board cutting the six vertical lines and the distance between any two consecutive horizontal lines is equal to that between any two consecutive vertical lines. What is the maximum number of squares thus formed?",
+   "options": [
+    "37",
+    "55",
+    "126",
+    "225"
+   ],
+   "answer": "55",
+   "why": "Squares of side 1 to 5 on a 5 x 5 grid: 25 + 16 + 9 + 4 + 1 = 55."
+  },
+  {
+   "id": "pyq-2007-5c2e6a",
+   "chapter": "03-basic-numeracy",
+   "kind": "pyq",
+   "upsc": "2007",
+   "stem": "A person has to completely put each of three liquids – 403 litres of petrol, 465 litres of diesel and 496 litres of mobile oil – in bottles of equal size without mixing any of the three types of liquids such that each bottle is completely filled. What is the least possible number of bottles required?",
+   "options": [
+    "34",
+    "44",
+    "46",
+    "None of the above"
+   ],
+   "answer": "44",
+   "why": "The largest bottle that fits all three is 31 litres (their HCF): 13 + 15 + 16 = 44 bottles."
+  },
+  {
+   "id": "pyq-2007-d7c63a",
+   "chapter": "03-basic-numeracy",
+   "kind": "pyq",
+   "upsc": "2007",
+   "stem": "A and B can complete work together in 5 days. If A works at twice his speed and B at half of his speed, this work can be finished in 4 days. How many days would it take for A alone to complete the job?",
+   "options": [
+    "10",
+    "12",
+    "15",
+    "18"
+   ],
+   "answer": "10",
+   "why": "A + B = 1/5 and 2A + B/2 = 1/4 give A = 1/10, so A alone takes 10 days."
+  },
+  {
+   "id": "pyq-2007-1d387a",
+   "chapter": "03-basic-numeracy",
+   "kind": "pyq",
+   "upsc": "2007",
+   "stem": "If all the numbers from 501 to 700 are written, what is the total number of times the digit 6 appears?",
+   "options": [
+    "138",
+    "139",
+    "140",
+    "141"
+   ],
+   "answer": "140",
+   "why": "600-699 gives 100 sixes in the hundreds place, plus 20 in the tens place and 20 in the units place."
+  },
+  {
+   "id": "pyq-2007-2dd82f",
+   "chapter": "03-basic-numeracy",
+   "kind": "pyq",
+   "upsc": "2007",
+   "stem": "Amit starts from a point A, walks to another point B and then returns from B to A by his car, taking a total time of 6 hours 45 minutes. If he had driven both ways in his car, he would have taken 2 hours less. How long would it take for him to walk both ways?",
+   "options": [
+    "7 hours 45 minutes",
+    "8 hours 15 minutes",
+    "8 hours 30 minutes",
+    "8 hours 45 minutes"
+   ],
+   "answer": "8 hours 45 minutes",
+   "why": "The car both ways takes 4 h 45 min, so one way by car is 2 h 22.5 min and one way on foot 4 h 22.5 min; walking both ways takes 8 h 45 min."
+  },
+  {
+   "id": "pyq-2006-0ff2ad",
+   "chapter": "03-basic-numeracy",
+   "kind": "pyq",
+   "upsc": "2006",
+   "stem": "A watch showed a time of fourteen minutes past nine (9 hrs 14 minutes). The positions of the hour-hand and the minute-hand of the watch are exactly interchanged. The new time shown by the watch is closest to which one of the following?",
+   "options": [
+    "Twelve minutes to three",
+    "Thirteen minutes to three",
+    "Fourteen minutes to three",
+    "Fifteen minutes to three"
+   ],
+   "answer": "Fourteen minutes to three",
+   "why": "Swapping the hands puts the hour hand near 2:48 and the minute hand near 46 minutes, closest to 2:46."
+  },
+  {
+   "id": "pyq-2006-c3255b",
+   "chapter": "03-basic-numeracy",
+   "kind": "pyq",
+   "upsc": "2006",
+   "stem": "In a tournament each of the participants was to play one match against each of the other participants. 3 players fell ill after each of them had played three matches and had to leave the tournament. What was the total number of participants at the beginning, if the total number of matches played was 75 ?",
+   "options": [
+    "8",
+    "10",
+    "12",
+    "15"
+   ],
+   "answer": "15",
+   "why": "If the 3 played only others before leaving, 9 + C(n - 3, 2) = 75 gives n - 3 = 12, so n = 15."
+  },
+  {
+   "id": "pyq-2006-16c5be",
+   "chapter": "02-logical-reasoning",
+   "kind": "pyq",
+   "upsc": "2006",
+   "stem": "P, Q, R, S and T reside in a 5-storeyed (Ground + 4) building, and each of them resides on a separate floor. Further,",
+   "statements": [
+    "T does not reside on the topmost floor.",
+    "Q does not reside on the ground floor.",
+    "S resides on one storey above that of P and one storey below that of R. To know as to which of the 5 persons resides on the ground floor which of the above statements are sufficient / insufficient?"
+   ],
+   "options": [
+    "1 and 3 are sufficient",
+    "2 and 3 are sufficient",
+    "1, 2 and 3 are sufficient",
+    "1, 2 & 3 are insufficient"
+   ],
+   "answer": "1, 2 & 3 are insufficient",
+   "why": "P, S and R must be on three floors in a row, and the three possible placements leave either P or T on the ground floor."
+  },
+  {
+   "id": "pyq-2006-ac77ac",
+   "chapter": "03-basic-numeracy",
+   "kind": "pyq",
+   "upsc": "2006",
+   "stem": "A box contains 5 sets of balls while there are 3 balls in each set. Each set of balls has one colour which is different from every other set. What is the least number of balls that must be removed from the box in order to claim with certainty that a pair of balls of the same colour has been removed?",
+   "options": [
+    "6",
+    "7",
+    "8",
+    "9"
+   ],
+   "answer": "6",
+   "why": "With 5 colours, 5 balls can all differ; the 6th must repeat a colour."
+  },
+  {
+   "id": "pyq-2006-fd9ce9",
+   "chapter": "03-basic-numeracy",
+   "kind": "pyq",
+   "upsc": "2006",
+   "stem": "3 digits are chosen at random from 1, 2, 3, 4, 5, 6, 7, 8 and 9 without repeating any digit. What is the probability that their product is odd?",
+   "options": [
+    "2/3",
+    "5/108",
+    "5/42",
+    "7/48"
+   ],
+   "answer": "5/42",
+   "why": "The product is odd only if all three are odd: 5C3 / 9C3 = 10/84 = 5/42."
+  },
+  {
+   "id": "pyq-2006-45b516",
+   "chapter": "03-basic-numeracy",
+   "kind": "pyq",
+   "upsc": "2006",
+   "stem": "In a question paper, there are four multiple-choice questions. Each question has five choices with only one choice for its correct answer. What is the total number of ways in which a candidate will not get all the four answers correct?",
+   "options": [
+    "19",
+    "120",
+    "624",
+    "1024"
+   ],
+   "answer": "624",
+   "why": "There are 5^4 = 625 answer patterns, only one fully correct."
+  },
+  {
+   "id": "pyq-2006-6fee32",
+   "chapter": "02-logical-reasoning",
+   "kind": "pyq",
+   "upsc": "2006",
+   "stem": "Each of the persons A, B, C, D and E possesses unequal number (<10) of similar items. A, B and C possess 21 items in all, while C, D and E possess 7 items in all. How many items do A and B possess in all?",
+   "options": [
+    "15",
+    "17",
+    "18",
+    "Data is insufficient"
+   ],
+   "answer": "17",
+   "why": "C, D and E are three different numbers adding to 7, so they are 1, 2 and 4; A and B can reach 21 only if C is 4, giving 17."
+  },
+  {
+   "id": "pyq-2006-f116bf",
+   "chapter": "03-basic-numeracy",
+   "kind": "pyq",
+   "upsc": "2006",
+   "stem": "A mixed doubles tennis game is to be played between two teams (each team consists of one male and one female). There are 4 married couples. No team is to consist of a husband and his wife. What is the maximum number of games that can be played?",
+   "options": [
+    "12",
+    "21",
+    "36",
+    "42"
+   ],
+   "answer": "42",
+   "why": "Choose 2 men (6 ways) and give them 2 different women who are not their wives (7 ways): 42 games."
+  },
+  {
+   "id": "pyq-2006-0ad509",
+   "chapter": "03-basic-numeracy",
+   "kind": "pyq",
+   "upsc": "2006",
+   "stem": "How many numbers are there in all 6000 to 6999 (both 6000 and 6999 included) having at least one of their digits repeated?",
+   "options": [
+    "216",
+    "356",
+    "496",
+    "504"
+   ],
+   "answer": "496",
+   "why": "Numbers 6000-6999 with all distinct digits: 9 x 8 x 7 = 504; the other 496 repeat a digit."
+  },
+  {
+   "id": "pyq-2006-332109",
+   "chapter": "03-basic-numeracy",
+   "kind": "pyq",
+   "upsc": "2006",
+   "stem": "Each of 2 women and 3 men is to occupy one chair out of 8 chairs, each of which is numbered from 1 to 8. First, women are to occupy any two chairs from those numbered 1 to 4; and then 3 men would occupy any three chairs out of the remaining 6 chairs. What is the maximum number of different ways in which this can be done?",
+   "options": [
+    "40",
+    "132",
+    "1440",
+    "3660"
+   ],
+   "answer": "1440",
+   "why": "The women can take 2 of chairs 1-4 in 4 x 3 = 12 ways and the men 3 of the other 6 in 6 x 5 x 4 = 120 ways."
+  },
+  {
+   "id": "pyq-2005-6546b0",
+   "chapter": "03-basic-numeracy",
+   "kind": "pyq",
+   "upsc": "2005",
+   "stem": "Left pan of a faulty balance weighs 100 gram more than its right pan. A shopkeeper keeps the weight measure in the left pan while buying goods but keeps it in the right pan while selling his goods. He uses only 1 kg weight measure. If he sells his goods at the listed cost price, what is his gain?",
+   "options": [
+    "200 1/11 %",
+    "100/11 %",
+    "100/9 %",
+    "200/9 %"
+   ],
+   "answer": "200/9 %",
+   "why": "Buying, he gets 1,100 g for the price of 1 kg; selling, he gives only 900 g for that price; gain = 200/900 = 200/9 %."
+  },
+  {
+   "id": "pyq-2005-086b49",
+   "chapter": "03-basic-numeracy",
+   "kind": "pyq",
+   "upsc": "2005",
+   "stem": "On a railway route between two places A and B, there are 10 stations on the way. If 4 new stations are to be added, how many types of new tickets will be required if each ticket is issued for a one-way journey?",
+   "options": [
+    "14",
+    "48",
+    "96",
+    "108"
+   ],
+   "answer": "108",
+   "why": "With A and B there were 12 stations (132 one-way tickets); with 16 stations there are 240, so 108 new types."
+  },
+  {
+   "id": "pyq-2005-23885a",
+   "chapter": "03-basic-numeracy",
+   "kind": "pyq",
+   "upsc": "2005",
+   "stem": "Aryan runs at a speed of 40 metre/minute. Rahul follows him after an interval of 5 minutes and runs at a speed of 50 metre/minute. Rahul’s dog runs at a speed of 60 metre/minute and starts along with Rahul. The dog reaches Aryan and then comes back to Rahul, and continues to do so till Rahul reaches Aryan. What is the total distance covered by the dog?",
+   "options": [
+    "600 metres",
+    "750 metres",
+    "980 metres",
+    "1200 metres"
+   ],
+   "answer": "1200 metres",
+   "why": "Rahul starts 200 m behind and gains 10 m a minute, so he catches Aryan in 20 minutes; the dog runs 60 x 20 = 1,200 m."
+  },
+  {
+   "id": "pyq-2005-b50506",
+   "chapter": "03-basic-numeracy",
+   "kind": "pyq",
+   "upsc": "2005",
+   "stem": "2 men and 1 woman board a bus in which 5 seats are vacant. One of these five seats is reserved for ladies. A woman may or may not sit on the seat reserved for ladies but a man can not sit on the seat reserved for ladies. In how many different ways can the five seats be occupied by these three passengers?",
+   "options": [
+    "15",
+    "36",
+    "48",
+    "60"
+   ],
+   "answer": "36",
+   "why": "Woman on the ladies' seat: men fill 4 seats in 12 ways; woman elsewhere (4 ways): men fill the other 3 general seats in 6 ways; 12 + 24 = 36."
+  },
+  {
+   "id": "pyq-2005-8c3488",
+   "chapter": "03-basic-numeracy",
+   "kind": "pyq",
+   "upsc": "2005",
+   "stem": "A square is divided into 9 identical smaller squares. Six identical balls are to be placed in these smaller squares such that each of the three rows gets at least one ball (one ball in one square only). In how many different ways can this be done?",
+   "options": [
+    "27",
+    "36",
+    "54",
+    "81"
+   ],
+   "answer": "81",
+   "why": "Choose 6 of 9 squares (84 ways) minus the 3 choices that leave a whole row empty."
+  },
+  {
+   "id": "pyq-2005-060f2f",
+   "chapter": "03-basic-numeracy",
+   "kind": "pyq",
+   "upsc": "2005",
+   "stem": "There are 6 persons – A, B, C, D, E and F. They are to be seated in a row such that B never sits anywhere ahead of A. In how many different ways can this be done?",
+   "options": [
+    "60",
+    "72",
+    "120",
+    "None of the above"
+   ],
+   "answer": "None of the above",
+   "why": "Of the 720 orders, exactly half have A ahead of B, giving 360, which is not among the first three options."
+  },
+  {
+   "id": "pyq-2005-f8eafd",
+   "chapter": "03-basic-numeracy",
+   "kind": "pyq",
+   "upsc": "2005",
+   "stem": "Ten identical particles are moving randomly inside a closed box. What is the probability that at any given point of time all ten particles will be lying in the same half of the box?",
+   "options": [
+    "1/2",
+    "1/5",
+    "2/11",
+    "1/512"
+   ],
+   "answer": "1/512",
+   "why": "Each particle is in a given half with probability 1/2; both halves count, so 2 x (1/2)^10 = 1/512."
+  },
+  {
+   "id": "pyq-2004-e0f61a",
+   "chapter": "03-basic-numeracy",
+   "kind": "pyq",
+   "upsc": "2004",
+   "stem": "Two cars X and Y start from two places A and B respectively which are 700 km apart at 9 a.m. Both the cars run at an average speed of 60 km/hr. Car X stops at 10 a.m. and again starts at 11 a.m. while the other car Y continues to run without stopping. When do the two cars cross each other?",
+   "options": [
+    "2:40 p.m.",
+    "3:20 p.m.",
+    "4:10 p.m.",
+    "4:20 p.m."
+   ],
+   "answer": "3:20 p.m.",
+   "why": "By 11 a.m. 520 km remain; closing at 120 km/h takes 4 h 20 min, so they meet at 3:20 p.m."
+  },
+  {
+   "id": "pyq-2004-40f8b2",
+   "chapter": "03-basic-numeracy",
+   "kind": "pyq",
+   "upsc": "2004",
+   "stem": "A and B start from the same point and in the same direction at 7 a.m. to walk around a rectangular field 400 m × 300 m. A and B walk at the rate of 3 km/hr and 2.5 km/hr respectively. How many times shall they cross each other if they continue to walk till 1 and 2.30 p.m.?",
+   "options": [
+    "Not even once",
+    "Once",
+    "Twice",
+    "Thrice"
+   ],
+   "answer": "Twice",
+   "why": "A gains 0.5 km an hour on B and must gain a full 1.4 km lap to pass him; that happens after 2.8 and 5.6 hours."
+  },
+  {
+   "id": "pyq-2004-83acdb",
+   "chapter": "03-basic-numeracy",
+   "kind": "pyq",
+   "upsc": "2004",
+   "stem": "Nine different letters are to be dropped in three different letter boxes. In how many different ways can this be done?",
+   "options": [
+    "27",
+    "3^9",
+    "9^3",
+    "3^9 − 3"
+   ],
+   "answer": "3^9",
+   "why": "Each of the 9 letters can go into any of the 3 boxes: 3 to the power 9."
+  },
+  {
+   "id": "pyq-2004-3f60c2",
+   "chapter": "03-basic-numeracy",
+   "kind": "pyq",
+   "upsc": "2004",
+   "stem": "In how many different ways can six players be arranged in a line such that two of them, Ajit and Mukherjee, are never together?",
+   "options": [
+    "120",
+    "240",
+    "360",
+    "480"
+   ],
+   "answer": "480",
+   "why": "All 720 orders minus the 240 with Ajit and Mukherjee together."
+  },
+  {
+   "id": "pyq-2004-1f7985",
+   "chapter": "03-basic-numeracy",
+   "kind": "pyq",
+   "upsc": "2004",
+   "stem": "50 men or 80 women can finish a job in 50 days. A contractor deploys 40 men and 48 women for this work, but after every duration of 10 days, 5 men and 8 women are removed till the work is completed. The work is completed in",
+   "options": [
+    "45 days",
+    "50 days",
+    "54 days",
+    "62 days"
+   ],
+   "answer": "50 days",
+   "why": "In man-units the team is 70 and falls by 10 every 10 days: 700 + 600 + 500 + 400 + 300 = 2,500, the whole job, in 50 days."
+  },
+  {
+   "id": "pyq-2004-cbe985",
+   "chapter": "03-basic-numeracy",
+   "kind": "pyq",
+   "upsc": "2004",
+   "stem": "Three students are picked at random from a school having a total of 1000 students. The probability that these three students will have identical date and month of their birth is",
+   "options": [
+    "3/1000",
+    "3/365",
+    "1/(365)²",
+    "1/(365)³"
+   ],
+   "answer": "1/(365)²",
+   "why": "The first student's birthday is free; the other two must match it: (1/365) x (1/365)."
+  },
+  {
+   "id": "pyq-2003-454eae",
+   "chapter": "03-basic-numeracy",
+   "kind": "pyq",
+   "upsc": "2003",
+   "stem": "Three flags, each of different colour, are available for a military exercise. Using these flags, different codes can be generated by waving i) a single flag of different colours, or ii) any two flags in a different sequence of colours, or iii) three flags in a different sequence of colours. The maximum number of codes that can be generated is",
+   "options": [
+    "6",
+    "9",
+    "15",
+    "18"
+   ],
+   "answer": "15",
+   "why": "One flag: 3 codes; two flags in order: 6; three flags in order: 6; total 15."
+  },
+  {
+   "id": "pyq-2003-58e978",
+   "chapter": "03-basic-numeracy",
+   "kind": "pyq",
+   "upsc": "2003",
+   "stem": "A car travels the first one-third of a certain distance with a speed of 10 km/hr, the next one-third distance with a speed of 20 km/hr and the last one-third distance with a speed of 60 km/hr. The average speed of the car for the whole journey is",
+   "options": [
+    "18 km/hr",
+    "24 km/hr",
+    "30 km/hr",
+    "36 km/hr"
+   ],
+   "answer": "18 km/hr",
+   "why": "For equal distances, average speed = 3 / (1/10 + 1/20 + 1/60) = 18 km/h."
+  },
+  {
+   "id": "pyq-2003-1b47ca",
+   "chapter": "03-basic-numeracy",
+   "kind": "pyq",
+   "upsc": "2003",
+   "stem": "‘A’ walks around a circular field at the rate of one round per hour while ‘B’ runs around it at the rate of six rounds per hour. They start in the same direction from the same point at 7.30 a.m. They shall first cross each other at",
+   "options": [
+    "8.30 a.m.",
+    "8.10 a.m.",
+    "7.48 a.m.",
+    "7.42 a.m."
+   ],
+   "answer": "7.42 a.m.",
+   "why": "B gains 5 rounds an hour on A, so B laps A after 12 minutes, at 7:42."
+  },
+  {
+   "id": "pyq-2003-10e77b",
+   "chapter": "02-logical-reasoning",
+   "kind": "pyq",
+   "upsc": "2003",
+   "stem": "Four different candles, which can last for 5 hours, 4 hours, 3 hours and 2 hours of burning, respectively, are lit in a room at the same instant and allowed to burn till such time that the three candles in the room get extinguished. The cost of burning each one of these candles is 75 paise per hour. The cost involved is:",
+   "options": [
+    "Rs. 2.75",
+    "Rs. 3.75",
+    "Rs. 9.75",
+    "Rs. 12.50"
+   ],
+   "answer": "Rs. 9.75",
+   "why": "After 4 hours three candles are out; burning hours are 4 + 4 + 3 + 2 = 13, at 75 paise each."
+  },
+  {
+   "id": "pyq-2003-1c1cbc",
+   "chapter": "03-basic-numeracy",
+   "kind": "pyq",
+   "upsc": "2003",
+   "stem": "A two-member committee comprising of one male and one female member is to be constituted out of five males and three females. Amongst the females, Ms. A refuses to be a member of the committee in which Mr. B is taken as the member. In how many different ways can the committee be constituted?",
+   "options": [
+    "11",
+    "12",
+    "13",
+    "14"
+   ],
+   "answer": "14",
+   "why": "5 x 3 = 15 pairs, minus the one pair of Ms A with Mr B."
+  },
+  {
+   "id": "pyq-2003-edabc2",
+   "chapter": "03-basic-numeracy",
+   "kind": "pyq",
+   "upsc": "2003",
+   "stem": "Three bells toll at intervals of 9, 12 and 15 minutes respectively. All three begin to toll at 8 a.m. At what time will they first toll together again?",
+   "options": [
+    "8.45 a.m.",
+    "10.30 a.m.",
+    "11.00 a.m.",
+    "1.30 p.m."
+   ],
+   "answer": "11.00 a.m.",
+   "why": "They toll together every LCM(9, 12, 15) = 180 minutes."
+  },
+  {
+   "id": "pyq-2003-f07bbb",
+   "chapter": "03-basic-numeracy",
+   "kind": "pyq",
+   "upsc": "2003",
+   "stem": "Total time taken by a person in going to a place by walking and returning on cycle is 5 hours 45 minutes. He would have gained 2 hours by cycling both ways. The time taken by him to walk both ways is",
+   "options": [
+    "6 hours 45 minutes",
+    "7 hours 45 minutes",
+    "8 hours 15 minutes",
+    "8 hours 30 minutes"
+   ],
+   "answer": "7 hours 45 minutes",
+   "why": "Cycling both ways takes 3 h 45 min, so one way by cycle is 1 h 52.5 min and on foot 3 h 52.5 min; walking both ways takes 7 h 45 min."
+  },
+  {
+   "id": "pyq-2003-1fae5e",
+   "chapter": "03-basic-numeracy",
+   "kind": "pyq",
+   "upsc": "2003",
+   "stem": "‘A’ and ‘B’ are two fixed points in a field. A cyclist C moves such that ACB is always a right angle. In this context, which one of the following statements is correct?",
+   "options": [
+    "The path followed by the cyclist is an ellipse",
+    "The path followed by the cyclist is a circle",
+    "The path followed by the cyclist is an exponential curve",
+    "This type of motion is not possible"
+   ],
+   "answer": "The path followed by the cyclist is a circle",
+   "why": "An angle in a semicircle is a right angle, so C moves on the circle with AB as diameter."
+  },
+  {
+   "id": "pyq-2002-ba1501",
+   "chapter": "03-basic-numeracy",
+   "kind": "pyq",
+   "upsc": "2002",
+   "stem": "A complete cycle of a traffic light takes 60 seconds. During each cycle the light is green for 25 seconds, yellow for 5 seconds and red for 30 seconds. At a randomly chosen time, the probability that the light will not be green is",
+   "options": [
+    "1/3",
+    "1/4",
+    "5/12",
+    "7/12"
+   ],
+   "answer": "7/12",
+   "why": "Not green for 35 of 60 seconds."
+  },
+  {
+   "id": "pyq-2002-56caec",
+   "chapter": "03-basic-numeracy",
+   "kind": "pyq",
+   "upsc": "2002",
+   "stem": "A trader fixed the price of an article in such a way that by giving a rebate of 10 % on the price fixed he made a profit of 15 %. If the cost of the article is Rs 72, the price fixed on it is",
+   "options": [
+    "Rs 82.80",
+    "Rs 90.00",
+    "Rs 92.00",
+    "Rs 97.80"
+   ],
+   "answer": "Rs 92.00",
+   "why": "Selling price is 72 x 1.15 = 82.80, which is 90% of the marked price of Rs 92."
+  },
+  {
+   "id": "pyq-2002-77ff12",
+   "chapter": "03-basic-numeracy",
+   "kind": "pyq",
+   "upsc": "2002",
+   "stem": "Consider the volumes of the following:",
+   "statements": [
+    "A parallelepiped of length 5 cm, breadth 3 cm and height 4 cm",
+    "A cube of each side 4 cm",
+    "A cylinder of radius 3 cm and length 3 cm",
+    "A sphere of radius 3 cm The volumes of these in the decreasing order is"
+   ],
+   "options": [
+    "I, III, II, IV",
+    "IV, II, III, I",
+    "I, II, III, IV",
+    "IV, III, II, I"
+   ],
+   "answer": "IV, III, II, I",
+   "why": "The volumes are 60, 64, about 84.8 and about 113.1 cubic cm."
+  },
+  {
+   "id": "pyq-2002-5cde11",
+   "chapter": "03-basic-numeracy",
+   "kind": "pyq",
+   "upsc": "2002",
+   "stem": "A train of length 150 metres, moving at a speed of 90 km/hr can cross a 200-metre bridge in",
+   "options": [
+    "8 seconds",
+    "14 seconds",
+    "6 seconds",
+    "15 seconds"
+   ],
+   "answer": "14 seconds",
+   "why": "It must cover 350 m at 25 m/s."
+  },
+  {
+   "id": "pyq-2002-0a4311",
+   "chapter": "03-basic-numeracy",
+   "kind": "pyq",
+   "upsc": "2002",
+   "stem": "The age of a man is three times the sum of the ages of his two sons. Five years hence, his age will be double the sum of the ages of his sons. The father’s present age is",
+   "options": [
+    "40 years",
+    "45 years",
+    "50 years",
+    "55 years"
+   ],
+   "answer": "45 years",
+   "why": "F = 3S and F + 5 = 2(S + 10) give S = 15 and F = 45."
+  },
+  {
+   "id": "pyq-2002-cb813a",
+   "chapter": "03-basic-numeracy",
+   "kind": "pyq",
+   "upsc": "2002",
+   "stem": "The length of the longest pole that can be placed in a room 12 m long and 9 m wide and 8 m high is",
+   "options": [
+    "12 m",
+    "14 m",
+    "17 m",
+    "21 m"
+   ],
+   "answer": "17 m",
+   "why": "The longest pole is the room's diagonal: square root of (144 + 81 + 64) = 17 m."
+  },
+  {
+   "id": "pyq-2002-5dec95",
+   "chapter": "03-basic-numeracy",
+   "kind": "pyq",
+   "upsc": "2002",
+   "stem": "In a company 60 % of the employees are men. Of these, 40 % are drawing more than Rs 50,000 per year. If 36 % of the total employees of the company draw more than Rs 50,000 per year, what is the percentage among women who are drawing less than Rs 50,000 per year?",
+   "options": [
+    "70",
+    "60",
+    "40",
+    "30"
+   ],
+   "answer": "70",
+   "why": "Men above Rs 50,000 are 24% of all staff; women above are 12% of 40%, i.e. 30% of women, so 70% are below."
+  },
+  {
+   "id": "pyq-2002-91c642",
+   "chapter": "03-basic-numeracy",
+   "kind": "pyq",
+   "upsc": "2002",
+   "stem": "A bus is moving at 30 km/h, and a car is coming from behind at 50 km/h. How far apart are they if it takes 15 minutes for the car to catch up with the bus?",
+   "options": [
+    "5 km",
+    "7.5 km",
+    "12.5 km",
+    "15 km"
+   ],
+   "answer": "5 km",
+   "why": "The car gains 20 km/h, so in 15 minutes it closes 5 km."
+  },
+  {
+   "id": "pyq-2002-203cd7",
+   "chapter": "03-basic-numeracy",
+   "kind": "pyq",
+   "upsc": "2002",
+   "stem": "Two ladies simultaneously leave cities A and B connected by a straight road and travel towards each other. The first lady travels 2 km/hr faster than the second lady and reaches B one hour before the second lady reaches A. The two cities A and B are 24 km apart. How many kilometres does each lady travel in one hour?",
+   "options": [
+    "5 km, 3 km",
+    "7 km, 5 km",
+    "8 km, 6 km",
+    "16 km, 14 km"
+   ],
+   "answer": "8 km, 6 km",
+   "why": "24/v - 24/(v + 2) = 1 gives v = 6, so the speeds are 8 and 6 km/h."
+  },
+  {
+   "id": "pyq-2002-09f00b",
+   "chapter": "03-basic-numeracy",
+   "kind": "pyq",
+   "upsc": "2002",
+   "stem": "Amit started a business by investing Rs 30,000. Rahul joined the business after some time and invested Rs 20,000. At the end of the year, profit was divided in the ratio of 2 : 1. After how many months did Rahul join the business?",
+   "options": [
+    "2 months",
+    "3 months",
+    "4 months",
+    "5 months"
+   ],
+   "answer": "3 months",
+   "why": "Profit shares follow capital x time: 30,000 x 12 : 20,000 x m = 2 : 1 gives m = 9 months, so he joined after 3."
+  },
+  {
+   "id": "pyq-2002-65d9f9",
+   "chapter": "03-basic-numeracy",
+   "kind": "pyq",
+   "upsc": "2002",
+   "stem": "The time in the wall clock is 3.25; the acute angle between the hours hand and the minutes hand is",
+   "options": [
+    "60°",
+    "52 ½°",
+    "47 ½°",
+    "42°"
+   ],
+   "answer": "47 ½°",
+   "why": "At 3:25 the hour hand is at 102.5 degrees and the minute hand at 150."
+  },
+  {
+   "id": "pyq-2001-b6b4fa",
+   "chapter": "03-basic-numeracy",
+   "kind": "pyq",
+   "upsc": "2001",
+   "stem": "Solve the given equations: x² + y² = 34 x⁴ − y⁴ = 544 The values of x and y are",
+   "options": [
+    "±4, ±3",
+    "±5, ±3",
+    "±3, ±5",
+    "±3, ±4"
+   ],
+   "answer": "±5, ±3",
+   "why": "x^4 - y^4 = (x^2 + y^2)(x^2 - y^2), so x^2 - y^2 = 16 and x^2 = 25, y^2 = 9."
+  },
+  {
+   "id": "pyq-2001-cd1720",
+   "chapter": "03-basic-numeracy",
+   "kind": "pyq",
+   "upsc": "2001",
+   "stem": "A worker reaches his factory 3 minutes late if his speed from his house to the factory is 5 km/hr. If he walks at a speed of 6 km/hr, then he reaches the factory 7 minutes early. The distance of the factory from his house is",
+   "options": [
+    "4 km",
+    "5 km",
+    "6 km",
+    "7 km"
+   ],
+   "answer": "5 km",
+   "why": "d/5 - d/6 = 10 minutes gives d = 5 km."
+  },
+  {
+   "id": "pyq-2001-aeed63",
+   "chapter": "03-basic-numeracy",
+   "kind": "pyq",
+   "upsc": "2001",
+   "stem": "A conveyer belt delivers baggage at the rate of 3 tons in 5 minutes, and a second conveyer belt delivers baggage at the rate of 1 ton in 2 minutes. How much time will it take to get 33 tons of baggage delivered using both the conveyer belts?",
+   "options": [
+    "25 minutes and 30 seconds",
+    "30 minutes",
+    "35 minutes",
+    "40 minutes and 45 seconds"
+   ],
+   "answer": "30 minutes",
+   "why": "Together they deliver 0.6 + 0.5 = 1.1 tons a minute."
+  },
+  {
+   "id": "pyq-2001-c28069",
+   "chapter": "03-basic-numeracy",
+   "kind": "pyq",
+   "upsc": "2001",
+   "stem": "Water is filled in a container in such a manner that its volume doubles after every five minutes. If it takes 30 minutes for the container to be full, in how much time will it be one-fourth full?",
+   "options": [
+    "7 minutes and 30 seconds",
+    "10 minutes",
+    "20 minutes",
+    "25 minutes"
+   ],
+   "answer": "20 minutes",
+   "why": "It is half full 5 minutes before the end and a quarter full 10 minutes before."
+  },
+  {
+   "id": "pyq-2001-f64148",
+   "chapter": "03-basic-numeracy",
+   "kind": "pyq",
+   "upsc": "2001",
+   "stem": "A city has a population of 3,00,000 out of which 1,80,000 are males. 50% of the population is literate. If 70% of the males are literate, the number of literate females is",
+   "options": [
+    "24,000",
+    "30,000",
+    "54,000",
+    "60,000"
+   ],
+   "answer": "24,000",
+   "why": "150,000 are literate, of whom 126,000 are males."
+  },
+  {
+   "id": "pyq-2001-cd09b2",
+   "chapter": "03-basic-numeracy",
+   "kind": "pyq",
+   "upsc": "2001",
+   "stem": "In a survey, it was found that 80% of those surveyed owned a car while 60% of those surveyed owned a mobile phone. If 55% owned both a car and a mobile phone, what per cent of those surveyed owned a car or a mobile phone or both?",
+   "options": [
+    "65%",
+    "80%",
+    "85%",
+    "97.5%"
+   ],
+   "answer": "85%",
+   "why": "80 + 60 - 55 = 85%."
+  },
+  {
+   "id": "pyq-2001-ceaa37",
+   "chapter": "03-basic-numeracy",
+   "kind": "pyq",
+   "upsc": "2001",
+   "stem": "In 1930, a person’s age was 8 times that of his son. In 1938, the father’s age became ten times that of his son’s age in 1930. The ages of the son and father in 1940 were, respectively.",
+   "options": [
+    "16 years, 58 years",
+    "15 years, 50 years",
+    "14 years, 42 years",
+    "13 years, 34 years"
+   ],
+   "answer": "14 years, 42 years",
+   "why": "8S + 8 = 10S gives S = 4 and F = 32 in 1930, so 14 and 42 in 1940."
+  },
+  {
+   "id": "pyq-2001-7b9790",
+   "chapter": "02-logical-reasoning",
+   "kind": "pyq",
+   "upsc": "2001",
+   "stem": "Anand must be a vegetarian because he is a Buddhist. The argument assumes that",
+   "options": [
+    "most Buddhists are vegetarians",
+    "all Buddhists are vegetarians",
+    "only Buddhists are vegetarians",
+    "most vegetarians are Buddhists"
+   ],
+   "answer": "all Buddhists are vegetarians",
+   "why": "The conclusion follows only if every Buddhist is a vegetarian."
+  },
+  {
+   "id": "pyq-2001-c65962",
+   "chapter": "03-basic-numeracy",
+   "kind": "pyq",
+   "upsc": "2001",
+   "stem": "A person travels from X to Y at a speed of 40 kmph and returns by increasing his speed by 50%. What is his average speed for both the trips?",
+   "options": [
+    "36 kmph",
+    "45 kmph",
+    "48 kmph",
+    "50 kmph"
+   ],
+   "answer": "48 kmph",
+   "why": "Average speed for equal distances = 2 x 40 x 60 / (40 + 60) = 48 km/h."
+  },
+  {
+   "id": "pyq-2000-3a72d8",
+   "chapter": "03-basic-numeracy",
+   "kind": "pyq",
+   "upsc": "2000",
+   "stem": "A rectangular water tank measures 15 m × 6 m at top and is 10 m deep. It is full of water. If water is drawn out lowering the level by 1 metre, how much of water has been drawn out?",
+   "options": [
+    "45,000 litres",
+    "90,000 litres",
+    "4,500 litres",
+    "900 litres"
+   ],
+   "answer": "90,000 litres",
+   "why": "15 x 6 x 1 = 90 cubic metres = 90,000 litres."
+  },
+  {
+   "id": "pyq-2000-e863c6",
+   "chapter": "03-basic-numeracy",
+   "kind": "pyq",
+   "upsc": "2000",
+   "stem": "An accurate clock shows 8 o’clock in the morning. Through how many degrees will the hour hand rotate when the clock shows 2 o’clock in the afternoon?",
+   "options": [
+    "150°",
+    "144°",
+    "168°",
+    "180°"
+   ],
+   "answer": "180°",
+   "why": "Six hours at 30 degrees an hour."
+  },
+  {
+   "id": "pyq-2000-e617fc",
+   "chapter": "03-basic-numeracy",
+   "kind": "pyq",
+   "upsc": "2000",
+   "stem": "The monthly income of Komal and Asha are in the ratio of 4 :\n3. Their monthly expenses are in the ratio of 3 :\n2. However, both save Rs. 600 per month. What is their total monthly income?",
+   "options": [
+    "Rs. 8,400",
+    "Rs. 5,600",
+    "Rs. 4,200",
+    "Rs. 2,800"
+   ],
+   "answer": "Rs. 4,200",
+   "why": "4x - 3y = 600 and 3x - 2y = 600 give x = 600, so incomes are 2,400 and 1,800."
+  },
+  {
+   "id": "pyq-2000-d04825",
+   "chapter": "03-basic-numeracy",
+   "kind": "pyq",
+   "upsc": "2000",
+   "stem": "If X = –2, then X³ – X² – X – 1 is equal to",
+   "options": [
+    "1",
+    "–3",
+    "–11",
+    "–15"
+   ],
+   "answer": "–11",
+   "why": "-8 - 4 + 2 - 1 = -11."
+  },
+  {
+   "id": "pyq-2000-41a627",
+   "chapter": "02-logical-reasoning",
+   "kind": "pyq",
+   "upsc": "2000",
+   "stem": "Examine the following relationships among members of a family of six persons A, B, C, D, E and F.",
+   "statements": [
+    "The number of males equals that of females.",
+    "A and E are sons of F.",
+    "D is the mother of two, one boy and one girl.",
+    "B is the son of A.",
+    "There is only one married couple in the family at present."
+   ],
+   "tail": "Which one of the following inferences can be drawn from the above?",
+   "options": [
+    "A, B and C are all females",
+    "A is the husband of D",
+    "E and F are children of D",
+    "D is the grand-daughter of F"
+   ],
+   "answer": "A is the husband of D",
+   "why": "The three males are A, B and E; D is the mother of a boy and a girl, so D is A's wife and the single married couple.",
+   "numbering": "roman"
+  },
+  {
+   "id": "pyq-2000-82e0b4",
+   "chapter": "02-logical-reasoning",
+   "kind": "pyq",
+   "upsc": "2000",
+   "stem": "A, B, C, D, E and F, not necessarily in that order, are sitting in six chairs regularly placed around a round table. It is observed that A is between D and F. C is opposite D. D and E are not on neighbouring chairs. Which one of the following must be true?",
+   "options": [
+    "A is opposite B",
+    "D is opposite E",
+    "C and B are neighbours",
+    "B and E are neighbours"
+   ],
+   "answer": "B and E are neighbours",
+   "why": "Fixing D, A and F in a row and C opposite D, E cannot sit next to D, so B takes that seat and E sits next to B."
+  },
+  {
+   "id": "pyq-2000-aca02e",
+   "chapter": "03-basic-numeracy",
+   "kind": "pyq",
+   "upsc": "2000",
+   "stem": "In a class there are 18 boys who are over 160 cm tall. If these boys constitute three fourths of the boys and the total number of boys is two third of the number of students in the class, then what is the number of girls in the class?",
+   "options": [
+    "6",
+    "12",
+    "18",
+    "24"
+   ],
+   "answer": "12",
+   "why": "18 boys are three-fourths of 24 boys, who are two-thirds of 36 students."
+  },
+  {
+   "id": "pyq-2000-c21b2b",
+   "chapter": "03-basic-numeracy",
+   "kind": "pyq",
+   "upsc": "2000",
+   "stem": "A rectangular piece of iron sheet measuring 50 cm by 100 cm is rolled into a cylinder of height 50 cm. If the cost of painting the cylinder is Rs. 50 per square metre, then what will be the cost of painting the outer surface of the cylinder?",
+   "options": [
+    "Rs. 25.00",
+    "Rs. 37.50",
+    "Rs. 75.00",
+    "Rs. 87.50"
+   ],
+   "answer": "Rs. 25.00",
+   "why": "The outer surface is the sheet itself, 0.5 square metres."
+  },
+  {
+   "id": "pyq-2000-df9b42",
+   "chapter": "03-basic-numeracy",
+   "kind": "pyq",
+   "upsc": "2000",
+   "stem": "In an examination, every candidate took Physics or Mathematics or both. 65.8% took Physics and 59.2% took Mathematics. The total number of candidates was 2000. How many candidates took both Physics and Mathematics?",
+   "options": [
+    "750",
+    "500",
+    "250",
+    "125"
+   ],
+   "answer": "500",
+   "why": "65.8 + 59.2 - 100 = 25% of 2,000."
+  },
+  {
+   "id": "pyq-2000-6eab3d",
+   "chapter": "03-basic-numeracy",
+   "kind": "pyq",
+   "upsc": "2000",
+   "stem": "A bag contains 20 balls. 8 balls are green, 7 are white and 5 are red. What is the minimum number of balls that must be picked up from the bag blind-folded (without replacing any of it) to be assured of picking at least one ball of each colour?",
+   "options": [
+    "4",
+    "7",
+    "11",
+    "16"
+   ],
+   "answer": "16",
+   "why": "In the worst case all 8 green and 7 white come first; the 16th must be red."
+  },
+  {
+   "id": "pyq-2000-d5352f",
+   "chapter": "03-basic-numeracy",
+   "kind": "pyq",
+   "upsc": "2000",
+   "stem": "Which one of the following has a greater perimeter than the rest?",
+   "options": [
+    "A square with an area of 36 sq. cm",
+    "An equilateral triangle with a side of 9 cm",
+    "A rectangle with 10 cm as length and 40 sq. cm as area",
+    "A circle with a radius of 4 cm"
+   ],
+   "answer": "A rectangle with 10 cm as length and 40 sq. cm as area",
+   "why": "Perimeters: square 24, triangle 27, rectangle 28 (10 x 4), circle about 25.1 cm."
+  },
+  {
+   "id": "pyq-2000-15a370",
+   "chapter": "02-logical-reasoning",
+   "kind": "pyq",
+   "upsc": "2000",
+   "stem": "A club has 108 members. Two-thirds of them are men and the rest are women. All members are married except for 9 women members. How many married women are there in the club?",
+   "options": [
+    "20",
+    "24",
+    "27",
+    "30"
+   ],
+   "answer": "27",
+   "why": "There are 36 women; take away the 9 unmarried ones."
+  },
+  {
+   "id": "pyq-2000-95cafa",
+   "chapter": "02-logical-reasoning",
+   "kind": "pyq",
+   "upsc": "2000",
+   "stem": "A person starts from a point A and travels 3 km eastwards to B and then turns left and travels thrice that distance to reach C. He again turns left and travels five times the distance he covered between A and B and reaches his destination D. The shortest distance between the starting point and destination is",
+   "options": [
+    "18 km",
+    "16 km",
+    "15 km",
+    "12 km"
+   ],
+   "answer": "15 km",
+   "why": "He ends 12 km west and 9 km north of the start; the straight-line distance is 15 km."
+  },
+  {
+   "id": "pyq-2000-6e1d09",
+   "chapter": "03-basic-numeracy",
+   "kind": "pyq",
+   "upsc": "2000",
+   "stem": "What is the maximum number of pieces of 5 cm × 5 cm × 10 cm cake that can be cut from a big cake of 5 cm × 30 cm × 30 cm size?",
+   "options": [
+    "10",
+    "15",
+    "18",
+    "30"
+   ],
+   "answer": "18",
+   "why": "The big cake is 4,500 cubic cm and each piece 250 cubic cm, and the sizes fit exactly: 18 pieces."
+  },
+  {
+   "id": "pyq-1999-0f132c",
+   "chapter": "03-basic-numeracy",
+   "kind": "pyq",
+   "upsc": "1999",
+   "stem": "In the sequence of numbers 5, 8, 13, X, 34, 55, 89, ……… the value of ‘X’ is",
+   "options": [
+    "20",
+    "21",
+    "23",
+    "29"
+   ],
+   "answer": "21",
+   "why": "Each term is the sum of the two before it: 8 + 13 = 21."
+  },
+  {
+   "id": "pyq-1999-64cbb9",
+   "chapter": "02-logical-reasoning",
+   "kind": "pyq",
+   "upsc": "1999",
+   "stem": "On another planet, the local terminology for earth, water, light, air and sky are ‘sky’, ‘light’, ‘air’, ‘water’ and ‘earth’ respectively. If someone is thirsty there, what would he drink?",
+   "options": [
+    "Sky",
+    "Water",
+    "Air",
+    "Light"
+   ],
+   "answer": "Light",
+   "why": "Water is called \"light\" there, so a thirsty person drinks light."
+  },
+  {
+   "id": "pyq-1999-e7b6da",
+   "chapter": "03-basic-numeracy",
+   "kind": "pyq",
+   "upsc": "1999",
+   "stem": "The average speed of a train in the onward journey is 25% more than that of the return journey. The train halts for one hour on reaching the destination. The total time taken for the complete to-and-fro journey is 17 hours covering a distance of 800 km. The speed of the train in the onward journey is",
+   "options": [
+    "45 km per hour",
+    "47.06 km per hour",
+    "50.00 km per hour",
+    "56.25 km per hour"
+   ],
+   "answer": "56.25 km per hour",
+   "why": "With return speed v, 400/(1.25v) + 400/v = 16 hours gives v = 45, so the onward speed is 56.25 km/h."
+  },
+  {
+   "id": "pyq-1999-ea465d",
+   "chapter": "03-basic-numeracy",
+   "kind": "pyq",
+   "upsc": "1999",
+   "stem": "In a town 25% families own a phone and 15% own a car. 65% families own neither a phone nor a car. 2000 families own both a car and a phone. Consider the following statements in this regard:",
+   "statements": [
+    "10% families own both a car and a phone.",
+    "35% families own either a car or a phone.",
+    "40,000 families live in the town."
+   ],
+   "tail": "Which of the above statements are correct?",
+   "options": [
+    "I and II",
+    "I and III",
+    "II and III",
+    "I, II and III"
+   ],
+   "answer": "II and III",
+   "why": "35% own a phone or a car, so 5% own both; 2,000 families are 5% of 40,000.",
+   "numbering": "roman"
+  },
+  {
+   "id": "pyq-1999-884280",
+   "chapter": "02-logical-reasoning",
+   "kind": "pyq",
+   "upsc": "1999",
+   "stem": "In a group of five people—K, L and M are ambitious; M, N and R are honest; L, M and N are intelligent and K, N and R are industrious. Among these, neither industrious nor ambitious person(s) would include",
+   "options": [
+    "K alone",
+    "L and R",
+    "M and N",
+    "None in the group"
+   ],
+   "answer": "None in the group",
+   "why": "Every one of the five is either industrious or ambitious."
+  },
+  {
+   "id": "pyq-1999-6b0528",
+   "chapter": "03-basic-numeracy",
+   "kind": "pyq",
+   "upsc": "1999",
+   "stem": "A man is standing on the 8 m long shadow of a 6 m long pole. If the length of his shadow is\n2.4 m, what is the height of the man?",
+   "options": [
+    "1.4 m",
+    "1.6 m",
+    "1.8 m",
+    "2.0 m"
+   ],
+   "answer": "1.8 m",
+   "why": "Similar triangles: 6/8 = h/2.4, so h = 1.8 m."
+  },
+  {
+   "id": "pyq-1999-ef509e",
+   "chapter": "03-basic-numeracy",
+   "kind": "pyq",
+   "upsc": "1999",
+   "stem": "If the angles of a triangle are in the ratio of 4 : 3 : 2, then the triangle",
+   "options": [
+    "is obtuse",
+    "has one angle greater than 80°",
+    "is a right triangle",
+    "is acute"
+   ],
+   "answer": "is acute",
+   "why": "The angles are 80, 60 and 40 degrees, all below 90."
+  },
+  {
+   "id": "pyq-1999-b37610",
+   "chapter": "03-basic-numeracy",
+   "kind": "pyq",
+   "upsc": "1999",
+   "stem": "If X + 2Y = 2X + Y, then X² / Y² is equal to",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "4"
+   ],
+   "answer": "1",
+   "why": "X + 2Y = 2X + Y means X = Y, so the ratio of squares is 1."
+  },
+  {
+   "id": "pyq-1999-0b7fdc",
+   "chapter": "03-basic-numeracy",
+   "kind": "pyq",
+   "upsc": "1999",
+   "stem": "A hemispherical bowl is filled to the brim with a beverage. The contents of the bowl are transferred into a cylindrical vessel whose radius is 50% more than its height. If the diameter is the same for both bowl and cylinder, then the volume of the beverage in the cylindrical vessel will be",
+   "options": [
+    "66 (2⁄3) %",
+    "78 ¾ %",
+    "100 %",
+    "more than 100 % (some liquid will still be left in the bowl)"
+   ],
+   "answer": "100 %",
+   "why": "With radius 1.5 times height, the cylinder's volume is (2/3) pi r cubed, exactly the hemisphere's."
+  },
+  {
+   "id": "pyq-1999-944098",
+   "chapter": "03-basic-numeracy",
+   "kind": "pyq",
+   "upsc": "1999",
+   "stem": "At a given time, two players are standing on a play-field. The cartesian coordinates of their locations are (20, 60) and (-40, -20) units. What is the distance between the players?",
+   "options": [
+    "60 units",
+    "80 units",
+    "100 units",
+    "140 units"
+   ],
+   "answer": "100 units",
+   "why": "The differences are 60 and 80 units, so the distance is 100."
+  },
+  {
+   "id": "pyq-1999-7d24cb",
+   "chapter": "03-basic-numeracy",
+   "kind": "pyq",
+   "upsc": "1999",
+   "stem": "The area of an ellipse is twice that of a circle. The major diameter of the ellipse is twice that of the minor diameter. The radius of the circle is",
+   "options": [
+    "50% of minor diameter of the ellipse",
+    "50% of major diameter of the ellipse",
+    "minor diameter of the ellipse",
+    "major diameter of the ellipse"
+   ],
+   "answer": "50% of minor diameter of the ellipse",
+   "why": "With semi-axes 2b and b, the ellipse area 2 pi b squared equals twice pi R squared when R = b, half the minor diameter."
+  },
+  {
+   "id": "pyq-1999-a13c2e",
+   "chapter": "03-basic-numeracy",
+   "kind": "pyq",
+   "upsc": "1999",
+   "stem": "Amar, Akbar and Anthony are friends, being looked after by a matron Farah. Amar weighs 50% more than Akbar and Anthony weigh 25% less than Amar. Farah weighs a third of the combined weight of the three boys. All four together weigh 232 kg. The correct arrangement of the persons in the ascending order of their weights is",
+   "options": [
+    "Anthony, Akbar, Farah, Amar",
+    "Anthony, Akbar, Amar, Farah",
+    "Akbar, Anthony, Amar, Farah",
+    "Akbar, Anthony, Farah, Amar"
+   ],
+   "answer": "Akbar, Anthony, Farah, Amar",
+   "why": "Taking Akbar as 48 kg: Anthony 54, Farah 58, Amar 72; total 232."
+  },
+  {
+   "id": "pyq-1998-0977d1",
+   "chapter": "02-logical-reasoning",
+   "kind": "pyq",
+   "upsc": "1998",
+   "stem": "Examine the following three statements:",
+   "statements": [
+    "Processed meat is a perishable food.",
+    "All perishable foods are packed in sealed tins.",
+    "Sealed tins sometimes do not contain processed meat."
+   ],
+   "tail": "Which one of the following inferences can be drawn from the above statements?",
+   "options": [
+    "Sealed tins always contain perishable food",
+    "Processed meat is sometimes not packed in sealed tins",
+    "Processed meat is always packed in sealed tins",
+    "Non-perishable foods are never packed in sealed tins"
+   ],
+   "answer": "Processed meat is always packed in sealed tins",
+   "why": "Processed meat is perishable and every perishable food is in sealed tins.",
+   "numbering": "roman"
+  },
+  {
+   "id": "pyq-1998-5f6f6f",
+   "chapter": "03-basic-numeracy",
+   "kind": "pyq",
+   "upsc": "1998",
+   "stem": "LMNOP is a semi-circle with centre at R and diameter LP; LSR and RQP are also semi-circles with centres at T and U and diameters LR = RP = 1⁄2 LP. The ratio of perimeters of LMNOP and LSRQP is",
+   "options": [
+    "0.75 : 1",
+    "1 : 1",
+    "1 : 0.75",
+    "1.25 : 1"
+   ],
+   "answer": "1 : 1",
+   "why": "The large semicircle's arc is pi x LP/2, and the two small arcs together are also pi x LP/2."
+  },
+  {
+   "id": "pyq-1998-1fd0b9",
+   "chapter": "03-basic-numeracy",
+   "kind": "pyq",
+   "upsc": "1998",
+   "stem": "A man purchases two clocks A and B at a total cost of Rs 650. He sells A with 20% profit and B at a loss of 25% and gets the same selling price for both the clocks. What are the purchasing prices of A and B respectively?",
+   "options": [
+    "Rs 225; Rs 425",
+    "Rs 250; Rs 400",
+    "Rs 275; Rs 375",
+    "Rs 300; Rs 350"
+   ],
+   "answer": "Rs 250; Rs 400",
+   "why": "1.2A = 0.75B and A + B = 650 give A = 250 and B = 400."
+  },
+  {
+   "id": "pyq-1998-539809",
+   "chapter": "03-basic-numeracy",
+   "kind": "pyq",
+   "upsc": "1998",
+   "stem": "If 15 pumps of equal capacity can fill a tank in 7 days, then how many extra pumps will be required to fill the tank in 5 days?",
+   "options": [
+    "6",
+    "7",
+    "14",
+    "21"
+   ],
+   "answer": "6",
+   "why": "The job is 105 pump-days, so 5 days need 21 pumps, 6 more."
+  },
+  {
+   "id": "pyq-1998-2079f7",
+   "chapter": "03-basic-numeracy",
+   "kind": "pyq",
+   "upsc": "1998",
+   "stem": "Out of the three annual examinations, each with a total of 500 marks, a student secured average marks of 45 % and 55 % in the first and second annual examinations. To have an overall average of 60 %, how many marks does the student need to secure in the third annual examination?",
+   "options": [
+    "450",
+    "400",
+    "350",
+    "300"
+   ],
+   "answer": "400",
+   "why": "He needs 900 of 1,500 marks; he has 225 + 275 = 500, so he needs 400."
+  },
+  {
+   "id": "pyq-1998-ef3363",
+   "chapter": "03-basic-numeracy",
+   "kind": "pyq",
+   "upsc": "1998",
+   "stem": "A square pond has 2 m sides and is 1 m deep. If it is to be enlarged, the depth remaining the same, into a circular pond with the diagonal of the square as diameter as shown in the figure, then what would be the volume of earth to be removed?",
+   "options": [
+    "(2π − 4) m³",
+    "(4π − 4) m³",
+    "(4π − 2) m³",
+    "(2π − 2) m³"
+   ],
+   "answer": "(2π − 4) m³",
+   "why": "The circle has radius root 2 and area 2 pi; subtract the square's 4 square m, times 1 m depth."
+  },
+  {
+   "id": "pyq-1998-8222cc",
+   "chapter": "03-basic-numeracy",
+   "kind": "pyq",
+   "upsc": "1998",
+   "stem": "One local and another express train were proceeding in the same direction on parallel tracks at 29 km/hour and 65 km/hour respectively. The driver of the former noticed that it took exactly 16 seconds for the faster train to pass by him. What is the length of the faster train?",
+   "options": [
+    "60 m",
+    "120 m",
+    "160 m",
+    "240 m"
+   ],
+   "answer": "160 m",
+   "why": "The relative speed is 36 km/h = 10 m/s; in 16 s that is 160 m."
+  },
+  {
+   "id": "pyq-1998-272b9b",
+   "chapter": "02-logical-reasoning",
+   "kind": "pyq",
+   "upsc": "1998",
+   "stem": "A, B, C, D, E and F, not necessarily in that order, are sitting on six chairs regularly placed around a round table. It is observed that A is between D and F, C is opposite D, and D and E are not on neighbouring chairs. Which one of the following pairs must be sitting on neighbouring chairs?",
+   "options": [
+    "A and B",
+    "C and E",
+    "B and F",
+    "A and C"
+   ],
+   "answer": "C and E",
+   "why": "With D, A, F together, C opposite D and E not beside D, the seating forces C to sit next to E."
+  },
+  {
+   "id": "pyq-1998-fca267",
+   "chapter": "02-logical-reasoning",
+   "kind": "pyq",
+   "upsc": "1998",
+   "stem": "If in a certain code SAND is VDQG and BIRD is ELUG, then what is the code for LOVE?",
+   "options": [
+    "PRYG",
+    "ORTG",
+    "NPUH",
+    "ORYH"
+   ],
+   "answer": "ORYH",
+   "why": "Each letter moves three places forward: L-O, O-R, V-Y, E-H."
+  },
+  {
+   "id": "pyq-1998-d6dfce",
+   "chapter": "03-basic-numeracy",
+   "kind": "pyq",
+   "upsc": "1998",
+   "stem": "In a family, a couple has a son and a daughter. The age of the father is three times that of his daughter and the age of the son is half of his mother. The wife is nine years younger to her husband and the brother is seven years older than his sister. What is the age of the mother?",
+   "options": [
+    "40 years",
+    "45 years",
+    "50 years",
+    "60 years"
+   ],
+   "answer": "60 years",
+   "why": "Daughter's age d: father 3d, mother 3d - 9, son d + 7 = half the mother's age; so d = 23 and the mother is 60."
+  },
+  {
+   "id": "pyq-1998-a9d763",
+   "chapter": "03-basic-numeracy",
+   "kind": "pyq",
+   "upsc": "1998",
+   "stem": "There are 50 students admitted to a nursery class. Some students can speak only English and some can speak only Hindi. Ten students can speak both English and Hindi. If the number of students who can speak English is 21, then how many students can speak only Hindi and how many can speak only English?",
+   "options": [
+    "21, 11 and 29 respectively",
+    "28, 18 and 22 respectively",
+    "37, 27 and 13 respectively",
+    "39, 29 and 11 respectively"
+   ],
+   "answer": "39, 29 and 11 respectively",
+   "why": "Only English = 21 - 10 = 11, only Hindi = 50 - 21 = 29, and Hindi speakers in all = 39."
+  },
+  {
+   "id": "pyq-1998-0fcc14",
+   "chapter": "03-basic-numeracy",
+   "kind": "pyq",
+   "upsc": "1998",
+   "stem": "An accurate clock shows the time as 3 :\n00. After the hour hand has moved 135°, the time would be",
+   "options": [
+    "7 : 30",
+    "6 : 30",
+    "8 : 00",
+    "9 : 30"
+   ],
+   "answer": "7 : 30",
+   "why": "The hour hand moves 30 degrees an hour, so 135 degrees is 4.5 hours after 3:00."
+  },
+  {
+   "id": "pyq-1998-29fcd8",
+   "chapter": "02-logical-reasoning",
+   "kind": "pyq",
+   "upsc": "1998",
+   "stem": "Examine the following statements:",
+   "statements": [
+    "All members of Mohan’s family are honest.",
+    "Some members of Mohan’s family are not employed.",
+    "Some employed persons are not honest.",
+    "Some honest persons are not employed."
+   ],
+   "tail": "Which of the following inferences can be drawn from the above statements?",
+   "options": [
+    "All members of Mohan’s family are employed",
+    "The employed members of Mohan’s family are honest",
+    "The honest members of Mohan’s family are not employed",
+    "The employed members of Mohan’s family are not honest"
+   ],
+   "answer": "The employed members of Mohan’s family are honest",
+   "why": "All of Mohan's family are honest, so any employed members are honest too.",
+   "numbering": "roman"
+  },
+  {
+   "id": "pyq-1998-28cd41",
+   "chapter": "02-logical-reasoning",
+   "kind": "pyq",
+   "upsc": "1998",
+   "stem": "A, B, C, D, E, F and G are members of a family consisting of 4 adults and 3 children, two of whom, F and G, are girls. A and D are brothers and A is a doctor. E is an engineer married to one of the brothers and has two children. B is married to D and G is their child. Who is C?",
+   "options": [
+    "G’s brother",
+    "F’s father",
+    "E’s daughter",
+    "A’s son"
+   ],
+   "answer": "A’s son",
+   "why": "E and A have two children, F and C, and G is the child of D and B; as F and G are the girls, C is A's son."
+  },
+  {
+   "id": "pyq-1997-f3141c",
+   "chapter": "03-basic-numeracy",
+   "kind": "pyq",
+   "upsc": "1997",
+   "stem": "A rectangular plot of lawn shown in the figure has dimensions x and y and is surrounded by a gravel pathway of width 2 m. What is the total area of the pathway? The original figure is not available for this question.",
+   "options": [
+    "2x + 2y + 4",
+    "2x + 2y + 8",
+    "4x + 4y + 8",
+    "4x + 4y + 16"
+   ],
+   "answer": "4x + 4y + 16",
+   "why": "The outer rectangle is (x + 4) by (y + 4); subtract the lawn xy to get 4x + 4y + 16."
+  },
+  {
+   "id": "pyq-1997-dc3ffc",
+   "chapter": "03-basic-numeracy",
+   "kind": "pyq",
+   "upsc": "1997",
+   "stem": "The average monthly income of a person in a certain family of 5 is Rs. 1000. What will be the monthly average income of a person in the same family if the income of one person increased by Rs. 12,000 per year?",
+   "options": [
+    "Rs. 1200",
+    "Rs. 1600",
+    "Rs. 2000",
+    "Rs. 3400"
+   ],
+   "answer": "Rs. 1200",
+   "why": "Rs 12,000 a year is Rs 1,000 a month more for the family, or Rs 200 more per head."
+  },
+  {
+   "id": "pyq-1997-5e56fe",
+   "chapter": "02-logical-reasoning",
+   "kind": "pyq",
+   "upsc": "1997",
+   "stem": "In the series POQ, SRT, VUW, ?, the blank space refers to",
+   "options": [
+    "XYZ",
+    "XZY",
+    "YXZ",
+    "YZX"
+   ],
+   "answer": "YXZ",
+   "why": "In each group the middle letter is one before the first and the last is one after it: Y, X, Z."
+  },
+  {
+   "id": "pyq-1997-20af5f",
+   "chapter": "03-basic-numeracy",
+   "kind": "pyq",
+   "upsc": "1997",
+   "stem": "When three coins are tossed together the probability that all coins have the same face up is",
+   "options": [
+    "1/3",
+    "1/6",
+    "1/8",
+    "None of these"
+   ],
+   "answer": "None of these",
+   "why": "All heads or all tails is 2 of 8 outcomes, i.e. 1/4, which is not listed."
+  },
+  {
+   "id": "pyq-1997-f0e908",
+   "chapter": "03-basic-numeracy",
+   "kind": "pyq",
+   "upsc": "1997",
+   "stem": "If the number representing volume and surface area of a cube are equal, then the length of the edge of the cube in terms of the unit of measurement will be",
+   "options": [
+    "3",
+    "4",
+    "5",
+    "6"
+   ],
+   "answer": "6",
+   "why": "s cubed = 6 s squared gives s = 6."
+  },
+  {
+   "id": "pyq-1997-435c18",
+   "chapter": "03-basic-numeracy",
+   "kind": "pyq",
+   "upsc": "1997",
+   "stem": "The length, breadth and height of a room are l, b and h respectively. The perimeter of the ceiling expressed as a percentage of the total area of the four walls is",
+   "options": [
+    "100 h",
+    "100/h",
+    "h",
+    "h/100"
+   ],
+   "answer": "100/h",
+   "why": "Ceiling perimeter 2(l + b) over wall area 2h(l + b), times 100, is 100/h."
+  },
+  {
+   "id": "pyq-1997-0ff4bc",
+   "chapter": "02-logical-reasoning",
+   "kind": "pyq",
+   "upsc": "1997",
+   "stem": "In a group of persons travelling in a bus, 6 persons can speak Tamil, 15 can speak Hindi and 6 can speak Gujarati. In that group none can speak any other language. If 2 persons in the group can speak two languages and one person can speak all the three languages, then how many persons are there in the group?",
+   "options": [
+    "21",
+    "22",
+    "23",
+    "24"
+   ],
+   "answer": "23",
+   "why": "Total = 6 + 15 + 6 minus 2 for the two-language speakers minus 2 for the one who speaks all three."
+  },
+  {
+   "id": "pyq-1997-586543",
+   "chapter": "03-basic-numeracy",
+   "kind": "pyq",
+   "upsc": "1997",
+   "stem": "The number of times in a day the Hour hand and the Minute hand of a clock at right angles is",
+   "options": [
+    "44",
+    "48",
+    "24",
+    "12"
+   ],
+   "answer": "44",
+   "why": "The hands are at right angles 22 times in 12 hours, so 44 times a day."
+  },
+  {
+   "id": "pyq-1996-f97e54",
+   "chapter": "02-logical-reasoning",
+   "kind": "pyq",
+   "upsc": "1996",
+   "stem": "Examine the following statements:",
+   "statements": [
+    "George attends Music classes on Monday.",
+    "He attends Mathematics classes on Wednesday.",
+    "His Literature classes are not on Friday.",
+    "He attends History classes on the day following the day of his Mathematics classes.",
+    "On Tuesday, he attends his Sports classes. If he attends just one subject in a day and his Sunday is free, then he is also free on"
+   ],
+   "options": [
+    "Monday",
+    "Thursday",
+    "Saturday",
+    "Friday"
+   ],
+   "answer": "Friday",
+   "why": "Music, sports, maths and history fill Monday to Thursday; literature cannot be Friday, so it is Saturday and Friday is free.",
+   "numbering": "roman"
+  },
+  {
+   "id": "pyq-1996-eebe5f",
+   "chapter": "03-basic-numeracy",
+   "kind": "pyq",
+   "upsc": "1996",
+   "stem": "Consider the following figures: (i) a rectangle 4 cm × 9 cm (ii) a square of side 6 cm (iii) a right-angled triangle with base 8 cm and height 9 cm Which one of the following conclusions can be drawn from these figures?",
+   "options": [
+    "The areas of the three figures are all different",
+    "The areas of all the three figures are equal",
+    "The perimeters of the three figures are equal",
+    "The perimeters of figures I and II are equal"
+   ],
+   "answer": "The areas of all the three figures are equal",
+   "why": "Each figure has an area of 36 square cm."
+  },
+  {
+   "id": "pyq-1996-07df0b",
+   "chapter": "03-basic-numeracy",
+   "kind": "pyq",
+   "upsc": "1996",
+   "stem": "In an accurate clock, over a period of 2 hours 20 minutes, the minute hand will move over",
+   "options": [
+    "520°",
+    "320°",
+    "840°",
+    "140°"
+   ],
+   "answer": "840°",
+   "why": "The minute hand turns 6 degrees a minute; 140 minutes give 840 degrees."
+  },
+  {
+   "id": "pyq-1996-1a7023",
+   "chapter": "02-logical-reasoning",
+   "kind": "pyq",
+   "upsc": "1996",
+   "stem": "Two important characteristics of a hypothesis are that it should be testable and that it should be stated in a manner that it can be refuted. Which one of the following hypotheses fulfils these characteristics?",
+   "options": [
+    "Intelligent persons have good memory",
+    "Some birds are animals",
+    "Some businessmen are dishonest",
+    "All men are mortal"
+   ],
+   "answer": "Intelligent persons have good memory",
+   "why": "\"Intelligent persons have good memory\" can be tested and shown false; the others are true by definition or too vague."
+  },
+  {
+   "id": "pyq-1996-e4bacf",
+   "chapter": "03-basic-numeracy",
+   "kind": "pyq",
+   "upsc": "1996",
+   "stem": "If the price of a television set is increased by 25%, then by what percentage should the new price be reduced to bring the price back to the original level?",
+   "options": [
+    "15%",
+    "25%",
+    "20%",
+    "30%"
+   ],
+   "answer": "20%",
+   "why": "To go from 125 back to 100 is a cut of 25/125 = 20%."
+  },
+  {
+   "id": "pyq-1996-964a3f",
+   "chapter": "03-basic-numeracy",
+   "kind": "pyq",
+   "upsc": "1996",
+   "stem": "If A = x² − y², B = 20 and x + y = 10, then",
+   "options": [
+    "A is greater than B",
+    "B is greater than A",
+    "A is equal to B",
+    "It is not possible to compare A and B as the data provided is inadequate"
+   ],
+   "answer": "It is not possible to compare A and B as the data provided is inadequate",
+   "why": "A = (x + y)(x - y) = 10(x - y), and x - y is not known."
+  },
+  {
+   "id": "pyq-1996-5fa860",
+   "chapter": "02-logical-reasoning",
+   "kind": "pyq",
+   "upsc": "1996",
+   "stem": "Six roads lead to a country. They may be indicated by letters X, Y, Z and digits 1, 2,\n3. When there is storm, Y is blocked. When there are floods X, 1 and 2 will be affected. When road 1 is blocked, Z also is blocked. At a time when there are floods and a storm also blows, which road(s) can be used?",
+   "options": [
+    "Z and 2",
+    "Only Z",
+    "Only 3",
+    "Only Y"
+   ],
+   "answer": "Only 3",
+   "why": "Floods close X, 1 and 2, a storm closes Y, and with road 1 shut Z is shut too; only road 3 stays open."
+  },
+  {
+   "id": "pyq-1996-141767",
+   "chapter": "03-basic-numeracy",
+   "kind": "pyq",
+   "upsc": "1996",
+   "stem": "When the frequency distribution is normal",
+   "options": [
+    "median, mode and mean are all different from one another",
+    "mean, mode and median are identical",
+    "mean is greater than mode",
+    "mean is greater than median"
+   ],
+   "answer": "mean, mode and median are identical",
+   "why": "A normal curve is symmetric, so mean, median and mode coincide."
+  },
+  {
+   "id": "pyq-1996-1349fb",
+   "chapter": "02-logical-reasoning",
+   "kind": "pyq",
+   "upsc": "1996",
+   "stem": "The next pair of letters in the series AZ, CX, FU, ...... is",
+   "options": [
+    "JQ",
+    "KP",
+    "IR",
+    "IV"
+   ],
+   "answer": "JQ",
+   "why": "The first letters step forward by 2, 3, 4 (A, C, F, J) and the second letters step back by 2, 3, 4 (Z, X, U, Q)."
+  },
+  {
+   "id": "pyq-1996-5c821f",
+   "chapter": "03-basic-numeracy",
+   "kind": "pyq",
+   "upsc": "1996",
+   "stem": "The average of X1, X2 and X3 is 14. Twice the sum of X2 and X3 is 30. What is the value of X1?",
+   "options": [
+    "20",
+    "27",
+    "16",
+    "12"
+   ],
+   "answer": "27",
+   "why": "The three add to 42 and X2 + X3 = 15, so X1 = 27."
+  },
+  {
+   "id": "pyq-1996-1be9c8",
+   "chapter": "03-basic-numeracy",
+   "kind": "pyq",
+   "upsc": "1996",
+   "stem": "A rectangle has a perimeter of 50 metres. If its length is 13 metres more than its breadth, then its area is",
+   "options": [
+    "124 m²",
+    "144 m²",
+    "114 m²",
+    "104 m²"
+   ],
+   "answer": "114 m²",
+   "why": "Length + breadth = 25 and the difference is 13, so the sides are 19 and 6."
+  },
+  {
+   "id": "pyq-1996-28f8d5",
+   "chapter": "03-basic-numeracy",
+   "kind": "pyq",
+   "upsc": "1996",
+   "stem": "Two packs of cards are thoroughly mixed and shuffled and two cards are drawn at random, one after the other. What is the probability that both of them are Jacks?",
+   "options": [
+    "1/13",
+    "2/13",
+    "7/1339",
+    "1/169"
+   ],
+   "answer": "7/1339",
+   "why": "There are 8 jacks in 104 cards: (8/104) x (7/103) = 7/1339."
+  },
+  {
+   "id": "pyq-1995-b99c2b",
+   "chapter": "02-logical-reasoning",
+   "kind": "pyq",
+   "upsc": "1995",
+   "stem": "Examine the following statements:",
+   "statements": [
+    "All children are inquisitive.",
+    "Some children are inquisitive.",
+    "No children are inquisitive.",
+    "Some children are not inquisitive. Among these statements, the two statements which cannot both be true simultaneously but can both be false would be"
+   ],
+   "options": [
+    "I and III",
+    "I and IV",
+    "II and III",
+    "III and IV"
+   ],
+   "answer": "I and III",
+   "why": "\"All children are inquisitive\" and \"No children are inquisitive\" cannot both be true, but both are false if only some are.",
+   "numbering": "roman"
+  },
+  {
+   "id": "pyq-1995-9e43ed",
+   "chapter": "03-basic-numeracy",
+   "kind": "pyq",
+   "upsc": "1995",
+   "stem": "Consider the series given below: 4/12/95, 1/1/96, 29/1/96, 26/2/96... The next term of the series is",
+   "options": [
+    "24/3/96",
+    "25/3/96",
+    "26/3/96",
+    "27/3/96"
+   ],
+   "answer": "25/3/96",
+   "why": "Each date is 28 days after the last; 1996 was a leap year, so 26 February + 28 days is 25 March."
+  },
+  {
+   "id": "pyq-1995-bb9b2f",
+   "chapter": "03-basic-numeracy",
+   "kind": "pyq",
+   "upsc": "1995",
+   "stem": "In track meets both 100 yards and 100 metres are used as distances. By how many metres is 100 metres longer than 100 yards?",
+   "options": [
+    "0.856 m",
+    "8.56 m",
+    "0.0856 m",
+    "1.0 m"
+   ],
+   "answer": "8.56 m",
+   "why": "100 yards is 91.44 m."
+  },
+  {
+   "id": "pyq-1995-041fe4",
+   "chapter": "02-logical-reasoning",
+   "kind": "pyq",
+   "upsc": "1995",
+   "stem": "Examine the following statements: I watch TV only if I am bored. I am never bored when I have my brother’s company. Whenever I go to the theatre, I take my brother along. Which one of the following conclusions is valid in the context of the above statements?",
+   "options": [
+    "If I am bored, I watch TV",
+    "If I am bored, I seek my brother’s company",
+    "If I am not with my brother, then I watch TV",
+    "If I am not bored, I do not watch TV"
+   ],
+   "answer": "If I am not bored, I do not watch TV",
+   "why": "\"I watch TV only if I am bored\" means that when I am not bored I do not watch TV."
+  },
+  {
+   "id": "pyq-1995-3f7d09",
+   "chapter": "03-basic-numeracy",
+   "kind": "pyq",
+   "upsc": "1995",
+   "stem": "A person travelled from one place to another at an average speed of 40 kilometres/hour and back to the original place at an average speed of 50 kilometres/hour. What is his average speed in kilometres/hour during the entire roundtrip?",
+   "options": [
+    "45",
+    "20",
+    "400/9",
+    "Impossible to find out unless the distance between the two places is known"
+   ],
+   "answer": "400/9",
+   "why": "For equal distances the average speed is 2 x 40 x 50 / 90 = 400/9 km/h."
+  },
+  {
+   "id": "pyq-1995-8adc91",
+   "chapter": "03-basic-numeracy",
+   "kind": "pyq",
+   "upsc": "1995",
+   "stem": "A rectangular sump of dimensions 6 m × 5 m × 4 m is to be built by using bricks to make the outer dimension 6.2 m × 5.2 m × 4.2 m. Approximately how many bricks of size 20 cm × 10 cm × 5 cm are required to build the sump for storing water?",
+   "options": [
+    "1500",
+    "3000",
+    "15000",
+    "30000"
+   ],
+   "answer": "15000",
+   "why": "The brick shell is about 15.4 cubic metres and each brick is 0.001 cubic metre."
+  },
+  {
+   "id": "pyq-1995-3522de",
+   "chapter": "03-basic-numeracy",
+   "kind": "pyq",
+   "upsc": "1995",
+   "stem": "A thief running at 8 km/hr is chased by a policeman whose speed is 10 km/hr. If the thief is 100 metres ahead of the policeman, then the time required for the policeman to catch the thief will be",
+   "options": [
+    "2 minutes",
+    "6 minutes",
+    "10 minutes",
+    "3 minutes"
+   ],
+   "answer": "3 minutes",
+   "why": "The policeman gains 2 km/h and must close 0.1 km: 0.05 hour = 3 minutes."
+  },
+  {
+   "id": "pyq-1995-0008d1",
+   "chapter": "03-basic-numeracy",
+   "kind": "pyq",
+   "upsc": "1995",
+   "stem": "In the Cartesian plane four points P, Q, R, S have coordinates (1, 1), (4, 2), (4, 4) and (1, 4). The area of the quadrilateral PQRS is",
+   "options": [
+    "9",
+    "7.5",
+    "4.5",
+    "Impossible to find unless the lengths of the diagonals are known"
+   ],
+   "answer": "7.5",
+   "why": "By the shoelace formula, the area of (1,1), (4,2), (4,4), (1,4) is 7.5."
+  },
+  {
+   "id": "pyq-1995-4a6772",
+   "chapter": "03-basic-numeracy",
+   "kind": "pyq",
+   "upsc": "1995",
+   "stem": "Out of a total of 120 musicians in a club, 5 % can play all the three instruments—guitar, violin and flute. It so happens that the number of musicians who can play any two and only two of the above instruments is 30. The number of musicians who can play the guitar alone is 40. What is the total number of those who can play violin alone or flute alone?",
+   "options": [
+    "45",
+    "44",
+    "38",
+    "30"
+   ],
+   "answer": "44",
+   "why": "6 play all three, 30 exactly two and 40 guitar alone, leaving 44 who play only violin or only flute."
+  },
+  {
+   "id": "pyq-1995-33cbba",
+   "chapter": "02-logical-reasoning",
+   "kind": "pyq",
+   "upsc": "1995",
+   "stem": "Which of the following can be inferred from the statement that “Either John is stupid or John is lazy”?",
+   "statements": [
+    "John is lazy / therefore, John is not stupid.",
+    "John is not lazy / therefore, John is stupid.",
+    "John is not stupid / therefore, John is lazy.",
+    "John is stupid / therefore, John is not lazy."
+   ],
+   "tail": "Choose the correct answer from the codes given below:",
+   "options": [
+    "I and II",
+    "II and III",
+    "III and IV",
+    "I and IV"
+   ],
+   "answer": "II and III",
+   "why": "If at least one of the two holds, denying one forces the other: not lazy means stupid, and not stupid means lazy.",
+   "numbering": "roman"
+  },
+  {
+   "id": "5df63682b7",
+   "chapter": "01-reading-comprehension",
+   "kind": "original",
+   "stem": "Passage: \"When tomato prices crash at harvest, villages that sell only fresh tomatoes earn very little. Villages that built small cold rooms, or turned part of the crop into puree, held their stock until prices recovered.\" Which is the most logical inference from the passage?",
+   "options": [
+    "Storage and processing can shield farm incomes from harvest-time price falls",
+    "Tomato farming should be given up",
+    "Cold rooms raise tomato yields",
+    "Prices never recover after the harvest"
+   ],
+   "answer": "Storage and processing can shield farm incomes from harvest-time price falls",
+   "why": "The passage says nothing about yields or giving up the crop; it contrasts villages that could wait with those that could not.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "d57f6a1d54",
+   "chapter": "01-reading-comprehension",
+   "kind": "original",
+   "stem": "Passage: \"Many welfare laws fail not because they are badly written but because the officials who must carry them out are never trained, and the offices that run them are never given enough money.\" The passage most strongly implies that",
+   "options": [
+    "the capacity to implement a law matters as much as its wording",
+    "stronger laws always fix social problems",
+    "training officials is a waste of money",
+    "funding has little effect on outcomes"
+   ],
+   "answer": "the capacity to implement a law matters as much as its wording",
+   "why": "The passage blames weak delivery, not weak drafting; the other options contradict it.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "70ffe2b6cc",
+   "chapter": "01-reading-comprehension",
+   "kind": "original",
+   "stem": "Passage: \"The city should build dedicated bus lanes, because faster buses will pull many commuters out of their cars.\" Which assumption does this argument make?",
+   "options": [
+    "Commuters choose how to travel partly on travel time",
+    "Buses are cheaper to build than roads",
+    "Most commuters already use buses",
+    "Cars cause all city pollution"
+   ],
+   "answer": "Commuters choose how to travel partly on travel time",
+   "why": "The claim only works if speeding up buses changes people's choices; the other options are not needed for it.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "8f3cb79492",
+   "chapter": "01-reading-comprehension",
+   "kind": "original",
+   "stem": "Passage: \"In many districts the water table keeps falling. Because electricity for farm pumps is free, farmers have little reason to pump less than what the rains put back into the ground.\" The author would most likely agree that",
+   "options": [
+    "the way power is priced affects how much groundwater is used",
+    "farmers should stop irrigating altogether",
+    "rainfall in these districts has stopped",
+    "groundwater can never be recharged"
+   ],
+   "answer": "the way power is priced affects how much groundwater is used",
+   "why": "The author links free power to over-pumping; the extreme options go far beyond what is said.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "538b0bf698",
+   "chapter": "01-reading-comprehension",
+   "kind": "original",
+   "stem": "Passage: \"A child who reads a story in her own language first understands the ideas; later she can carry those ideas into a second language. A child taught only in an unfamiliar language often learns to repeat words without grasping them.\" What is the central idea?",
+   "options": [
+    "Learning first in the mother tongue helps real understanding",
+    "Second languages should not be taught",
+    "Repeating words is the best way to learn",
+    "Children cannot learn two languages"
+   ],
+   "answer": "Learning first in the mother tongue helps real understanding",
+   "why": "The passage supports a second language later; it warns only against starting in an unfamiliar one.",
+   "difficulty": "easy"
+  },
+  {
+   "id": "6788faaae8",
+   "chapter": "02-logical-reasoning",
+   "kind": "original",
+   "stem": "Statements: All pens are books. Some books are bags. Conclusions: I. Some pens are bags. II. Some bags are books. Which conclusion follows?",
+   "options": [
+    "Only I",
+    "Only II",
+    "Both I and II",
+    "Neither I nor II"
+   ],
+   "answer": "Only II",
+   "why": "II just reverses \"some books are bags\"; the pens may sit in the part of books that holds no bags.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "db8576176e",
+   "chapter": "02-logical-reasoning",
+   "kind": "original",
+   "stem": "Statements: All cats are dogs. No dog is a rat. Conclusions: I. No cat is a rat. II. Some rats are cats. Which conclusion follows?",
+   "options": [
+    "Only I",
+    "Only II",
+    "Both I and II",
+    "Neither I nor II"
+   ],
+   "answer": "Only I",
+   "why": "Cats lie wholly inside dogs, and dogs share nothing with rats, so cats share nothing with rats.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "5f201b734f",
+   "chapter": "02-logical-reasoning",
+   "kind": "original",
+   "stem": "Statements: Some doctors are teachers. All teachers are poets. Conclusions: I. Some doctors are poets. II. All poets are teachers. Which conclusion follows?",
+   "options": [
+    "Only I",
+    "Only II",
+    "Both I and II",
+    "Neither I nor II"
+   ],
+   "answer": "Only I",
+   "why": "The doctors who teach are also poets; \"all teachers are poets\" cannot be reversed into \"all poets are teachers\".",
+   "difficulty": "medium"
+  },
+  {
+   "id": "796c7a042d",
+   "chapter": "02-logical-reasoning",
+   "kind": "original",
+   "stem": "Pointing to a man, Rina says, \"He is the son of my mother's only brother.\" How is the man related to Rina?",
+   "options": [
+    "Cousin",
+    "Brother",
+    "Nephew",
+    "Uncle"
+   ],
+   "answer": "Cousin",
+   "why": "Her mother's brother is her maternal uncle, and his son is her cousin.",
+   "difficulty": "easy"
+  },
+  {
+   "id": "8029546ebe",
+   "chapter": "02-logical-reasoning",
+   "kind": "original",
+   "stem": "A is B's sister. C is B's mother. D is C's father. How is A related to D?",
+   "options": [
+    "Granddaughter",
+    "Daughter",
+    "Grandmother",
+    "Niece"
+   ],
+   "answer": "Granddaughter",
+   "why": "A is C's daughter, and C is D's child, so A is D's granddaughter.",
+   "difficulty": "easy"
+  },
+  {
+   "id": "588c99adbb",
+   "chapter": "02-logical-reasoning",
+   "kind": "original",
+   "stem": "Mohan walks 5 km north, turns right and walks 3 km, then turns right again and walks 9 km. How far is he now from his starting point?",
+   "options": [
+    "5 km",
+    "7 km",
+    "4 km",
+    "17 km"
+   ],
+   "answer": "5 km",
+   "why": "He ends 4 km south and 3 km east of the start; the straight-line distance is the 3-4-5 triangle's 5 km.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "8be873556c",
+   "chapter": "02-logical-reasoning",
+   "kind": "original",
+   "stem": "A man facing north turns 90 degrees clockwise, then 180 degrees anticlockwise, then 45 degrees clockwise. Which direction does he face now?",
+   "options": [
+    "North-west",
+    "North-east",
+    "South-west",
+    "West"
+   ],
+   "answer": "North-west",
+   "why": "Net turn is 90 - 180 + 45 = 45 degrees anticlockwise from north.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "f4f55b5e14",
+   "chapter": "02-logical-reasoning",
+   "kind": "original",
+   "stem": "Early one morning, a man's shadow falls exactly to his right. Which direction is he facing?",
+   "options": [
+    "South",
+    "North",
+    "East",
+    "West"
+   ],
+   "answer": "South",
+   "why": "The morning sun is in the east, so shadows point west; west is on your right only when you face south.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "b93d851805",
+   "chapter": "02-logical-reasoning",
+   "kind": "original",
+   "stem": "If CAT is written as DBU in a code, how is DOG written in that code?",
+   "options": [
+    "EPH",
+    "EPG",
+    "CNF",
+    "FQI"
+   ],
+   "answer": "EPH",
+   "why": "Each letter moves one step forward in the alphabet.",
+   "difficulty": "easy"
+  },
+  {
+   "id": "6327c3847d",
+   "chapter": "02-logical-reasoning",
+   "kind": "original",
+   "stem": "In a code, MANGO is written as KYLEM. How is APPLE written in that code?",
+   "options": [
+    "YNNJC",
+    "YNNKC",
+    "ZOOKD",
+    "CRRNG"
+   ],
+   "answer": "YNNJC",
+   "why": "Each letter moves two steps back, wrapping from A to Y.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "ffc7342b0c",
+   "chapter": "02-logical-reasoning",
+   "kind": "original",
+   "stem": "Find the next number: 2, 6, 12, 20, 30, ?",
+   "options": [
+    "42",
+    "40",
+    "36",
+    "44"
+   ],
+   "answer": "42",
+   "why": "The gaps grow 4, 6, 8, 10, so the next gap is 12 (each term is n x (n + 1)).",
+   "difficulty": "easy"
+  },
+  {
+   "id": "e60a957070",
+   "chapter": "02-logical-reasoning",
+   "kind": "original",
+   "stem": "Find the next number: 3, 5, 9, 17, 33, ?",
+   "options": [
+    "65",
+    "64",
+    "49",
+    "66"
+   ],
+   "answer": "65",
+   "why": "Each term is double the previous one minus 1.",
+   "difficulty": "easy"
+  },
+  {
+   "id": "017fcbf85c",
+   "chapter": "02-logical-reasoning",
+   "kind": "original",
+   "stem": "Find the next letter: A, C, F, J, O, ?",
+   "options": [
+    "U",
+    "T",
+    "V",
+    "S"
+   ],
+   "answer": "U",
+   "why": "The gaps are 2, 3, 4, 5, so the next gap is 6 and O + 6 = U.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "626c188ffd",
+   "chapter": "02-logical-reasoning",
+   "kind": "original",
+   "stem": "Find the next number: 1, 4, 27, 256, ?",
+   "options": [
+    "3125",
+    "625",
+    "1024",
+    "3025"
+   ],
+   "answer": "3125",
+   "why": "The terms are 1 to the 1, 2 squared, 3 cubed, 4 to the 4th, so next is 5 to the 5th.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "a23063443c",
+   "chapter": "02-logical-reasoning",
+   "kind": "original",
+   "stem": "Five friends P, Q, R, S and T sit in a row facing north. R is in the middle and P is at the left end. Q is immediately to the right of R, and T does not sit next to P. Who sits second from the left?",
+   "options": [
+    "S",
+    "T",
+    "Q",
+    "R"
+   ],
+   "answer": "S",
+   "why": "P is 1st, R 3rd, Q 4th; T cannot be 2nd, so T is 5th and S is 2nd.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "ba45971a74",
+   "chapter": "02-logical-reasoning",
+   "kind": "original",
+   "stem": "In a class of 40 students, Ravi is 12th from the top. What is his rank from the bottom?",
+   "options": [
+    "29th",
+    "28th",
+    "30th",
+    "27th"
+   ],
+   "answer": "29th",
+   "why": "Rank from bottom = total - rank from top + 1 = 40 - 12 + 1.",
+   "difficulty": "easy"
+  },
+  {
+   "id": "04c3aae104",
+   "chapter": "02-logical-reasoning",
+   "kind": "original",
+   "stem": "A is taller than B, C is shorter than B, and D is taller than A. Who is the second tallest?",
+   "options": [
+    "A",
+    "B",
+    "D",
+    "C"
+   ],
+   "answer": "A",
+   "why": "The order from tallest is D, A, B, C.",
+   "difficulty": "easy"
+  },
+  {
+   "id": "0722163dc2",
+   "chapter": "02-logical-reasoning",
+   "kind": "original",
+   "stem": "Today is Tuesday. What day of the week will it be 100 days from today?",
+   "options": [
+    "Thursday",
+    "Wednesday",
+    "Friday",
+    "Saturday"
+   ],
+   "answer": "Thursday",
+   "why": "100 days = 14 weeks and 2 days, so move two days on from Tuesday.",
+   "difficulty": "easy"
+  },
+  {
+   "id": "0076e9f994",
+   "chapter": "02-logical-reasoning",
+   "kind": "original",
+   "stem": "How many odd days (days left over after full weeks) are there in a leap year?",
+   "options": [
+    "2",
+    "1",
+    "0",
+    "3"
+   ],
+   "answer": "2",
+   "why": "366 = 52 x 7 + 2.",
+   "difficulty": "easy"
+  },
+  {
+   "id": "72771e2ff5",
+   "chapter": "02-logical-reasoning",
+   "kind": "original",
+   "stem": "What is X's age? Statement I: X is 4 years older than Y. Statement II: The ages of X and Y add up to 30. Which is true?",
+   "options": [
+    "Statement I alone is enough",
+    "Statement II alone is enough",
+    "Both statements together are needed",
+    "Even both together are not enough"
+   ],
+   "answer": "Both statements together are needed",
+   "why": "Together they give X + (X - 4) = 30, so X = 17; neither works alone.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "703cfacea3",
+   "chapter": "02-logical-reasoning",
+   "kind": "original",
+   "stem": "Is the integer n even? Statement I: 3n is even. Statement II: n + 2 is odd. Which is true?",
+   "options": [
+    "Statement I alone is enough",
+    "Statement II alone is enough",
+    "Either statement alone is enough",
+    "Both statements together are needed"
+   ],
+   "answer": "Either statement alone is enough",
+   "why": "I alone shows n is even; II alone shows n is odd. Each settles the yes-or-no question by itself.",
+   "difficulty": "hard"
+  },
+  {
+   "id": "55bb8b911a",
+   "chapter": "02-logical-reasoning",
+   "kind": "original",
+   "stem": "One of A, B and C broke a vase, and exactly one of their three statements is true. A says, \"I did not break it.\" B says, \"C broke it.\" C says, \"B is lying.\" Who broke the vase?",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "Cannot be determined"
+   ],
+   "answer": "A",
+   "why": "B's and C's statements contradict, so exactly one of them is true; A's must then be false, so A broke it.",
+   "difficulty": "hard"
+  },
+  {
+   "id": "3eb2b12165",
+   "chapter": "02-logical-reasoning",
+   "kind": "original",
+   "stem": "A wall clock shows 3:20. What time does its mirror image appear to show?",
+   "options": [
+    "8:40",
+    "9:40",
+    "8:20",
+    "9:20"
+   ],
+   "answer": "8:40",
+   "why": "For a mirror image, subtract the time from 11:60 (that is, 12:00): 11:60 - 3:20 = 8:40.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "fd18285cb4",
+   "chapter": "02-logical-reasoning",
+   "kind": "original",
+   "stem": "A wooden cube painted on all faces is cut into 27 equal small cubes. How many small cubes have paint on exactly two faces?",
+   "options": [
+    "12",
+    "8",
+    "6",
+    "1"
+   ],
+   "answer": "12",
+   "why": "Two-face cubes sit in the middle of each of the 12 edges; the 8 corners have three painted faces.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "f7d42bd4b1",
+   "chapter": "02-logical-reasoning",
+   "kind": "original",
+   "stem": "In a group of 60 people, 35 like tea, 30 like coffee and 10 like both. How many like neither?",
+   "options": [
+    "5",
+    "15",
+    "10",
+    "0"
+   ],
+   "answer": "5",
+   "why": "Tea or coffee = 35 + 30 - 10 = 55, leaving 5.",
+   "difficulty": "easy"
+  },
+  {
+   "id": "1cf310c14e",
+   "chapter": "03-basic-numeracy",
+   "kind": "original",
+   "stem": "What is the smallest number greater than 3 that leaves a remainder of 3 when divided by 4, 6 and 9?",
+   "options": [
+    "39",
+    "36",
+    "75",
+    "42"
+   ],
+   "answer": "39",
+   "why": "The LCM of 4, 6 and 9 is 36; add the common remainder 3 to get 39.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "1647453208",
+   "chapter": "03-basic-numeracy",
+   "kind": "original",
+   "stem": "How many whole numbers from 1 to 200 are divisible by 3 or by 5?",
+   "options": [
+    "93",
+    "106",
+    "80",
+    "99"
+   ],
+   "answer": "93",
+   "why": "66 multiples of 3 plus 40 of 5, minus 13 multiples of 15 counted twice, gives 93.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "77183029cd",
+   "chapter": "03-basic-numeracy",
+   "kind": "original",
+   "stem": "What is the unit digit of 7 raised to the power 45?",
+   "options": [
+    "7",
+    "9",
+    "3",
+    "1"
+   ],
+   "answer": "7",
+   "why": "Unit digits of powers of 7 repeat 7, 9, 3, 1; 45 leaves remainder 1 on division by 4, so the digit is 7.",
+   "difficulty": "easy"
+  },
+  {
+   "id": "63792e19ab",
+   "chapter": "03-basic-numeracy",
+   "kind": "original",
+   "stem": "The price of an item is raised by 20% and the new price is then cut by 20%. Compared with the original price, the final price is",
+   "options": [
+    "4% lower",
+    "unchanged",
+    "4% higher",
+    "2% lower"
+   ],
+   "answer": "4% lower",
+   "why": "1.2 x 0.8 = 0.96, so the price ends 4% below where it began.",
+   "difficulty": "easy"
+  },
+  {
+   "id": "ae78b9e7cd",
+   "chapter": "03-basic-numeracy",
+   "kind": "original",
+   "stem": "A's salary is 25% more than B's. By what percentage is B's salary less than A's?",
+   "options": [
+    "20%",
+    "25%",
+    "15%",
+    "22.5%"
+   ],
+   "answer": "20%",
+   "why": "If B earns 100, A earns 125; the gap of 25 is 20% of 125.",
+   "difficulty": "easy"
+  },
+  {
+   "id": "af38e41063",
+   "chapter": "03-basic-numeracy",
+   "kind": "original",
+   "stem": "The average of five numbers is 40. When one number is removed, the average of the rest is 38. The number removed is",
+   "options": [
+    "48",
+    "42",
+    "40",
+    "46"
+   ],
+   "answer": "48",
+   "why": "The total falls from 200 to 4 x 38 = 152, so the removed number is 48.",
+   "difficulty": "easy"
+  },
+  {
+   "id": "71cffa3e4b",
+   "chapter": "03-basic-numeracy",
+   "kind": "original",
+   "stem": "A train 240 m long runs at 72 km per hour. How long does it take to pass a signal pole?",
+   "options": [
+    "12 seconds",
+    "10 seconds",
+    "15 seconds",
+    "18 seconds"
+   ],
+   "answer": "12 seconds",
+   "why": "72 km per hour is 20 m per second; 240 / 20 = 12 seconds.",
+   "difficulty": "easy"
+  },
+  {
+   "id": "8f5c78a3d1",
+   "chapter": "03-basic-numeracy",
+   "kind": "original",
+   "stem": "The same train, 240 m long at 72 km per hour, crosses a platform 160 m long. How long does it take?",
+   "options": [
+    "20 seconds",
+    "12 seconds",
+    "8 seconds",
+    "24 seconds"
+   ],
+   "answer": "20 seconds",
+   "why": "It must cover its own length plus the platform, 400 m, at 20 m per second.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "52770c59c3",
+   "chapter": "03-basic-numeracy",
+   "kind": "original",
+   "stem": "A can finish a job in 12 days and B in 18 days. Working together, they finish it in",
+   "options": [
+    "7.2 days",
+    "7.5 days",
+    "6 days",
+    "15 days"
+   ],
+   "answer": "7.2 days",
+   "why": "Together they do 1/12 + 1/18 = 5/36 of the job a day, so 36/5 = 7.2 days.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "d0921b47ba",
+   "chapter": "03-basic-numeracy",
+   "kind": "original",
+   "stem": "A pipe fills a tank in 6 hours, but a leak alone would empty the full tank in 9 hours. With both working, the empty tank fills in",
+   "options": [
+    "18 hours",
+    "15 hours",
+    "3 hours",
+    "12 hours"
+   ],
+   "answer": "18 hours",
+   "why": "Net filling per hour is 1/6 - 1/9 = 1/18 of the tank.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "124cbb7c69",
+   "chapter": "03-basic-numeracy",
+   "kind": "original",
+   "stem": "If a : b = 2 : 3 and b : c = 4 : 5, then a : b : c is",
+   "options": [
+    "8 : 12 : 15",
+    "2 : 3 : 5",
+    "8 : 12 : 5",
+    "6 : 12 : 15"
+   ],
+   "answer": "8 : 12 : 15",
+   "why": "Make b the same in both ratios: 2:3 becomes 8:12 and 4:5 becomes 12:15.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "bdd8278915",
+   "chapter": "03-basic-numeracy",
+   "kind": "original",
+   "stem": "A 40-litre mixture has milk and water in the ratio 3 : 1. How much water must be added to make the ratio 3 : 2?",
+   "options": [
+    "10 litres",
+    "5 litres",
+    "8 litres",
+    "12 litres"
+   ],
+   "answer": "10 litres",
+   "why": "Milk stays 30 litres, so water must rise from 10 to 20 litres.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "b60a311b14",
+   "chapter": "03-basic-numeracy",
+   "kind": "original",
+   "stem": "In how many different ways can the letters of the word LEVEL be arranged?",
+   "options": [
+    "30",
+    "60",
+    "120",
+    "20"
+   ],
+   "answer": "30",
+   "why": "5! = 120, divided by 2! for the two Ls and 2! for the two Es, gives 30.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "d4ce9eedb4",
+   "chapter": "03-basic-numeracy",
+   "kind": "original",
+   "stem": "Ten people at a meeting each shake hands once with every other person. How many handshakes take place?",
+   "options": [
+    "45",
+    "90",
+    "50",
+    "100"
+   ],
+   "answer": "45",
+   "why": "Each handshake is a pair of people: 10 x 9 / 2 = 45.",
+   "difficulty": "easy"
+  },
+  {
+   "id": "7d1fc22d47",
+   "chapter": "03-basic-numeracy",
+   "kind": "original",
+   "stem": "What is the angle between the hour and minute hands of a clock at 3:40?",
+   "options": [
+    "130 degrees",
+    "140 degrees",
+    "120 degrees",
+    "150 degrees"
+   ],
+   "answer": "130 degrees",
+   "why": "Use |30H - 5.5M| = |90 - 220| = 130 degrees.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "2ce8edcb58",
+   "chapter": "03-basic-numeracy",
+   "kind": "original",
+   "stem": "How many times in a full day of 24 hours do the hour and minute hands of a clock lie exactly on top of each other?",
+   "options": [
+    "22",
+    "24",
+    "23",
+    "44"
+   ],
+   "answer": "22",
+   "why": "They meet 11 times in every 12 hours, because the minute hand gains one full lap on the hour hand only 11 times.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "2f30d89706",
+   "chapter": "03-basic-numeracy",
+   "kind": "original",
+   "stem": "1 January 2025 was a Wednesday. What day of the week was 1 January 2026?",
+   "options": [
+    "Thursday",
+    "Friday",
+    "Wednesday",
+    "Tuesday"
+   ],
+   "answer": "Thursday",
+   "why": "2025 was not a leap year, so 365 days = 52 weeks and 1 odd day push the weekday one step on.",
+   "difficulty": "easy"
+  },
+  {
+   "id": "2762a00723",
+   "chapter": "03-basic-numeracy",
+   "kind": "original",
+   "stem": "At simple interest, a sum of money doubles in 8 years. The yearly rate of interest is",
+   "options": [
+    "12.5%",
+    "10%",
+    "8%",
+    "12%"
+   ],
+   "answer": "12.5%",
+   "why": "Interest equal to the principal in 8 years means 100% / 8 = 12.5% a year.",
+   "difficulty": "easy"
+  },
+  {
+   "id": "2f21022bd2",
+   "chapter": "03-basic-numeracy",
+   "kind": "original",
+   "stem": "What is the compound interest on Rs 10,000 at 10% a year for 2 years, compounded yearly?",
+   "options": [
+    "Rs 2,100",
+    "Rs 2,000",
+    "Rs 2,200",
+    "Rs 1,100"
+   ],
+   "answer": "Rs 2,100",
+   "why": "10,000 becomes 11,000 after one year and 12,100 after two, so interest is 2,100.",
+   "difficulty": "easy"
+  },
+  {
+   "id": "78871a4620",
+   "chapter": "03-basic-numeracy",
+   "kind": "original",
+   "stem": "A car goes from town X to town Y at 60 km per hour and returns by the same road at 40 km per hour. Its average speed for the round trip is",
+   "options": [
+    "48 km per hour",
+    "50 km per hour",
+    "45 km per hour",
+    "52 km per hour"
+   ],
+   "answer": "48 km per hour",
+   "why": "For equal distances, average speed is 2 x 60 x 40 / (60 + 40) = 48, not the simple average.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "61ad1fec85",
+   "chapter": "03-basic-numeracy",
+   "kind": "original",
+   "stem": "The digits of a two-digit number add up to 9. When the digits are reversed, the new number is 27 more than the original. The original number is",
+   "options": [
+    "36",
+    "63",
+    "27",
+    "45"
+   ],
+   "answer": "36",
+   "why": "Reversing changes the number by 9 times the gap between the digits, so the digits differ by 3 and add to 9: 3 and 6.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "7c739895d9",
+   "chapter": "03-basic-numeracy",
+   "kind": "original",
+   "stem": "What is the remainder when 2 raised to the power 10 is divided by 7?",
+   "options": [
+    "2",
+    "1",
+    "4",
+    "3"
+   ],
+   "answer": "2",
+   "why": "2 cubed = 8 leaves remainder 1, so 2^10 = (2^3)^3 x 2 leaves 1 x 2 = 2.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "36bf37ad35",
+   "chapter": "03-basic-numeracy",
+   "kind": "original",
+   "stem": "How many factors (divisors) does 72 have?",
+   "options": [
+    "12",
+    "10",
+    "8",
+    "14"
+   ],
+   "answer": "12",
+   "why": "72 = 2^3 x 3^2, so the count is (3 + 1)(2 + 1) = 12.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "88086a8760",
+   "chapter": "03-basic-numeracy",
+   "kind": "original",
+   "stem": "What is the smallest number that must be added to 1000 to make it exactly divisible by 23?",
+   "options": [
+    "12",
+    "11",
+    "23",
+    "9"
+   ],
+   "answer": "12",
+   "why": "23 x 43 = 989, so 1000 leaves remainder 11 and needs 12 more to reach 1012 = 23 x 44.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "6e5721ccee",
+   "chapter": "03-basic-numeracy",
+   "kind": "original",
+   "stem": "A father is three times as old as his son. In 10 years he will be twice as old as the son. The father's present age is",
+   "options": [
+    "30 years",
+    "40 years",
+    "36 years",
+    "45 years"
+   ],
+   "answer": "30 years",
+   "why": "3s + 10 = 2(s + 10) gives s = 10, so the father is 30.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "f648f4cd3b",
+   "chapter": "03-basic-numeracy",
+   "kind": "original",
+   "stem": "A trader buys pens at Rs 80 each and sells them at Rs 100 each. His profit percentage is",
+   "options": [
+    "25%",
+    "20%",
+    "80%",
+    "15%"
+   ],
+   "answer": "25%",
+   "why": "Profit is counted on cost: 20 / 80 = 25%.",
+   "difficulty": "easy"
+  },
+  {
+   "id": "43476af8db",
+   "chapter": "03-basic-numeracy",
+   "kind": "original",
+   "stem": "A shopkeeper marks goods 25% above cost and then gives a 10% discount on the marked price. His profit is",
+   "options": [
+    "12.5%",
+    "15%",
+    "10%",
+    "13.5%"
+   ],
+   "answer": "12.5%",
+   "why": "1.25 x 0.90 = 1.125 times the cost.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "d919e864af",
+   "chapter": "03-basic-numeracy",
+   "kind": "original",
+   "stem": "Two fair dice are thrown. What is the probability that the two numbers add up to 7?",
+   "options": [
+    "1/6",
+    "1/12",
+    "7/36",
+    "5/36"
+   ],
+   "answer": "1/6",
+   "why": "Six of the 36 equally likely pairs add to 7: (1,6), (2,5), (3,4) and their reverses.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "ab10b10436",
+   "chapter": "03-basic-numeracy",
+   "kind": "original",
+   "stem": "The diagonal of a square is 10 cm. Its area is",
+   "options": [
+    "50 sq cm",
+    "100 sq cm",
+    "25 sq cm",
+    "40 sq cm"
+   ],
+   "answer": "50 sq cm",
+   "why": "Area of a square is half the square of its diagonal: 100 / 2.",
+   "difficulty": "easy"
+  },
+  {
+   "id": "2ab2037efc",
+   "chapter": "03-basic-numeracy",
+   "kind": "original",
+   "stem": "If the radius of a circle is doubled, its area becomes",
+   "options": [
+    "4 times",
+    "2 times",
+    "8 times",
+    "pi times"
+   ],
+   "answer": "4 times",
+   "why": "Area depends on the square of the radius.",
+   "difficulty": "easy"
+  },
+  {
+   "id": "fbea3dee94",
+   "chapter": "03-basic-numeracy",
+   "kind": "original",
+   "stem": "If x and y are both odd integers, which of the following must be even?",
+   "options": [
+    "x + y",
+    "xy",
+    "2x + y",
+    "x squared + 2y"
+   ],
+   "answer": "x + y",
+   "why": "Odd + odd is even; the other three come out odd.",
+   "difficulty": "easy"
+  },
+  {
+   "id": "ce57c5fa64",
+   "chapter": "03-basic-numeracy",
+   "kind": "original",
+   "stem": "What is the average of the first 20 natural numbers?",
+   "options": [
+    "10.5",
+    "10",
+    "11",
+    "21"
+   ],
+   "answer": "10.5",
+   "why": "For an evenly spaced list the average is (first + last) / 2 = 21 / 2.",
+   "difficulty": "easy"
+  },
+  {
+   "id": "cb3a5c298a",
+   "chapter": "03-basic-numeracy",
+   "kind": "original",
+   "stem": "How many zeros are there at the end of 50! (the product of 1 to 50)?",
+   "options": [
+    "12",
+    "10",
+    "11",
+    "5"
+   ],
+   "answer": "12",
+   "why": "Count the factors of 5: 50/5 = 10 plus 50/25 = 2 gives 12.",
+   "difficulty": "hard"
+  },
+  {
+   "id": "1a1b3fb202",
+   "chapter": "03-basic-numeracy",
+   "kind": "original",
+   "stem": "What is the sum of all two-digit numbers that are divisible by 5?",
+   "options": [
+    "945",
+    "950",
+    "900",
+    "995"
+   ],
+   "answer": "945",
+   "why": "There are 18 such numbers from 10 to 95, averaging 52.5, so the sum is 18 x 52.5.",
+   "difficulty": "hard"
+  },
+  {
+   "id": "538916b00a",
+   "chapter": "03-basic-numeracy",
+   "kind": "original",
+   "stem": "How many digits are printed in numbering the pages of a book from 1 to 100?",
+   "options": [
+    "192",
+    "190",
+    "200",
+    "189"
+   ],
+   "answer": "192",
+   "why": "9 one-digit pages, 90 two-digit pages (180 digits) and page 100 (3 digits).",
+   "difficulty": "medium"
+  }
+ ]
+}

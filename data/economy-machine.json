@@ -1,0 +1,499 @@
+{
+  "intro": "The economy as one machine: pull a lever, watch money flow and the gauges move.",
+  "nodes": [
+    {
+      "id": "rbi",
+      "name": "RBI",
+      "x": 450,
+      "y": 45,
+      "line": "The central bank. Sets the price of money (repo rate) and how much banks must keep aside (CRR, SLR). Holds the forex reserves.",
+      "notes": [
+        "01-money-banking-rbi",
+        "04-external-sector-bop-currency"
+      ],
+      "terms": [
+        "Repo rate",
+        "CRR",
+        "SLR",
+        "OMO",
+        "MPC",
+        "Forex reserves"
+      ]
+    },
+    {
+      "id": "banks",
+      "name": "Banks & markets",
+      "x": 450,
+      "y": 165,
+      "line": "The pipes that turn savings into loans and investment: banks, the stock market, the bond market, the money market.",
+      "notes": [
+        "01-money-banking-rbi",
+        "05-financial-markets-new-products"
+      ],
+      "terms": [
+        "Money multiplier",
+        "NPA",
+        "SEBI",
+        "G-secs",
+        "UPI",
+        "Green bonds"
+      ]
+    },
+    {
+      "id": "house",
+      "name": "Households",
+      "x": 140,
+      "y": 290,
+      "line": "People who earn wages, spend, save and pay taxes. Their spending is the biggest part of demand.",
+      "notes": [
+        "00-how-the-economy-works",
+        "07-gdp-growth-measures"
+      ],
+      "terms": [
+        "Consumption",
+        "Savings",
+        "Remittances received"
+      ]
+    },
+    {
+      "id": "firms",
+      "name": "Firms",
+      "x": 760,
+      "y": 290,
+      "line": "Businesses that borrow, invest in machines, produce goods and services (GDP), pay wages and export.",
+      "notes": [
+        "07-gdp-growth-measures",
+        "00-how-the-economy-works"
+      ],
+      "terms": [
+        "Investment (GFCF)",
+        "GVA",
+        "Exports",
+        "Capex"
+      ]
+    },
+    {
+      "id": "govt",
+      "name": "Government",
+      "x": 450,
+      "y": 410,
+      "line": "Collects taxes, spends (salaries, subsidies, roads), borrows the gap. That is fiscal policy, set in the Budget.",
+      "notes": [
+        "03-budget-fiscal-policy",
+        "08-schemes"
+      ],
+      "terms": [
+        "Fiscal deficit",
+        "Revenue deficit",
+        "GST",
+        "Capex",
+        "FRBM"
+      ]
+    },
+    {
+      "id": "farm",
+      "name": "Farmers",
+      "x": 140,
+      "y": 470,
+      "line": "Nearly half the workers, under a fifth of output. MSP, FCI and PDS connect them to the government and to every household's food bill.",
+      "notes": [
+        "06-agriculture-msp-pds"
+      ],
+      "terms": [
+        "MSP",
+        "FCI",
+        "PDS",
+        "Buffer stock"
+      ]
+    },
+    {
+      "id": "world",
+      "name": "Rest of the world",
+      "x": 760,
+      "y": 470,
+      "line": "Trade and capital flows in dollars: exports, imports, FDI, FPI, remittances. The net result shows up in the Balance of Payments and the rupee.",
+      "notes": [
+        "04-external-sector-bop-currency"
+      ],
+      "terms": [
+        "Current account",
+        "Capital account",
+        "FDI",
+        "FPI",
+        "Exchange rate"
+      ]
+    }
+  ],
+  "flows": [
+    {
+      "id": "save",
+      "from": "house",
+      "to": "banks",
+      "label": "savings"
+    },
+    {
+      "id": "lend",
+      "from": "banks",
+      "to": "firms",
+      "label": "loans, investment"
+    },
+    {
+      "id": "wage",
+      "from": "firms",
+      "to": "house",
+      "label": "wages, profits",
+      "bend": 45
+    },
+    {
+      "id": "spend",
+      "from": "house",
+      "to": "firms",
+      "label": "spending",
+      "bend": 45
+    },
+    {
+      "id": "policy",
+      "from": "rbi",
+      "to": "banks",
+      "label": "repo, CRR, OMO"
+    },
+    {
+      "id": "tax",
+      "from": "house",
+      "to": "govt",
+      "label": "taxes"
+    },
+    {
+      "id": "transfer",
+      "from": "govt",
+      "to": "firms",
+      "label": "spending, capex",
+      "at": 0.7
+    },
+    {
+      "id": "borrow",
+      "from": "banks",
+      "to": "govt",
+      "label": "govt borrows (G-secs)",
+      "at": 0.72
+    },
+    {
+      "id": "trade",
+      "from": "firms",
+      "to": "world",
+      "label": "exports ⇄ imports"
+    },
+    {
+      "id": "capital",
+      "from": "world",
+      "to": "banks",
+      "label": "FDI, FPI, remittances",
+      "bend": -30,
+      "at": 0.62
+    },
+    {
+      "id": "msp",
+      "from": "govt",
+      "to": "farm",
+      "label": "MSP, PDS"
+    },
+    {
+      "id": "food",
+      "from": "farm",
+      "to": "house",
+      "label": "food"
+    },
+    {
+      "id": "forex",
+      "from": "rbi",
+      "to": "world",
+      "label": "forex reserves",
+      "via": "right"
+    }
+  ],
+  "gauges": [
+    {
+      "id": "inflation",
+      "name": "Inflation"
+    },
+    {
+      "id": "growth",
+      "name": "Growth (GDP)"
+    },
+    {
+      "id": "rates",
+      "name": "Interest rates"
+    },
+    {
+      "id": "money",
+      "name": "Money supply"
+    },
+    {
+      "id": "rupee",
+      "name": "Rupee value"
+    },
+    {
+      "id": "fd",
+      "name": "Fiscal deficit"
+    },
+    {
+      "id": "cad",
+      "name": "Current account deficit"
+    }
+  ],
+  "levers": [
+    {
+      "id": "repo-up",
+      "who": "rbi",
+      "name": "RBI raises the repo rate",
+      "path": [
+        "policy",
+        "lend",
+        "spend"
+      ],
+      "effects": {
+        "rates": "up",
+        "money": "down",
+        "growth": "down",
+        "inflation": "down",
+        "rupee": "up"
+      },
+      "steps": [
+        "Banks borrow from the RBI at a higher rate.",
+        "They charge more on loans, so firms and households borrow less.",
+        "Less borrowing means less spending and investment: growth slows and price pressure eases.",
+        "Higher rates attract foreign money (FPI), so the rupee firms up."
+      ],
+      "note": "01-money-banking-rbi"
+    },
+    {
+      "id": "repo-cut",
+      "who": "rbi",
+      "name": "RBI cuts the repo rate",
+      "path": [
+        "policy",
+        "lend",
+        "spend"
+      ],
+      "effects": {
+        "rates": "down",
+        "money": "up",
+        "growth": "up",
+        "inflation": "up"
+      },
+      "steps": [
+        "Banks get money from the RBI more cheaply.",
+        "Loans become cheaper, so more borrowing for homes, cars and factories.",
+        "More spending and investment lift growth, but too much can push prices up."
+      ],
+      "note": "01-money-banking-rbi"
+    },
+    {
+      "id": "crr-up",
+      "who": "rbi",
+      "name": "RBI raises the CRR",
+      "path": [
+        "policy",
+        "lend"
+      ],
+      "effects": {
+        "money": "down",
+        "rates": "up",
+        "inflation": "down",
+        "growth": "down"
+      },
+      "steps": [
+        "Banks must park more of their deposits with the RBI, earning nothing.",
+        "Less money is left to lend, so loans get scarcer and dearer.",
+        "Money supply shrinks: inflation cools, growth slows."
+      ],
+      "note": "01-money-banking-rbi"
+    },
+    {
+      "id": "omo-buy",
+      "who": "rbi",
+      "name": "RBI buys government bonds (OMO purchase)",
+      "path": [
+        "policy",
+        "borrow",
+        "lend"
+      ],
+      "effects": {
+        "money": "up",
+        "rates": "down",
+        "growth": "up",
+        "inflation": "up"
+      },
+      "steps": [
+        "The RBI pays banks cash for their bonds.",
+        "Banks now have more cash to lend, and bond yields fall.",
+        "Cheaper, easier credit lifts spending: growth up, some price pressure."
+      ],
+      "note": "01-money-banking-rbi"
+    },
+    {
+      "id": "rbi-sells-usd",
+      "who": "rbi",
+      "name": "RBI sells dollars to defend the rupee",
+      "path": [
+        "forex",
+        "capital",
+        "policy"
+      ],
+      "effects": {
+        "rupee": "up",
+        "money": "down"
+      },
+      "steps": [
+        "The RBI sells dollars from its reserves and takes rupees back.",
+        "More dollars in the market stop the rupee from falling.",
+        "The rupees it takes in leave the system, so money supply shrinks (unless it offsets this)."
+      ],
+      "note": "04-external-sector-bop-currency"
+    },
+    {
+      "id": "fiscal-up",
+      "who": "govt",
+      "name": "Government spends more on roads and railways (capex), borrowing the money",
+      "path": [
+        "borrow",
+        "transfer",
+        "wage",
+        "spend"
+      ],
+      "effects": {
+        "growth": "up",
+        "fd": "up",
+        "rates": "up",
+        "inflation": "up"
+      },
+      "steps": [
+        "The government borrows from banks and markets to pay for projects.",
+        "Firms get orders and hire, so wages and spending rise: growth up.",
+        "Its heavy borrowing competes with private borrowers, pushing interest rates up (crowding out).",
+        "The gap between spending and income, the fiscal deficit, widens."
+      ],
+      "note": "03-budget-fiscal-policy"
+    },
+    {
+      "id": "gst-cut",
+      "who": "govt",
+      "name": "Government cuts GST rates",
+      "path": [
+        "tax",
+        "spend"
+      ],
+      "effects": {
+        "inflation": "down",
+        "fd": "up",
+        "growth": "up"
+      },
+      "steps": [
+        "Goods become cheaper at the shop: prices fall.",
+        "People buy more, so demand and growth pick up.",
+        "The government collects less tax for now, so the deficit widens unless sales rise enough."
+      ],
+      "note": "03-budget-fiscal-policy"
+    },
+    {
+      "id": "msp-up",
+      "who": "govt",
+      "name": "Government raises MSP sharply",
+      "path": [
+        "msp",
+        "food",
+        "borrow"
+      ],
+      "effects": {
+        "inflation": "up",
+        "fd": "up"
+      },
+      "steps": [
+        "Farmers get a higher guaranteed price for their crop.",
+        "Grain costs more for the FCI and for the market, so food inflation rises.",
+        "Buying and storing grain costs more, so the food subsidy and the fiscal deficit rise."
+      ],
+      "note": "06-agriculture-msp-pds"
+    },
+    {
+      "id": "oil-up",
+      "who": "shock",
+      "name": "Shock: world oil prices jump",
+      "path": [
+        "trade",
+        "forex",
+        "spend"
+      ],
+      "effects": {
+        "inflation": "up",
+        "cad": "up",
+        "rupee": "down",
+        "growth": "down"
+      },
+      "steps": [
+        "India imports most of its oil, so the import bill jumps.",
+        "More dollars go out: the current account deficit widens and the rupee falls.",
+        "Fuel and transport costs feed into every price: inflation up.",
+        "People and firms have less left to spend: growth slows."
+      ],
+      "note": "04-external-sector-bop-currency"
+    },
+    {
+      "id": "monsoon-fail",
+      "who": "shock",
+      "name": "Shock: the monsoon fails",
+      "path": [
+        "food",
+        "spend"
+      ],
+      "effects": {
+        "inflation": "up",
+        "growth": "down"
+      },
+      "steps": [
+        "Less rain means a smaller harvest.",
+        "Less food with the same money: food prices rise (supply-side inflation).",
+        "Rural incomes fall, so rural spending drops: growth slows."
+      ],
+      "note": "02-inflation"
+    },
+    {
+      "id": "fpi-in",
+      "who": "shock",
+      "name": "Foreign investors pour money into Indian shares",
+      "path": [
+        "capital",
+        "lend"
+      ],
+      "effects": {
+        "rupee": "up",
+        "money": "up"
+      },
+      "steps": [
+        "Foreigners sell dollars to buy rupees for Indian shares.",
+        "More demand for rupees: the rupee strengthens.",
+        "If the RBI buys those dollars to stop the rupee rising too fast, it releases rupees: money supply rises and reserves grow."
+      ],
+      "note": "04-external-sector-bop-currency"
+    },
+    {
+      "id": "rupee-down",
+      "who": "shock",
+      "name": "The rupee weakens against the dollar",
+      "path": [
+        "trade",
+        "forex"
+      ],
+      "effects": {
+        "inflation": "up",
+        "cad": "down"
+      },
+      "steps": [
+        "Imports such as oil and electronics cost more in rupees: inflation up.",
+        "Indian exports become cheaper abroad, so exports rise and imports fall over time.",
+        "The current account deficit narrows (with a lag)."
+      ],
+      "note": "04-external-sector-bop-currency"
+    }
+  ]
+}

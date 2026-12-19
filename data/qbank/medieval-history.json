@@ -1,0 +1,4634 @@
+{
+ "subject": "medieval-history",
+ "version": 1,
+ "questions": [
+  {
+   "id": "9e3ebc941d",
+   "chapter": "01-delhi-sultanate",
+   "stem": "The iqta system was given a firm footing in the Delhi Sultanate by",
+   "options": [
+    "Iltutmish",
+    "Qutbuddin Aibak",
+    "Balban",
+    "Alauddin Khalji"
+   ],
+   "answer": "Iltutmish",
+   "why": "Iltutmish also brought in the silver tanka and copper jital and formed the Chahalgani (the Forty)."
+  },
+  {
+   "id": "cbd2b228fb",
+   "chapter": "01-delhi-sultanate",
+   "stem": "Market control (fixed prices in Delhi's markets) is linked with",
+   "options": [
+    "Alauddin Khalji",
+    "Muhammad bin Tughlaq",
+    "Firoz Shah Tughlaq",
+    "Sikandar Lodi"
+   ],
+   "answer": "Alauddin Khalji",
+   "why": "He fixed prices to pay a large army cheaply; Muhammad bin Tughlaq is known for token currency."
+  },
+  {
+   "id": "cf52e547f1",
+   "chapter": "02-mughals",
+   "stem": "The mansabdari system was introduced by",
+   "options": [
+    "Akbar",
+    "Babur",
+    "Humayun",
+    "Sher Shah Suri"
+   ],
+   "answer": "Akbar",
+   "why": "Every officer had a zat (personal rank) and sawar (cavalry) rank."
+  },
+  {
+   "id": "45b78b7dcb",
+   "chapter": "02-mughals",
+   "stem": "Consider the following statements:",
+   "statements": [
+    "The First Battle of Panipat (1526) was fought between Babur and Ibrahim Lodi.",
+    "Sher Shah Suri introduced the silver coin called the rupiya."
+   ],
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "Both 1 and 2",
+   "why": "Both are correct."
+  },
+  {
+   "id": "b61f531d7a",
+   "chapter": "03-bhakti-sufi",
+   "stem": "The Alvars and Nayanars of South India were devotees, respectively, of",
+   "options": [
+    "Vishnu and Shiva",
+    "Shiva and Vishnu",
+    "Vishnu and Devi",
+    "Shiva and Murugan"
+   ],
+   "answer": "Vishnu and Shiva",
+   "why": "Alvars sang for Vishnu, Nayanars for Shiva."
+  },
+  {
+   "id": "290a271487",
+   "chapter": "03-bhakti-sufi",
+   "stem": "Which Sufi order is linked with Moinuddin Chishti of Ajmer and Nizamuddin Auliya of Delhi?",
+   "options": [
+    "Chishti",
+    "Suhrawardi",
+    "Naqshbandi",
+    "Qadiri"
+   ],
+   "answer": "Chishti",
+   "why": "The Chishtis kept away from the court and used music (sama); the Naqshbandis were close to orthodoxy and the court."
+  },
+  {
+   "id": "8001aa48e9",
+   "chapter": "04-vijayanagara-regional-kingdoms",
+   "stem": "Vijayanagara was founded in 1336 by",
+   "options": [
+    "Harihara and Bukka",
+    "Krishnadeva Raya",
+    "Deva Raya II",
+    "Alauddin Hasan Bahman Shah"
+   ],
+   "answer": "Harihara and Bukka",
+   "why": "Bahman Shah founded the rival Bahmani kingdom in 1347."
+  },
+  {
+   "id": "be41bce7ca",
+   "chapter": "04-vijayanagara-regional-kingdoms",
+   "stem": "\"Amuktamalyada\", a Telugu work on statecraft, was written by",
+   "options": [
+    "Krishnadeva Raya",
+    "Deva Raya II",
+    "Allasani Peddana",
+    "Tenali Ramakrishna"
+   ],
+   "answer": "Krishnadeva Raya",
+   "why": "Krishnadeva Raya (1509-1529) wrote it; Peddana was a poet of his court."
+  },
+  {
+   "id": "1113c8dea9",
+   "chapter": "05-marathas-successor-states",
+   "stem": "Shivaji was crowned Chhatrapati in 1674 at",
+   "options": [
+    "Raigad",
+    "Pune",
+    "Satara",
+    "Purandar"
+   ],
+   "answer": "Raigad",
+   "why": "Purandar is where he signed a treaty with Jai Singh (1665)."
+  },
+  {
+   "id": "5cc8d0441b",
+   "chapter": "05-marathas-successor-states",
+   "stem": "The Third Battle of Panipat (1761) was fought between the Marathas and",
+   "options": [
+    "Ahmad Shah Abdali",
+    "Nadir Shah",
+    "the Mughal emperor",
+    "the English East India Company"
+   ],
+   "answer": "Ahmad Shah Abdali",
+   "why": "Nadir Shah had raided Delhi earlier, in 1739."
+  },
+  {
+   "id": "pyq-2025-4504a3",
+   "chapter": "04-vijayanagara-regional-kingdoms",
+   "kind": "pyq",
+   "upsc": "2025",
+   "stem": "Consider the following fruits :",
+   "statements": [
+    "Papaya",
+    "Pineapple",
+    "Guava"
+   ],
+   "tail": "How many of the above were introduced in India by the Portuguese in the sixteenth and seventeenth centuries?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All the three",
+    "None"
+   ],
+   "answer": "All the three",
+   "why": "The Portuguese brought papaya, pineapple and guava, along with chillies, tobacco and cashew, from the Americas.",
+   "key_note": "Unofficial key",
+   "numbering": "roman"
+  },
+  {
+   "id": "pyq-2024-4d5a05",
+   "chapter": "04-vijayanagara-regional-kingdoms",
+   "kind": "pyq",
+   "upsc": "2024",
+   "stem": "Who of the following rulers of medieval India gave permission to the Portuguese to build a fort at Bhatkal ?",
+   "options": [
+    "Krishnadevaraya",
+    "Narasimha Saluva",
+    "Muhammad Shah III",
+    "Yusuf Adil Shah"
+   ],
+   "answer": "Krishnadevaraya",
+   "why": "Krishnadevaraya let the Portuguese build a fort at Bhatkal, a port for the horse trade."
+  },
+  {
+   "id": "pyq-2023-71a14f",
+   "chapter": "04-vijayanagara-regional-kingdoms",
+   "kind": "pyq",
+   "upsc": "2023",
+   "stem": "Consider the following dynasties :",
+   "statements": [
+    "Hoysala",
+    "Gahadavala",
+    "Kakatiya",
+    "Yadava"
+   ],
+   "tail": "How many of the above dynasties established their kingdoms in early eighth century AD?",
+   "options": [
+    "Only one",
+    "Only two",
+    "Only three",
+    "None"
+   ],
+   "answer": "None",
+   "why": "The Hoysalas, Gahadavalas, Kakatiyas and Yadavas all rose between the 10th and 12th centuries, not in the 8th."
+  },
+  {
+   "id": "pyq-2023-e2e454",
+   "chapter": "04-vijayanagara-regional-kingdoms",
+   "kind": "pyq",
+   "upsc": "2023",
+   "stem": "Who among the following rulers of Vijayanagara Empire constructed a large dam across Tungabhadra River and a canal-cum-aqueduct several kilometres long from the river to the capital city?",
+   "options": [
+    "Devaraya I",
+    "Mallikarjuna",
+    "Vira Vijaya",
+    "Virupaksha"
+   ],
+   "answer": "Devaraya I",
+   "why": "Devaraya I dammed the Tungabhadra and brought water to the capital by canal."
+  },
+  {
+   "id": "pyq-2023-126b4b",
+   "chapter": "04-vijayanagara-regional-kingdoms",
+   "kind": "pyq",
+   "upsc": "2023",
+   "stem": "Who among the following rulers of medieval Gujarat surrendered Diu to Portuguese?",
+   "options": [
+    "Ahmad Shah",
+    "Mahmud Begarha",
+    "Bahadur Shah",
+    "Muhammad Shah"
+   ],
+   "answer": "Bahadur Shah",
+   "why": "Bahadur Shah of Gujarat let the Portuguese have Diu in 1535 when he needed help against Humayun."
+  },
+  {
+   "id": "pyq-2022-1e8236",
+   "chapter": "04-vijayanagara-regional-kingdoms",
+   "kind": "pyq",
+   "upsc": "2022",
+   "stem": "In medieval India, the term “Fanam” referred to :",
+   "options": [
+    "Clothing",
+    "Coins",
+    "Ornaments",
+    "Weapons"
+   ],
+   "answer": "Coins",
+   "why": "Fanam was a small gold coin of south India."
+  },
+  {
+   "id": "pyq-2022-6a3690",
+   "chapter": "01-delhi-sultanate",
+   "kind": "pyq",
+   "upsc": "2022",
+   "stem": "With reference to Indian history, consider the following statements :",
+   "statements": [
+    "The first Mongol invasion of India happened during the reign of Jalal-ud-din Khalji.",
+    "During the reign of Ala-ud-din Khalji, one Mongol assault marched up to Delhi and besieged the city.",
+    "Muhammad-bin-Tughlaq temporarily lost portions of north-west of his kingdom to Mongols."
+   ],
+   "tail": "Which of the statements given above is/are correct ?",
+   "options": [
+    "1 and 2",
+    "2 only",
+    "1 and 3",
+    "3 only"
+   ],
+   "answer": "2 only",
+   "why": "The first Mongol raid came under Iltutmish (1221); Targhi besieged Delhi under Alauddin in 1303; no lasting loss of the north-west is recorded under Muhammad bin Tughlaq."
+  },
+  {
+   "id": "pyq-2022-9bfc26",
+   "chapter": "01-delhi-sultanate",
+   "kind": "pyq",
+   "upsc": "2022",
+   "stem": "With reference to Indian history, who of the following were known as \"Kulah-Daran\" ?",
+   "options": [
+    "Arab merchants",
+    "Qalandars",
+    "Persian calligraphists",
+    "Sayyids"
+   ],
+   "answer": "Sayyids",
+   "why": "Kulah-daran (cap-wearers) was a name for the Sayyids, who claimed descent from the Prophet."
+  },
+  {
+   "id": "pyq-2022-2f1b03",
+   "chapter": "04-vijayanagara-regional-kingdoms",
+   "kind": "pyq",
+   "upsc": "2022",
+   "stem": "Consider the following pairs : King : Dynasty",
+   "statements": [
+    "Nannuka — Chandela",
+    "Jayashakti — Paramara",
+    "Nagabhata II — Gurjara-Pratihara",
+    "Bhoja — Rashtrakuta"
+   ],
+   "tail": "How many pairs given above are correctly matched ?",
+   "options": [
+    "Only one pair",
+    "Only two pairs",
+    "Only three pairs",
+    "All four pairs"
+   ],
+   "answer": "Only two pairs",
+   "why": "Nannuka and Jayashakti were Chandelas, Nagabhata II a Pratihara, and Bhoja here a Paramara or Pratihara, not a Rashtrakuta."
+  },
+  {
+   "id": "pyq-2022-b23ac1",
+   "chapter": "02-mughals",
+   "kind": "pyq",
+   "upsc": "2022",
+   "stem": "“Yogavāsistha” was translated into Persian by Nizamuddin Panipati during the reign of :",
+   "options": [
+    "Akbar",
+    "Humayun",
+    "Shahjahan",
+    "Aurangzeb"
+   ],
+   "answer": "Akbar",
+   "why": "Nizamuddin Panipati made the Persian version of the Yogavasistha in Akbar's reign, at Prince Salim's wish."
+  },
+  {
+   "id": "pyq-2021-f84650",
+   "chapter": "04-vijayanagara-regional-kingdoms",
+   "kind": "pyq",
+   "upsc": "2021",
+   "stem": "According to Portuguese writer Nuniz, the women in Vijayanagara Empire were expert in which of the following areas?",
+   "statements": [
+    "Wrestling",
+    "Astrology",
+    "Accounting",
+    "Soothsaying"
+   ],
+   "tail": "Select the correct answer using the code given below.",
+   "options": [
+    "1, 2 and 3 only",
+    "1, 3 and 4 only",
+    "2 and 4 only",
+    "1, 2, 3 and 4"
+   ],
+   "answer": "1, 2, 3 and 4",
+   "why": "Nuniz wrote that women in Vijayanagara were wrestlers, astrologers, soothsayers and accountants."
+  },
+  {
+   "id": "pyq-2021-4e4cff",
+   "chapter": "01-delhi-sultanate",
+   "kind": "pyq",
+   "upsc": "2021",
+   "stem": "Consider the following statements :",
+   "statements": [
+    "It was during the reign of Iltutmish that Chengiz Khan reached the Indus in pursuit of the fugitive Khwarezm prince.",
+    "It was during the reign of Muhammad bin Tughluq that Taimur occupied Multan and crossed the Indus.",
+    "It was during the reign of Deva Raya II of Vijayanagara Empire that Vasco da Gama reached the coast of Kerala."
+   ],
+   "tail": "Which of the statements given above is/are correct?",
+   "options": [
+    "1 only",
+    "1 and 2",
+    "3 only",
+    "2 and 3"
+   ],
+   "answer": "1 only",
+   "why": "Chengiz Khan reached the Indus under Iltutmish; Timur came in 1398 under Nasiruddin Mahmud Tughlaq; Vasco da Gama landed in 1498, long after Deva Raya II."
+  },
+  {
+   "id": "pyq-2021-fb2838",
+   "chapter": "04-vijayanagara-regional-kingdoms",
+   "kind": "pyq",
+   "upsc": "2021",
+   "stem": "Consider the following statements :",
+   "statements": [
+    "St. Francis Xavier was one of the founding members of the Jesuit Order.",
+    "St. Francis Xavier died in Goa and a church is dedicated to him there.",
+    "The Feast of St. Francis Xavier is celebrated in Goa each year."
+   ],
+   "tail": "Which of the statements given above are correct?",
+   "options": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": "1 and 3 only",
+   "why": "Xavier co-founded the Jesuits and his relics lie in Goa, where his feast is kept, but he died on an island off China."
+  },
+  {
+   "id": "pyq-2021-c0a9b8",
+   "chapter": "01-delhi-sultanate",
+   "kind": "pyq",
+   "upsc": "2021",
+   "stem": "With reference to medieval India, which one of the following is the correct sequence in ascending order in terms of size?",
+   "options": [
+    "Paragana—Sarkar—Suba",
+    "Sarkar—Paragana—Suba",
+    "Suba—Sarkar—Paragana",
+    "Paragana—Suba—Sarkar"
+   ],
+   "answer": "Paragana—Sarkar—Suba",
+   "why": "A pargana was a group of villages, several parganas made a sarkar, and several sarkars a suba."
+  },
+  {
+   "id": "pyq-2019-9fd4eb",
+   "chapter": "02-mughals",
+   "kind": "pyq",
+   "upsc": "2019",
+   "stem": "With reference to Mughal India, what is/are the difference/differences between Jagirdar and Zamindar?",
+   "statements": [
+    "Jagirdars were holders of land assignments in lieu of judicial and police duties, whereas Zamindars were holders of revenue rights without obligation to perform any duty other than revenue collection.",
+    "Land assignments to Jagirdars were hereditary and revenue rights of Zamindars were not hereditary."
+   ],
+   "tail": "Select the correct answer using the code given below.",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "Neither 1 nor 2",
+   "why": "Jagirs were assignments of revenue for military service and were transferable, not hereditary; zamindari rights were hereditary."
+  },
+  {
+   "id": "pyq-2019-513439",
+   "chapter": "01-delhi-sultanate",
+   "kind": "pyq",
+   "upsc": "2019",
+   "stem": "Consider the following statements :",
+   "statements": [
+    "In the revenue administration of Delhi Sultanate, the in-charge of revenue collection was known as 'Amil'.",
+    "The Iqta system of Sultans of Delhi was an ancient indigenous institution.",
+    "The office of 'Mir Bakshi' came into existence during the reign of Khalji Sultans of Delhi."
+   ],
+   "tail": "Which of the statements given above is/are correct?",
+   "options": [
+    "1 only",
+    "1 and 2 only",
+    "3 only",
+    "1, 2 and 3"
+   ],
+   "answer": "1 only",
+   "why": "The amil collected revenue; the iqta came with the Turks from West Asia; the Mir Bakhshi was a Mughal office."
+  },
+  {
+   "id": "pyq-2019-ad6b56",
+   "chapter": "03-bhakti-sufi",
+   "kind": "pyq",
+   "upsc": "2019",
+   "stem": "Consider the following statements :",
+   "statements": [
+    "Saint Nimbarka was a contemporary of Akbar.",
+    "Saint Kabir was greatly influenced by Shaikh Ahmad Sirhindi."
+   ],
+   "tail": "Which of the statements given above is/are correct?",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "Neither 1 nor 2",
+   "why": "Nimbarka lived centuries before Akbar, and Kabir lived before Ahmad Sirhindi."
+  },
+  {
+   "id": "pyq-2018-1e1759",
+   "chapter": "02-mughals",
+   "kind": "pyq",
+   "upsc": "2018",
+   "stem": "Which one of the following foreign travellers elaborately discussed about diamonds and diamond mines of India ?",
+   "options": [
+    "Francois Bernier",
+    "Jean-Baptiste Tavernier",
+    "Jean de Thevenot",
+    "Abbe Barthelemy Carre"
+   ],
+   "answer": "Jean-Baptiste Tavernier",
+   "why": "The jeweller Tavernier described the diamond mines of Golconda in detail."
+  },
+  {
+   "id": "pyq-2017-99eb2c",
+   "chapter": "04-vijayanagara-regional-kingdoms",
+   "kind": "pyq",
+   "upsc": "2017",
+   "stem": "Which one of the following was a very important seaport in the Kakatiya kingdom ?",
+   "options": [
+    "Kakinada",
+    "Motupalli",
+    "Machilipatnam (Masulipatnam)",
+    "Nelluru"
+   ],
+   "answer": "Motupalli",
+   "why": "Motupalli was the Kakatiya port that Marco Polo described."
+  },
+  {
+   "id": "pyq-2016-01b0aa",
+   "chapter": "04-vijayanagara-regional-kingdoms",
+   "kind": "pyq",
+   "upsc": "2016",
+   "stem": "Regarding the taxation system of Krishna Deva, the ruler of Vijayanagar, consider the following statements :",
+   "statements": [
+    "The tax rate on land was fixed depending on the quality of the land.",
+    "Private owners of workshops paid an industries tax."
+   ],
+   "tail": "Which of the statements given above is/are correct?",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "Both 1 and 2",
+   "why": "Land tax varied with the quality of land, and owners of workshops paid a tax on their industry."
+  },
+  {
+   "id": "pyq-2016-4d11b5",
+   "chapter": "03-bhakti-sufi",
+   "kind": "pyq",
+   "upsc": "2016",
+   "stem": "With reference to the cultural history of medieval India, consider the following statements :",
+   "statements": [
+    "Siddhas (Sittars) of Tamil region were monotheistic and condemned idolatry.",
+    "Lingayats of Kannada region questioned the theory of rebirth and rejected the caste hierarchy."
+   ],
+   "tail": "Which of the statements given above is/are correct?",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "Both 1 and 2",
+   "why": "The Sittars rejected idol worship and ritual; Lingayats under Basavanna rejected caste and rebirth."
+  },
+  {
+   "id": "pyq-2016-7b7089",
+   "chapter": "01-delhi-sultanate",
+   "kind": "pyq",
+   "upsc": "2016",
+   "stem": "Banjaras during the medieval period of Indian history were generally",
+   "options": [
+    "agriculturists",
+    "warriors",
+    "weavers",
+    "traders"
+   ],
+   "answer": "traders",
+   "why": "Banjaras were caravan traders who carried grain and goods on pack oxen."
+  },
+  {
+   "id": "pyq-2016-d26595",
+   "chapter": "04-vijayanagara-regional-kingdoms",
+   "kind": "pyq",
+   "upsc": "2016",
+   "stem": "In the context of the history of India, consider the following pairs : Term",
+   "statements": [
+    "Eripatti : Land, revenue from which was set apart for the maintenance of the village tank",
+    "Taniyurs : Villages donated to a single Brahmin or a group of Brahmins",
+    "Ghatikas : Colleges generally attached to the temples"
+   ],
+   "tail": "Which of the pairs given above is/are correctly matched?",
+   "options": [
+    "1 and 2",
+    "3 only",
+    "2 and 3",
+    "1 and 3"
+   ],
+   "answer": "1 and 3",
+   "why": "Eripatti funded the village tank and ghatikas were temple colleges; taniyurs were large Brahmin villages raised to separate units, not gifts."
+  },
+  {
+   "id": "pyq-2016-ed629b",
+   "chapter": "01-delhi-sultanate",
+   "kind": "pyq",
+   "upsc": "2016",
+   "stem": "With reference to the economic history of medieval India, the term 'Araghatta' refers to",
+   "options": [
+    "bonded labour",
+    "land grants made to military officers",
+    "waterwheel used in the irrigation of land",
+    "wasteland converted to cultivated land"
+   ],
+   "answer": "waterwheel used in the irrigation of land",
+   "why": "Araghatta was the Persian wheel, a geared water-lifting wheel for irrigation."
+  },
+  {
+   "id": "pyq-2015-2ed8f6",
+   "chapter": "04-vijayanagara-regional-kingdoms",
+   "kind": "pyq",
+   "upsc": "2015",
+   "stem": "Consider the following pairs : Medieval Indian State Present Region",
+   "statements": [
+    "Champaka : Central India",
+    "Durgara : Jammu",
+    "Kuluta : Malabar"
+   ],
+   "tail": "Which of the above pairs is/are correctly matched?",
+   "options": [
+    "1 and 2",
+    "2 only",
+    "1 and 3",
+    "3 only"
+   ],
+   "answer": "2 only",
+   "why": "Durgara is Jammu; Champaka is Chamba and Kuluta is Kullu, both in Himachal."
+  },
+  {
+   "id": "pyq-2015-559e03",
+   "chapter": "01-delhi-sultanate",
+   "kind": "pyq",
+   "upsc": "2015",
+   "stem": "Consider the following : The arrival of Babur into India led to the",
+   "statements": [
+    "introduction of gunpowder in the subcontinent",
+    "introduction of the arch and dome in the region’s architecture",
+    "establishment of Timurid dynasty in the region"
+   ],
+   "tail": "Select the correct answer using the code given below.",
+   "options": [
+    "1 and 2 only",
+    "3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": "3 only",
+   "why": "Gunpowder and the true arch and dome were known before Babur; his lasting change was the Timurid (Mughal) dynasty."
+  },
+  {
+   "id": "pyq-2015-fbec0e",
+   "chapter": "04-vijayanagara-regional-kingdoms",
+   "kind": "pyq",
+   "upsc": "2015",
+   "stem": "Who of the following founded a new city on the south bank of a tributary to river Krishna and undertook to rule his new kingdom as the agent of a deity to whom all the land south of the river Krishna was supposed to belong?",
+   "options": [
+    "Amoghavarsha I",
+    "Ballala II",
+    "Harihara I",
+    "Prataparudra II"
+   ],
+   "answer": "Harihara I",
+   "why": "Harihara I founded Vijayanagara on the Tungabhadra and ruled in the name of the god Virupaksha."
+  },
+  {
+   "id": "pyq-2015-703f33",
+   "chapter": "01-delhi-sultanate",
+   "kind": "pyq",
+   "upsc": "2015",
+   "stem": "With reference to Indian history, which of the following is/are the essential element/elements of the feudal system?",
+   "statements": [
+    "A very strong centralized political authority and a very weak provincial or local political authority",
+    "Emergence of administrative structure based on control and possession of land",
+    "Creation of lord-vassal relationship between the feudal lord and his overlord"
+   ],
+   "tail": "Select the correct answer using the code given below.",
+   "options": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "3 only",
+    "1, 2 and 3"
+   ],
+   "answer": "2 and 3 only",
+   "why": "Feudalism rests on control of land and a chain of lords and vassals, with weak central power, not strong."
+  },
+  {
+   "id": "pyq-2014-4f237e",
+   "chapter": "03-bhakti-sufi",
+   "kind": "pyq",
+   "upsc": "2014",
+   "stem": "Consider the following statements :",
+   "statements": [
+    "‘Bijak’ is a composition of the teachings of Saint Dadu Dayal.",
+    "The Philosophy of Pushti Marg was propounded by Madhvacharya."
+   ],
+   "tail": "Which of the statements given above is/are correct?",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "Neither 1 nor 2",
+   "why": "The Bijak holds Kabir's teachings, and Pushti Marg was taught by Vallabhacharya, not Madhvacharya."
+  },
+  {
+   "id": "pyq-2014-1aa3fe",
+   "chapter": "02-mughals",
+   "kind": "pyq",
+   "upsc": "2014",
+   "stem": "Ibadat Khana at Fatehpur Sikri was",
+   "options": [
+    "the mosque for the use of Royal Family",
+    "Akbar’s private prayer chamber",
+    "the hall in which Akbar held discussions with scholars of various religions",
+    "the room in which the nobles belonging to different religions gathered to discuss religious affairs"
+   ],
+   "answer": "the hall in which Akbar held discussions with scholars of various religions",
+   "why": "Akbar built the Ibadat Khana in 1575 for debates among scholars of many faiths."
+  },
+  {
+   "id": "pyq-2013-372dd8",
+   "chapter": "03-bhakti-sufi",
+   "kind": "pyq",
+   "upsc": "2013",
+   "stem": "Consider the following Bhakti Saints :",
+   "statements": [
+    "Dadu Dayal",
+    "Guru Nanak",
+    "Tyagaraja Who among the above was/were preaching when the Lodi dynasty fell and Babur took over?"
+   ],
+   "options": [
+    "1 and 3",
+    "2 only",
+    "2 and 3",
+    "1 and 2"
+   ],
+   "answer": "2 only",
+   "why": "Guru Nanak (1469-1539) was preaching in 1526; Dadu Dayal and Tyagaraja came later."
+  },
+  {
+   "id": "pyq-2012-34a218",
+   "chapter": "03-bhakti-sufi",
+   "kind": "pyq",
+   "upsc": "2012",
+   "stem": "With reference to the religious history of medieval India, the Sufi mystics were known to pursue which of the following practices?",
+   "statements": [
+    "Meditation and control of breath",
+    "Severe ascetic exercises in a lonely place",
+    "Recitation of holy songs to arouse a state of ecstasy in their audience"
+   ],
+   "tail": "Select the correct answer using the codes given below :",
+   "options": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "3 only",
+    "1, 2 and 3"
+   ],
+   "answer": "1, 2 and 3",
+   "why": "Sufis used breath control, solitary ascetic exercises and sama (devotional music) to reach ecstasy."
+  },
+  {
+   "id": "pyq-2010-bacbf2",
+   "chapter": "03-bhakti-sufi",
+   "kind": "pyq",
+   "upsc": "2010",
+   "stem": "Among the following, who was not a proponent of bhakti cult ?",
+   "options": [
+    "Nagarjuna",
+    "Tukaram",
+    "Tyagaraja",
+    "Vallabhacharya"
+   ],
+   "answer": "Nagarjuna",
+   "why": "Nagarjuna was a Mahayana Buddhist philosopher, not a bhakti saint."
+  },
+  {
+   "id": "pyq-2009-fcf001",
+   "chapter": "02-mughals",
+   "kind": "pyq",
+   "upsc": "2009",
+   "stem": "With whose permission did the English set up their first factory in Surat?",
+   "options": [
+    "Akbar",
+    "Jahangir",
+    "Shahjahan",
+    "Aurangzeb"
+   ],
+   "answer": "Jahangir",
+   "why": "Jahangir allowed the English factory at Surat in 1613, after Thomas Best's naval win over the Portuguese."
+  },
+  {
+   "id": "pyq-2006-4a5ea6",
+   "chapter": "01-delhi-sultanate",
+   "kind": "pyq",
+   "upsc": "2006",
+   "stem": "Assertion (A): Muhammad bin Tughlaq issued a new gold coin which was called Dinar by Ibn Batutah. Reason (R): Muhammad bin Tughlaq wanted to issue token currency in gold coins to promote trade with West Asian and North African countries.",
+   "options": [
+    "Both A and R are true and R is the correct explanation of A",
+    "Both A and R are true but R is not a correct explanation of A",
+    "A is true but R is false",
+    "A is false but R is true"
+   ],
+   "answer": "A is true but R is false",
+   "why": "Ibn Battuta used the word dinar for the gold coin; the token currency of Muhammad bin Tughlaq was in bronze and copper, not gold."
+  },
+  {
+   "id": "pyq-2006-2c17b6",
+   "chapter": "01-delhi-sultanate",
+   "kind": "pyq",
+   "upsc": "2006",
+   "stem": "Which one of the following is the correct chronological order of the Afghan rulers to the throne of Delhi?",
+   "options": [
+    "Sikandar Shah-Ibrahim Lodi-Bahlol Khan Lodi",
+    "Sikandar Shah-Bahlol Khan Lodi-Ibrahim Lodi",
+    "Bahlol Khan Lodi-Sikandar Shah-Ibrahim Lodi",
+    "Bahlol Khan Lodi-Ibrahim Lodi-Sikandar Shah"
+   ],
+   "answer": "Bahlol Khan Lodi-Sikandar Shah-Ibrahim Lodi",
+   "why": "Bahlul Lodi founded the dynasty, Sikandar Lodi followed, and Ibrahim Lodi lost at Panipat in 1526."
+  },
+  {
+   "id": "pyq-2006-3b4975",
+   "chapter": "02-mughals",
+   "kind": "pyq",
+   "upsc": "2006",
+   "stem": "Bhakta Tukaram was a contemporary of which Mughal Emperor?",
+   "options": [
+    "Babar",
+    "Akbar",
+    "Jahangir",
+    "Aurangzeb"
+   ],
+   "answer": "Jahangir",
+   "why": "Tukaram lived from about 1608 to 1650, in the reigns of Jahangir and Shah Jahan."
+  },
+  {
+   "id": "pyq-2006-88507d",
+   "chapter": "02-mughals",
+   "kind": "pyq",
+   "upsc": "2006",
+   "stem": "In Indian history, who was Abdul Hamid Lahori?",
+   "options": [
+    "An important military commander during Akbar’s reign",
+    "An official historian of the reign of Shah Jahan",
+    "An important noble and confidant of Aurangzeb",
+    "A chronicler and poet during the reign of Muhammad Shah"
+   ],
+   "answer": "An official historian of the reign of Shah Jahan",
+   "why": "Abdul Hamid Lahori wrote the Padshahnama, the court history of Shah Jahan."
+  },
+  {
+   "id": "pyq-2006-3a6c92",
+   "chapter": "04-vijayanagara-regional-kingdoms",
+   "kind": "pyq",
+   "upsc": "2006",
+   "stem": "When Raja Wodeyar founded the kingdom of Mysore, who was the ruler of the Vijayanagar Empire?",
+   "options": [
+    "Sadasiva",
+    "Tirumala",
+    "Ranga II",
+    "Venkata II"
+   ],
+   "answer": "Venkata II",
+   "why": "Raja Wodeyar took Srirangapatna in 1610, in the reign of Venkata II of the Aravidu line."
+  },
+  {
+   "id": "pyq-2004-cf3838",
+   "chapter": "04-vijayanagara-regional-kingdoms",
+   "kind": "pyq",
+   "upsc": "2004",
+   "stem": "Consider the following statements:",
+   "statements": [
+    "Narasimha Saluva ended the Sangama dynasty and seized the throne for himself and started the Saluva dynasty.",
+    "Vira Narasimha deposed the last Saluva ruler and seized the throne for himself.",
+    "Vira Narasimha was succeeded by his younger brother, Krishnadeva Raya.",
+    "Krishnadeva Raya was succeeded by his half-brother, Achyuta Raya."
+   ],
+   "tail": "Which of these statements given above are correct?",
+   "options": [
+    "1, 2 and 3",
+    "2, 3 and 4",
+    "1 and 4",
+    "1, 2, 3 and 4"
+   ],
+   "answer": "1, 2, 3 and 4",
+   "why": "Saluva Narasimha ended the Sangamas, Vira Narasimha the Saluvas, then Krishnadeva Raya and Achyuta Raya followed in turn."
+  },
+  {
+   "id": "pyq-2004-c05c27",
+   "chapter": "01-delhi-sultanate",
+   "kind": "pyq",
+   "upsc": "2004",
+   "stem": "Who was the last ruler of the Tughlaq dynasty of the Delhi Sultanate?",
+   "options": [
+    "Firoj Shah Tughlaq",
+    "Ghiyas-ud-din Tughlaq Shah II",
+    "Nasir-ud-din Mahmud",
+    "Nasrat Shah"
+   ],
+   "answer": "Nasir-ud-din Mahmud",
+   "why": "Nasiruddin Mahmud was the last Tughlaq; Timur sacked Delhi in his reign."
+  },
+  {
+   "id": "pyq-2004-f6ea61",
+   "chapter": "03-bhakti-sufi",
+   "kind": "pyq",
+   "upsc": "2004",
+   "stem": "Which one of the following sequences indicates the correct chronological order?",
+   "options": [
+    "Shankaracharya - Ramanuja - Chaitanya",
+    "Ramanuja - Shankaracharya - Chaitanya",
+    "Ramanuja - Chaitanya - Shankaracharya",
+    "Shankaracharya - Chaitanya - Ramanuja"
+   ],
+   "answer": "Shankaracharya - Ramanuja - Chaitanya",
+   "why": "Shankaracharya (8th-9th c.), Ramanuja (11th-12th c.), Chaitanya (15th-16th c.)."
+  },
+  {
+   "id": "pyq-2003-d4a6a2",
+   "chapter": "01-delhi-sultanate",
+   "kind": "pyq",
+   "upsc": "2003",
+   "stem": "Alam Khan, one of those who invited Babar to invade India was",
+   "options": [
+    "An uncle of Ibrahim Lodi and a pretender to the throne of Delhi",
+    "A cousin of Ibrahim Lodi who was ill-treated and expelled from the country",
+    "The father of Dilawar Khan to whom cruel treatment was meted out by Ibrahim Lodi",
+    "A high official in Punjab province who was very much discontented with Ibrahim Lodi’s treatment to his tribe"
+   ],
+   "answer": "An uncle of Ibrahim Lodi and a pretender to the throne of Delhi",
+   "why": "Alam Khan Lodi, an uncle of Ibrahim, wanted the throne for himself and joined Daulat Khan in calling Babur."
+  },
+  {
+   "id": "pyq-2003-975dfe",
+   "chapter": "05-marathas-successor-states",
+   "kind": "pyq",
+   "upsc": "2003",
+   "stem": "The battle of Dharmat was fought between",
+   "options": [
+    "Muhammad Gori and Jai Chand",
+    "Babar and the Afghans",
+    "Aurangzeb and Dara Shikoh",
+    "Ahmad Shah Durrani and the Marathas"
+   ],
+   "answer": "Aurangzeb and Dara Shikoh",
+   "why": "At Dharmat in 1658 Aurangzeb defeated the imperial army sent by Dara Shikoh."
+  },
+  {
+   "id": "pyq-2003-c124b1",
+   "chapter": "02-mughals",
+   "kind": "pyq",
+   "upsc": "2003",
+   "stem": "How did the Mughal Emperor Jahandar Shah’s reign come to an early end?",
+   "options": [
+    "He was deposed by his wazir",
+    "He died due to a slip while climbing down steps",
+    "He was defeated by his nephew in a battle",
+    "He died of sickness due to too much consumption of wine"
+   ],
+   "answer": "He was defeated by his nephew in a battle",
+   "why": "Jahandar Shah was defeated in 1713 by his nephew Farrukhsiyar, helped by the Sayyid brothers."
+  },
+  {
+   "id": "pyq-2003-6071b2",
+   "chapter": "04-vijayanagara-regional-kingdoms",
+   "kind": "pyq",
+   "upsc": "2003",
+   "stem": "Consider the following statements:",
+   "statements": [
+    "The Cholas defeated Pandya and Chera rulers and established their domination over peninsular India in early medieval times.",
+    "The Cholas sent an expedition against the Sailendra empire of South-East Asia and conquered some of the areas."
+   ],
+   "tail": "Which of these statements is/are correct?",
+   "options": [
+    "Only 1",
+    "Only 2",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "Both 1 and 2",
+   "why": "The Cholas subdued the Pandyas and Cheras and Rajendra I raided the Shailendra kingdom (Srivijaya)."
+  },
+  {
+   "id": "pyq-2003-1387da",
+   "chapter": "02-mughals",
+   "kind": "pyq",
+   "upsc": "2003",
+   "stem": "Assertion (A): Emperor Akbar marched towards Afghanistan in 1581 with a huge army. Reason (R): He was on his way to reclaim his ancestral country of Ferghana in Central Asia.",
+   "options": [
+    "Both A and R are individually true and R is the correct explanation of A",
+    "Both A and R are individually true but R is NOT the correct explanation of A",
+    "A is true but R is false",
+    "A is false but R is true"
+   ],
+   "answer": "A is true but R is false",
+   "why": "Akbar marched to Kabul in 1581 to put down his half-brother Mirza Hakim, not to win back Ferghana."
+  },
+  {
+   "id": "pyq-2003-beeb80",
+   "chapter": "04-vijayanagara-regional-kingdoms",
+   "kind": "pyq",
+   "upsc": "2003",
+   "stem": "Assertion (A): Saluva Narasimha put an end to the old dynasty and assumed the royal title. Reason (R): He wanted to save the kingdom from further degeneration and disintegration.",
+   "options": [
+    "Both A and R are individually true and R is the correct explanation of A",
+    "Both A and R are individually true but R is NOT the correct explanation of A",
+    "A is true but R is false",
+    "A is false but R is true"
+   ],
+   "answer": "Both A and R are individually true and R is the correct explanation of A",
+   "why": "Saluva Narasimha took the throne because the late Sangama rulers were too weak to hold the kingdom."
+  },
+  {
+   "id": "pyq-2003-4f1d9d",
+   "chapter": "01-delhi-sultanate",
+   "kind": "pyq",
+   "upsc": "2003",
+   "stem": "How did Sultan Qutb-ud-din Aibak die?",
+   "options": [
+    "He was treacherously stabbed to death by one of his ambitious nobles",
+    "He was killed in a battle with Taj-u-din Yildiz, the ruler of Ghazni who entered into a contest with him over the capture of Punjab",
+    "He sustained injuries while besieging the fortress of Kalinjar in Bundelkhand and succumbed to death later",
+    "He died after a fall from his horse while playing Chaugan"
+   ],
+   "answer": "He died after a fall from his horse while playing Chaugan",
+   "why": "Aibak died in 1210 at Lahore after a fall from his horse during a game of chaugan (polo)."
+  },
+  {
+   "id": "pyq-2002-6e4963",
+   "chapter": "01-delhi-sultanate",
+   "kind": "pyq",
+   "upsc": "2002",
+   "stem": "The historian Barani refused to consider the state in India under Delhi Sultans as truly Islamic because",
+   "options": [
+    "the majority of the population did not follow Islam",
+    "the Muslim theologists were often disregarded",
+    "the Sultan supplemented the Muslim law by framing his own regulations",
+    "religious freedom was accorded to non-Muslims"
+   ],
+   "answer": "the Sultan supplemented the Muslim law by framing his own regulations",
+   "why": "Barani held that the Sultans ruled by their own regulations (zawabit) beside the sharia, so the state was not truly Islamic."
+  },
+  {
+   "id": "pyq-2002-6ada61",
+   "chapter": "03-bhakti-sufi",
+   "kind": "pyq",
+   "upsc": "2002",
+   "stem": "With reference to Sufism in Indian history, consider the following statements:",
+   "statements": [
+    "Shaikh Ahmad Sarhandi was a contemporary of Ibrahim Lodi",
+    "Shaikh Nasiruddin Chirag-i-Dehlavi was a disciple of Shaikh Nizamuddin Auliya",
+    "Aurangzeb was contemporary of Shaikh Salim Chisti",
+    "The Qadiri order of Sufis was first introduced in India by Shaikh Niamtullah and Makhdum Muhammad Jilani"
+   ],
+   "tail": "Which of these statements are correct?",
+   "options": [
+    "1 and 2",
+    "1 and 3",
+    "2 and 3",
+    "2 and 4"
+   ],
+   "answer": "2 and 4",
+   "why": "Nasiruddin Chirag-i-Dehli was Nizamuddin Auliya's disciple, and the Qadiri order came with Niamatullah and Makhdum Muhammad Jilani; Sirhindi lived under Akbar and Jahangir."
+  },
+  {
+   "id": "pyq-2002-e01af6",
+   "chapter": "01-delhi-sultanate",
+   "kind": "pyq",
+   "upsc": "2002",
+   "stem": "With reference to medieval Indian rulers, which one of the following statements is correct?",
+   "options": [
+    "Alauddin Khalji first set up a separate Ariz's department",
+    "Balban introduced the branding system of horses of military",
+    "Muhammad bin Tughlaq was succeeded by his uncle to the Delhi throne",
+    "Firuz Tughlaq set up a separate department of slaves"
+   ],
+   "answer": "Firuz Tughlaq set up a separate department of slaves",
+   "why": "Firuz Tughlaq kept a large body of slaves and set up a Diwan-i-Bandagan for them; horse branding was Alauddin's."
+  },
+  {
+   "id": "pyq-2002-72affc",
+   "chapter": "05-marathas-successor-states",
+   "kind": "pyq",
+   "upsc": "2002",
+   "stem": "The motive behind Shahjahan’s Balkh campaign was to",
+   "options": [
+    "secure a friendly ruler in Balkh and Badakhshan which bordered Kabul",
+    "conquer Samarqand and Farghana, the Mughal homelands",
+    "fix the Mughal frontier on the ‘scientific line’, the Amu Daria",
+    "expand the Mughal Empire beyond the sub-continent"
+   ],
+   "answer": "secure a friendly ruler in Balkh and Badakhshan which bordered Kabul",
+   "why": "Shah Jahan wanted a friendly ruler in Balkh and Badakhshan to guard Kabul, not to win back Samarqand."
+  },
+  {
+   "id": "pyq-2002-cd326d",
+   "chapter": "03-bhakti-sufi",
+   "kind": "pyq",
+   "upsc": "2002",
+   "stem": "Who among the following was the first Bhakti saint to use Hindi for the propagation of his message?",
+   "options": [
+    "Dadu",
+    "Kabir",
+    "Ramananda",
+    "Tulsidas"
+   ],
+   "answer": "Ramananda",
+   "why": "Ramananda preached in Hindi, the common speech, to reach all castes."
+  },
+  {
+   "id": "pyq-2001-d99387",
+   "chapter": "03-bhakti-sufi",
+   "kind": "pyq",
+   "upsc": "2001",
+   "stem": "Match List I with List II and select the correct answer using the codes given below the Lists:\nList I (Bhakti Saint)\nI. Namdev\nII. Kabir\nIII. Ravidas\nIV. Sena\nList II (Profession)\nA) Barber\nB) Weaver\nC) Tailor\nD) Cobbler",
+   "options": [
+    "I-B, II-C, III-A, IV-D",
+    "I-C, II-B, III-D, IV-A",
+    "I-C, II-B, III-A, IV-D",
+    "I-B, II-C, III-D, IV-A"
+   ],
+   "answer": "I-C, II-B, III-D, IV-A",
+   "why": "Namdev was a tailor, Kabir a weaver, Ravidas a cobbler, Sena a barber."
+  },
+  {
+   "id": "pyq-2001-bbe76f",
+   "chapter": "01-delhi-sultanate",
+   "kind": "pyq",
+   "upsc": "2001",
+   "stem": "The Mongols under Genghis Khan invaded India during the reign of",
+   "options": [
+    "Balban",
+    "Feroze Tughlaq",
+    "Iltutmish",
+    "Muhammad bin Tughlaq"
+   ],
+   "answer": "Iltutmish",
+   "why": "Chengiz Khan chased Jalaluddin Mangbarni to the Indus in 1221, under Iltutmish."
+  },
+  {
+   "id": "pyq-2001-9c0ee3",
+   "chapter": "04-vijayanagara-regional-kingdoms",
+   "kind": "pyq",
+   "upsc": "2001",
+   "stem": "Which among the following ports was called Babul Makka (Gate of Makka) during the Mughal Period?",
+   "options": [
+    "Calicut",
+    "Broach",
+    "Cambay",
+    "Surat"
+   ],
+   "answer": "Surat",
+   "why": "Surat was the Mughal port for the Haj voyage, hence Babul Makka."
+  },
+  {
+   "id": "pyq-2001-d510e3",
+   "chapter": "01-delhi-sultanate",
+   "kind": "pyq",
+   "upsc": "2001",
+   "stem": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Dewan-i-bandagani … Tughlaq",
+    "Dewan-i-Mustakhraj … Balban",
+    "Dewan-i-Kohi … Alauddin Khilji",
+    "Dewan-i-Arz … Muhammad Tughlaq"
+   ],
+   "answer": "Dewan-i-bandagani … Tughlaq",
+   "why": "Diwan-i-Bandagan (slaves) was Firuz Tughlaq's; Mustakhraj was Alauddin's, Kohi (agriculture) Muhammad bin Tughlaq's, Arz Balban's."
+  },
+  {
+   "id": "pyq-2000-624750",
+   "chapter": "05-marathas-successor-states",
+   "kind": "pyq",
+   "upsc": "2000",
+   "stem": "Who among the following streamlined the Maratha administration after Sambhaji?",
+   "options": [
+    "Raja Ram",
+    "Balaji Viswanath",
+    "Ganga Bai",
+    "Nanaji Deshmukh"
+   ],
+   "answer": "Balaji Viswanath",
+   "why": "Balaji Vishwanath, the first great Peshwa, rebuilt Maratha finances and administration under Shahu."
+  },
+  {
+   "id": "pyq-2000-da0ac2",
+   "chapter": "04-vijayanagara-regional-kingdoms",
+   "kind": "pyq",
+   "upsc": "2000",
+   "stem": "Consider the following events:",
+   "statements": [
+    "Reign of Krishna Deva Raya of Vijayanagara.",
+    "Construction of Qutab Minar.",
+    "Arrival of Portuguese in India.",
+    "Death of Firoz Tughlaq."
+   ],
+   "tail": "Which one of the following is the correct chronological sequence of the above events?",
+   "options": [
+    "II, IV, III, I",
+    "II, IV, I, III",
+    "IV, II, I, III",
+    "IV, II, III, I"
+   ],
+   "answer": "II, IV, III, I",
+   "why": "Qutb Minar (early 13th c.), Firuz Tughlaq's death (1388), Vasco da Gama (1498), Krishnadeva Raya (1509-1529).",
+   "numbering": "roman"
+  },
+  {
+   "id": "pyq-2000-89b47c",
+   "chapter": "01-delhi-sultanate",
+   "kind": "pyq",
+   "upsc": "2000",
+   "stem": "Match List I with List II and select the correct answer using the codes given below the Lists:\nList I\nI. Iqta\nII. Jagir\nIII. Amaram\nIV. Mokasa\nList II\nA) Marathas\nB) Delhi Sultans\nC) Mughals\nD) Vijayanagara\nCodes:",
+   "options": [
+    "I-C, II-B, III-A, IV-D",
+    "I-B, II-C, III-D, IV-A",
+    "I-B, II-C, III-A, IV-D",
+    "I-C, II-B, III-D, IV-A"
+   ],
+   "answer": "I-B, II-C, III-D, IV-A",
+   "why": "Iqta belongs to the Sultanate, jagir to the Mughals, amaram (nayankara) to Vijayanagara, mokasa to the Marathas."
+  },
+  {
+   "id": "pyq-2000-215bc2",
+   "chapter": "04-vijayanagara-regional-kingdoms",
+   "kind": "pyq",
+   "upsc": "2000",
+   "stem": "Which one of the following Muslim rulers was hailed as the ‘Jagadguru’ by his Muslim subjects because of his belief in secularism?",
+   "options": [
+    "Husain Shah",
+    "Zain-ul-Abidin",
+    "Ibrahim Adil Shah",
+    "Mahmud II"
+   ],
+   "answer": "Ibrahim Adil Shah",
+   "why": "Ibrahim Adil Shah II of Bijapur was called Jagadguru for his tolerance and love of music."
+  },
+  {
+   "id": "pyq-1999-cf670b",
+   "chapter": "01-delhi-sultanate",
+   "kind": "pyq",
+   "upsc": "1999",
+   "stem": "“The king was freed from his people and they from their king”. On whose death did Badauni comment thus?",
+   "options": [
+    "Balban",
+    "Ala-ud-din Khalji",
+    "Muhammad-bin-Tughlaq",
+    "Feroze Shah Tughlaq"
+   ],
+   "answer": "Muhammad-bin-Tughlaq",
+   "why": "Badauni wrote this of Muhammad bin Tughlaq, whose harsh schemes made both ruler and subjects miserable."
+  },
+  {
+   "id": "pyq-1999-4db0b3",
+   "chapter": "04-vijayanagara-regional-kingdoms",
+   "kind": "pyq",
+   "upsc": "1999",
+   "stem": "The first writer to use Urdu as the medium of poetic expression was",
+   "options": [
+    "Amir Khusru",
+    "Mirza Ghalib",
+    "Bahadur Shah Zafar",
+    "Faiz"
+   ],
+   "answer": "Amir Khusru",
+   "why": "Amir Khusrau wrote verse in Hindavi, the early form of Urdu."
+  },
+  {
+   "id": "pyq-1999-0872fb",
+   "chapter": "02-mughals",
+   "kind": "pyq",
+   "upsc": "1999",
+   "stem": "Assertion (A): During the time of Akbar, for every ten cavalrymen, the mansabdars had to maintain twenty horses. Reason (R): Horses had to be rested while on march and replacements were necessary in times of war.",
+   "options": [
+    "Both A and R are true, and R is the correct explanation of A",
+    "Both A and R are true, but R is not a correct explanation of A",
+    "A is true, but R is false",
+    "A is false, but R is true"
+   ],
+   "answer": "Both A and R are true, and R is the correct explanation of A",
+   "why": "Akbar's rule of two horses per trooper kept spare mounts for marches and losses in war."
+  },
+  {
+   "id": "pyq-1998-2d08ce",
+   "chapter": "01-delhi-sultanate",
+   "kind": "pyq",
+   "upsc": "1998",
+   "stem": "Assertion (A): At first the Turkish administration in India was essentially military. Reason (R): The country was parcelled out as ‘Iqta’s among leading military leaders.",
+   "options": [
+    "Both A and R are true, and R is the correct explanation of A",
+    "Both A and R are true, but R is NOT a correct explanation of A",
+    "A is true, but R is false",
+    "A is false, but R is true"
+   ],
+   "answer": "Both A and R are true, and R is the correct explanation of A",
+   "why": "Early Turkish rule was military, and the land was shared as iqtas among commanders who kept troops."
+  },
+  {
+   "id": "pyq-1998-f7be6f",
+   "chapter": "05-marathas-successor-states",
+   "kind": "pyq",
+   "upsc": "1998",
+   "stem": "Consider the following statements: Ahadis were those troopers who",
+   "statements": [
+    "Offered their services singly.",
+    "Did not attach themselves to any chief.",
+    "Had the emperor as their immediate colonel.",
+    "Attached themselves to Mirzas."
+   ],
+   "tail": "Of these statements:",
+   "options": [
+    "I, II and IV are correct",
+    "I, II and III are correct",
+    "II and III are correct",
+    "I and IV are correct"
+   ],
+   "answer": "I, II and III are correct",
+   "why": "Ahadis were gentlemen troopers who served singly under the emperor, not under any noble.",
+   "numbering": "roman"
+  },
+  {
+   "id": "pyq-1998-405aeb",
+   "chapter": "02-mughals",
+   "kind": "pyq",
+   "upsc": "1998",
+   "stem": "Match List I with List II and select the correct answer using the codes given below the lists:\nList I\nI. 1556\nII. 1600\nIII. 1686\nIV. 1739\nList II\nA) Battle of Haldighati\nB) Nadir Shah’s capture of Delhi\nC) Death of Shivaji\nD) Grant of Charter to East India Company\nE) Accession of Akbar\nCodes:",
+   "options": [
+    "I-C, II-D, III-B, IV-A",
+    "I-E, II-D, III-C, IV-B",
+    "I-E, II-B, III-A, IV-D",
+    "I-A, II-E, III-C, IV-B"
+   ],
+   "answer": "I-E, II-D, III-C, IV-B",
+   "why": "Akbar came to the throne in 1556, the Company got its charter in 1600, and Nadir Shah sacked Delhi in 1739; Shivaji died in 1680, so 1686 is a code trap."
+  },
+  {
+   "id": "pyq-1998-4efdca",
+   "chapter": "05-marathas-successor-states",
+   "kind": "pyq",
+   "upsc": "1998",
+   "stem": "The member of Shivaji’s Astha Pradhana who looked after foreign affairs was",
+   "options": [
+    "Peshwa",
+    "Sachiv",
+    "Pandit Rao",
+    "Sumant"
+   ],
+   "answer": "Sumant",
+   "why": "The Sumant (Dabir) handled foreign affairs in Shivaji's council."
+  },
+  {
+   "id": "pyq-1998-cc43be",
+   "chapter": "01-delhi-sultanate",
+   "kind": "pyq",
+   "upsc": "1998",
+   "stem": "Fawazil in the Sultanate period meant",
+   "options": [
+    "Extra payment made to the nobles",
+    "Revenue assigned in lieu of salary",
+    "Excess amount paid to the exchequer by the iqtadars",
+    "Illegal exactions extracted from the peasants"
+   ],
+   "answer": "Excess amount paid to the exchequer by the iqtadars",
+   "why": "Fawazil was the surplus revenue an iqtadar had to send to the treasury after meeting his costs."
+  },
+  {
+   "id": "pyq-1998-23492e",
+   "chapter": "01-delhi-sultanate",
+   "kind": "pyq",
+   "upsc": "1998",
+   "stem": "The Sultan of Delhi who is reputed to have built the biggest network of canals in India was",
+   "options": [
+    "Iltutmish",
+    "Ghiyasuddin Tughlaq",
+    "Feroz Shah Tughlaq",
+    "Sikandar Lodi"
+   ],
+   "answer": "Feroz Shah Tughlaq",
+   "why": "Firuz Tughlaq dug canals from the Yamuna and Sutlej, the largest network of the Sultanate."
+  },
+  {
+   "id": "pyq-1997-43d716",
+   "chapter": "01-delhi-sultanate",
+   "kind": "pyq",
+   "upsc": "1997",
+   "stem": "After consolidating his power, Balban assumed the grand title of",
+   "options": [
+    "Tute-i-Hind",
+    "Kaisr-i-Hind",
+    "Zil-i-Ilahi",
+    "Din-i-Ilahi"
+   ],
+   "answer": "Zil-i-Ilahi",
+   "why": "Balban called himself Zil-i-Ilahi, the shadow of God, to raise the Sultan above the nobles."
+  },
+  {
+   "id": "pyq-1997-ae6b42",
+   "chapter": "02-mughals",
+   "kind": "pyq",
+   "upsc": "1997",
+   "stem": "The head of the military department under the reorganised central machinery of administration during Akbar’s reign was",
+   "options": [
+    "Diwan",
+    "Mir Bakshi",
+    "Mir Saman",
+    "Bakshi"
+   ],
+   "answer": "Mir Bakshi",
+   "why": "Under Akbar the Mir Bakhshi headed the military side and kept the mansab records."
+  },
+  {
+   "id": "pyq-1997-854400",
+   "chapter": "03-bhakti-sufi",
+   "kind": "pyq",
+   "upsc": "1997",
+   "stem": "Assertion (A): The sponsor and the most prominent figure of the Chisti order of Sufis in India is Khwaja Moinuddin Chisti. Reason (R): The Chisti order takes its name from a village Chisti in Ajmer.\nIn the context of the above two statements, which one of the following is correct?",
+   "options": [
+    "Both A and R are true and R is the correct explanation of A",
+    "Both A and R are true, but R is not a correct explanation of A",
+    "A is true, but R is false",
+    "A is false, but R is true"
+   ],
+   "answer": "A is true, but R is false",
+   "why": "Moinuddin Chishti led the order in India, but Chisht is a village near Herat, not in Ajmer."
+  },
+  {
+   "id": "pyq-1996-35507b",
+   "chapter": "03-bhakti-sufi",
+   "kind": "pyq",
+   "upsc": "1996",
+   "stem": "Prem Vatika, poems on the life of Krishna, was composed by",
+   "options": [
+    "Bihari",
+    "Surdas",
+    "Raskhan",
+    "Kabir"
+   ],
+   "answer": "Raskhan",
+   "why": "Raskhan, a Muslim devotee of Krishna, wrote Prem Vatika."
+  },
+  {
+   "id": "pyq-1996-8a4462",
+   "chapter": "02-mughals",
+   "kind": "pyq",
+   "upsc": "1996",
+   "stem": "In medieval India, Mansabdari system was introduced mainly for",
+   "options": [
+    "making recruitment to the army",
+    "facilitating revenue collection",
+    "ensuring religious harmony",
+    "effecting clean administration"
+   ],
+   "answer": "making recruitment to the army",
+   "why": "Mansabs ranked officers and fixed the troops they had to keep, so the system was mainly for raising and paying the army."
+  },
+  {
+   "id": "pyq-1996-e2bc2d",
+   "chapter": "03-bhakti-sufi",
+   "kind": "pyq",
+   "upsc": "1996",
+   "stem": "Which one of the following pairs is correctly matched?",
+   "options": [
+    "Guru Amar Das … Miri and Piri",
+    "Guru Arjan Dev … Adi Granth",
+    "Guru Ram Das … Dal Khalsa",
+    "Guru Gobind Singh … Manji"
+   ],
+   "answer": "Guru Arjan Dev … Adi Granth",
+   "why": "Guru Arjan Dev compiled the Adi Granth in 1604."
+  },
+  {
+   "id": "pyq-1995-d1677b",
+   "chapter": "04-vijayanagara-regional-kingdoms",
+   "kind": "pyq",
+   "upsc": "1995",
+   "stem": "Who among the following were famous jurists of medieval India?",
+   "statements": [
+    "Vijnanesvara",
+    "Hemadri",
+    "Rajasekhara",
+    "Jimutavahana"
+   ],
+   "tail": "Choose the correct answer from the codes given below:",
+   "options": [
+    "I, II and III",
+    "II, III and IV",
+    "I, II and IV",
+    "I and IV"
+   ],
+   "answer": "I, II and IV",
+   "why": "Vijnaneshwara (Mitakshara), Hemadri and Jimutavahana (Dayabhaga) wrote on law; Rajashekhara was a poet.",
+   "numbering": "roman"
+  },
+  {
+   "id": "pyq-1995-4c5539",
+   "chapter": "05-marathas-successor-states",
+   "kind": "pyq",
+   "upsc": "1995",
+   "stem": "Ashtapradhan was a Council of Ministers",
+   "options": [
+    "in the Gupta Administration",
+    "in the Chola Administration",
+    "in the Vijayanagar Administration",
+    "in the Maratha Administration"
+   ],
+   "answer": "in the Maratha Administration",
+   "why": "The Ashtapradhan was Shivaji's council of eight ministers."
+  },
+  {
+   "id": "pyq-1995-b432fc",
+   "chapter": "04-vijayanagara-regional-kingdoms",
+   "kind": "pyq",
+   "upsc": "1995",
+   "stem": "Hugly was used as a base for piracy in the Bay of Bengal by",
+   "options": [
+    "the Portuguese",
+    "the French",
+    "the Danish",
+    "the British"
+   ],
+   "answer": "the Portuguese",
+   "why": "Portuguese pirates worked from Hugli until Shah Jahan drove them out in 1632."
+  },
+  {
+   "id": "pyq-1995-7da700",
+   "chapter": "05-marathas-successor-states",
+   "kind": "pyq",
+   "upsc": "1995",
+   "stem": "The ‘Modi script’ was employed in the documents of the",
+   "options": [
+    "Wodeyars",
+    "Zamorins",
+    "Hoysalas",
+    "Marathas"
+   ],
+   "answer": "Marathas",
+   "why": "The Marathas kept their records in Modi, a fast cursive script for Marathi."
+  },
+  {
+   "id": "f704f8d9cc",
+   "chapter": "01-delhi-sultanate",
+   "kind": "original",
+   "stem": "Kitab-ul-Hind, a careful study of Indian science and society, was written by a scholar who came with",
+   "options": [
+    "Mahmud of Ghazni",
+    "Muhammad Ghori",
+    "Timur",
+    "Babur"
+   ],
+   "answer": "Mahmud of Ghazni",
+   "why": "Al-Biruni wrote it after living in the north-west in the early 11th century.",
+   "difficulty": "easy"
+  },
+  {
+   "id": "e786c9e5ad",
+   "chapter": "01-delhi-sultanate",
+   "kind": "original",
+   "stem": "Consider the following about Mahmud of Ghazni.",
+   "statements": [
+    "He raided India about seventeen times between 1000 and 1027.",
+    "He sacked the Somnath temple in 1025.",
+    "He set up a lasting kingdom with its capital at Delhi."
+   ],
+   "tail": "How many of the above statements are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "answer": "Only two",
+   "why": "He came for wealth and returned home; ruling India began with Muhammad Ghori.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "9ad1608ae7",
+   "chapter": "01-delhi-sultanate",
+   "kind": "original",
+   "stem": "The poet Firdausi, author of the Shahnama, was linked with the court of",
+   "options": [
+    "Mahmud of Ghazni",
+    "Iltutmish",
+    "Alauddin Khalji",
+    "Akbar"
+   ],
+   "answer": "Mahmud of Ghazni",
+   "why": "The historian Utbi also served the same court.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "76f08a1f81",
+   "chapter": "01-delhi-sultanate",
+   "kind": "original",
+   "stem": "At Chandawar in 1194, Muhammad Ghori defeated",
+   "options": [
+    "Jaichand Gahadavala",
+    "Prithviraj Chauhan",
+    "Bhima II",
+    "Paramardi"
+   ],
+   "answer": "Jaichand Gahadavala",
+   "why": "That opened the Ganga valley after his win at the second battle of Tarain.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "eb1e140d7c",
+   "chapter": "01-delhi-sultanate",
+   "kind": "original",
+   "stem": "The Turkish commander who took Bihar and Bengal and destroyed Nalanda and Vikramashila was",
+   "options": [
+    "Bakhtiyar Khalji",
+    "Qutbuddin Aibak",
+    "Malik Kafur",
+    "Yildiz"
+   ],
+   "answer": "Bakhtiyar Khalji",
+   "why": "The raids took place around 1193-1200.",
+   "difficulty": "easy"
+  },
+  {
+   "id": "d0755ae0f0",
+   "chapter": "01-delhi-sultanate",
+   "kind": "original",
+   "stem": "Which of the following helped the Turks defeat the Rajput states?",
+   "statements": [
+    "Fast cavalry with mounted archers",
+    "Iron stirrups and better Central Asian horses",
+    "A single unified command"
+   ],
+   "tail": "Select the correct answer using the code given below.",
+   "options": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": "1, 2 and 3",
+   "why": "Rajput forces were feudal levies, each led by its own chief.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "3a4094f0a1",
+   "chapter": "01-delhi-sultanate",
+   "kind": "original",
+   "stem": "Qutbuddin Aibak was called \"Lakh Baksh\" because of his",
+   "options": [
+    "generosity",
+    "army size",
+    "land revenue",
+    "building works"
+   ],
+   "answer": "generosity",
+   "why": "The name means giver of lakhs.",
+   "difficulty": "easy"
+  },
+  {
+   "id": "baa0c96c18",
+   "chapter": "01-delhi-sultanate",
+   "kind": "original",
+   "stem": "The Qutub Minar takes its name from",
+   "options": [
+    "the Sufi saint Qutbuddin Bakhtiyar Kaki",
+    "Qutbuddin Aibak alone",
+    "Qutb Shah of Golconda",
+    "the Qutb star"
+   ],
+   "answer": "the Sufi saint Qutbuddin Bakhtiyar Kaki",
+   "why": "Aibak began the tower and Iltutmish completed it.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "a9d3885f7f",
+   "chapter": "01-delhi-sultanate",
+   "kind": "original",
+   "stem": "The Adhai Din ka Jhonpra mosque built under Aibak stands at",
+   "options": [
+    "Ajmer",
+    "Delhi",
+    "Lahore",
+    "Badaun"
+   ],
+   "answer": "Ajmer",
+   "why": "The Quwwat-ul-Islam mosque is his work in Delhi.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "6f986a6d9c",
+   "chapter": "01-delhi-sultanate",
+   "kind": "original",
+   "stem": "Consider the following about Iltutmish.",
+   "statements": [
+    "He received investiture from the Abbasid Caliph in 1229.",
+    "He formed the Turkan-i-Chahalgani.",
+    "He introduced the silver tanka and copper jital."
+   ],
+   "tail": "How many of the above statements are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "answer": "All three",
+   "why": "These moves gave him legitimacy, loyal nobles and a sound currency.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "972e0111f9",
+   "chapter": "01-delhi-sultanate",
+   "kind": "original",
+   "stem": "Under the iqta system, a muqti or iqtadar received",
+   "options": [
+    "the revenue of a territory in place of a salary",
+    "ownership of the land forever",
+    "a cash salary from the treasury",
+    "a share of trade tolls only"
+   ],
+   "answer": "the revenue of a territory in place of a salary",
+   "why": "In return he kept troops and order in that area.",
+   "difficulty": "easy"
+  },
+  {
+   "id": "a5a793e5c6",
+   "chapter": "01-delhi-sultanate",
+   "kind": "original",
+   "stem": "Razia Sultan lost the support of the Forty partly because of her favour to",
+   "options": [
+    "the Abyssinian Yaqut",
+    "Malik Kafur",
+    "Balban",
+    "Amir Khusrau"
+   ],
+   "answer": "the Abyssinian Yaqut",
+   "why": "She was the only woman ruler of the Delhi Sultanate.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "a5e2e66c5e",
+   "chapter": "01-delhi-sultanate",
+   "kind": "original",
+   "stem": "The Persian court customs sijda and paibos, brought in by Balban, meant",
+   "options": [
+    "prostration and kissing the Sultan's feet",
+    "branding horses and roll calls",
+    "land tax and grazing tax",
+    "poll tax and charity tax"
+   ],
+   "answer": "prostration and kissing the Sultan's feet",
+   "why": "They raised the Sultan far above the nobles.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "2b9b293a09",
+   "chapter": "01-delhi-sultanate",
+   "kind": "original",
+   "stem": "Balban's policy against the Mewati robbers near Delhi is known as",
+   "options": [
+    "blood and iron",
+    "divide and rule",
+    "peace and plenty",
+    "sulh-i-kul"
+   ],
+   "answer": "blood and iron",
+   "why": "He also strengthened frontier forts against the Mongols.",
+   "difficulty": "easy"
+  },
+  {
+   "id": "1771e1c311",
+   "chapter": "01-delhi-sultanate",
+   "kind": "original",
+   "stem": "The Khalji takeover is called a \"revolution\" mainly because",
+   "options": [
+    "power passed from a narrow Turkish nobility to men of talent, including Indian Muslims",
+    "the Sultanate became a republic",
+    "Hindu kings regained Delhi",
+    "the capital moved south"
+   ],
+   "answer": "power passed from a narrow Turkish nobility to men of talent, including Indian Muslims",
+   "why": "Kingship came to rest on power rather than birth.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "6791618b1b",
+   "chapter": "01-delhi-sultanate",
+   "kind": "original",
+   "stem": "When the Mongol Targhi besieged Delhi in 1303, Alauddin Khalji defended the city from",
+   "options": [
+    "Siri",
+    "Tughlaqabad",
+    "Firozabad",
+    "Daulatabad"
+   ],
+   "answer": "Siri",
+   "why": "He later made Siri a fortified city.",
+   "difficulty": "hard"
+  },
+  {
+   "id": "4021e0ae9b",
+   "chapter": "01-delhi-sultanate",
+   "kind": "original",
+   "stem": "Alauddin Khalji used dagh and chehra in the army to",
+   "options": [
+    "stop fraud in horses and soldiers",
+    "collect land tax",
+    "control markets",
+    "recruit nobles"
+   ],
+   "answer": "stop fraud in horses and soldiers",
+   "why": "Horses were branded and each soldier had a descriptive roll.",
+   "difficulty": "easy"
+  },
+  {
+   "id": "1993001aaf",
+   "chapter": "01-delhi-sultanate",
+   "kind": "original",
+   "stem": "Consider the following about Alauddin Khalji's land policy.",
+   "statements": [
+    "Land revenue was raised to half of the produce.",
+    "Revenue was fixed on measured land (masahat).",
+    "The privileges of khuts and muqaddams were increased."
+   ],
+   "tail": "How many of the above statements are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "answer": "Only two",
+   "why": "He cut the privileges of the village chiefs; he also taxed houses (ghari) and grazing (charai).",
+   "difficulty": "medium"
+  },
+  {
+   "id": "c79e9b8fdc",
+   "chapter": "01-delhi-sultanate",
+   "kind": "original",
+   "stem": "The Shahana-i-Mandi under Alauddin Khalji was",
+   "options": [
+    "the superintendent of the market",
+    "the head of the army",
+    "the chief judge",
+    "the keeper of the royal library"
+   ],
+   "answer": "the superintendent of the market",
+   "why": "Market control kept prices low so soldiers could live on small salaries.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "01a33174c9",
+   "chapter": "01-delhi-sultanate",
+   "kind": "original",
+   "stem": "Our main source on Alauddin Khalji's market control is",
+   "options": [
+    "Ziauddin Barani",
+    "Ibn Battuta",
+    "Minhaj-us-Siraj",
+    "Al-Biruni"
+   ],
+   "answer": "Ziauddin Barani",
+   "why": "He wrote the Tarikh-i-Firoz Shahi.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "d0a9467e31",
+   "chapter": "01-delhi-sultanate",
+   "kind": "original",
+   "stem": "The story of Padmini of Chittor comes from",
+   "options": [
+    "Malik Muhammad Jayasi's poem of 1540",
+    "Barani's history",
+    "Amir Khusrau's Khazain-ul-Futuh",
+    "a Chittor inscription of 1303"
+   ],
+   "answer": "Malik Muhammad Jayasi's poem of 1540",
+   "why": "It is a legend written over two centuries after the siege.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "7c8c1b38db",
+   "chapter": "01-delhi-sultanate",
+   "kind": "original",
+   "stem": "Which kingdom did Malik Kafur's southern raids (1307-1311) NOT target?",
+   "options": [
+    "The Vijayanagara kingdom",
+    "The Yadavas of Devagiri",
+    "The Kakatiyas of Warangal",
+    "The Hoysalas of Dwarasamudra"
+   ],
+   "answer": "The Vijayanagara kingdom",
+   "why": "Vijayanagara was founded only in 1336; the Pandyas of Madurai were also raided.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "7aead0b384",
+   "chapter": "01-delhi-sultanate",
+   "kind": "original",
+   "stem": "The Alai Darwaza (1311) is noted in Indian architecture for",
+   "options": [
+    "the first true arch and dome",
+    "the first double dome",
+    "the first battered walls",
+    "the first garden tomb"
+   ],
+   "answer": "the first true arch and dome",
+   "why": "It was built by Alauddin Khalji at the Qutub complex.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "55c5fb4b3d",
+   "chapter": "01-delhi-sultanate",
+   "kind": "original",
+   "stem": "Amir Khusrau, called Tuti-i-Hind, was a disciple of",
+   "options": [
+    "Nizamuddin Auliya",
+    "Moinuddin Chishti",
+    "Baba Farid",
+    "Bahauddin Zakariya"
+   ],
+   "answer": "Nizamuddin Auliya",
+   "why": "He wrote in Persian and Hindavi.",
+   "difficulty": "easy"
+  },
+  {
+   "id": "33e3aec9bc",
+   "chapter": "01-delhi-sultanate",
+   "kind": "original",
+   "stem": "The first Sultan to build canals was",
+   "options": [
+    "Ghiyasuddin Tughlaq",
+    "Firoz Shah Tughlaq",
+    "Alauddin Khalji",
+    "Iltutmish"
+   ],
+   "answer": "Ghiyasuddin Tughlaq",
+   "why": "Firoz later built the biggest network; Ghiyasuddin also built Tughlaqabad.",
+   "difficulty": "hard"
+  },
+  {
+   "id": "f1dc4a3d3b",
+   "chapter": "01-delhi-sultanate",
+   "kind": "original",
+   "stem": "Muhammad bin Tughlaq moved his capital in 1327 to",
+   "options": [
+    "Devagiri, renamed Daulatabad",
+    "Agra",
+    "Jaunpur",
+    "Warangal"
+   ],
+   "answer": "Devagiri, renamed Daulatabad",
+   "why": "He wanted to control the south from the centre.",
+   "difficulty": "easy"
+  },
+  {
+   "id": "d8052926b6",
+   "chapter": "01-delhi-sultanate",
+   "kind": "original",
+   "stem": "The main reason for Muhammad bin Tughlaq's token currency (1329) was",
+   "options": [
+    "a shortage of silver",
+    "a surplus of gold",
+    "a demand from traders",
+    "a Mongol tribute"
+   ],
+   "answer": "a shortage of silver",
+   "why": "Copper and bronze coins were easy to forge, so the scheme failed.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "27e9091315",
+   "chapter": "01-delhi-sultanate",
+   "kind": "original",
+   "stem": "The Diwan-i-Amir-Kohi set up by Muhammad bin Tughlaq dealt with",
+   "options": [
+    "agriculture",
+    "slaves",
+    "charity",
+    "markets"
+   ],
+   "answer": "agriculture",
+   "why": "He also gave farm loans called sondhar after the Doab revolts.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "5d98cdd32f",
+   "chapter": "01-delhi-sultanate",
+   "kind": "original",
+   "stem": "The Qarachil expedition of Muhammad bin Tughlaq was sent into",
+   "options": [
+    "the Kumaon hills",
+    "Khurasan",
+    "Bengal",
+    "the Deccan"
+   ],
+   "answer": "the Kumaon hills",
+   "why": "The army was destroyed there.",
+   "difficulty": "hard"
+  },
+  {
+   "id": "d878c746f6",
+   "chapter": "01-delhi-sultanate",
+   "kind": "original",
+   "stem": "Consider the following about Ibn Battuta.",
+   "statements": [
+    "He came from Morocco.",
+    "He served as qazi of Delhi under Muhammad bin Tughlaq.",
+    "His Rihla describes the dawa and uluq postal services."
+   ],
+   "tail": "How many of the above statements are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "answer": "All three",
+   "why": "The Sultan also sent him as an envoy to China.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "051c0e0f78",
+   "chapter": "01-delhi-sultanate",
+   "kind": "original",
+   "stem": "Which of the following broke away from the Sultanate during Muhammad bin Tughlaq's reign?",
+   "statements": [
+    "Vijayanagara (1336)",
+    "The Bahmani kingdom (1347)",
+    "The Mughal kingdom"
+   ],
+   "tail": "Select the correct answer using the code given below.",
+   "options": [
+    "1 only",
+    "1 and 2 only",
+    "2 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": "1 and 2 only",
+   "why": "The Mughals came from outside in 1526.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "da5e18257a",
+   "chapter": "01-delhi-sultanate",
+   "kind": "original",
+   "stem": "Consider the following about Firoz Shah Tughlaq.",
+   "statements": [
+    "He made iqtas and offices hereditary.",
+    "He imposed jizya on Brahmins, who had been exempt.",
+    "He raised many non-Sharia taxes."
+   ],
+   "tail": "How many of the above statements are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "answer": "Only two",
+   "why": "He abolished 24 non-Sharia taxes and kept only kharaj, khams, jizya and zakat.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "0c89130c3c",
+   "chapter": "01-delhi-sultanate",
+   "kind": "original",
+   "stem": "The Diwan-i-Khairat of Firoz Shah Tughlaq looked after",
+   "options": [
+    "charity, including marriages of poor girls",
+    "the army",
+    "slaves",
+    "hospitals only"
+   ],
+   "answer": "charity, including marriages of poor girls",
+   "why": "The Dar-ul-Shifa was his hospital.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "e80acc4f1c",
+   "chapter": "01-delhi-sultanate",
+   "kind": "original",
+   "stem": "Firoz Shah Tughlaq brought two Ashokan pillars to Delhi from",
+   "options": [
+    "Topra and Meerut",
+    "Sarnath and Sanchi",
+    "Lumbini and Rampurva",
+    "Kalsi and Girnar"
+   ],
+   "answer": "Topra and Meerut",
+   "why": "He also had Sanskrit works put into Persian.",
+   "difficulty": "hard"
+  },
+  {
+   "id": "77bafff2df",
+   "chapter": "01-delhi-sultanate",
+   "kind": "original",
+   "stem": "Which town was NOT founded by Firoz Shah Tughlaq?",
+   "options": [
+    "Agra",
+    "Hisar",
+    "Jaunpur",
+    "Fatehabad"
+   ],
+   "answer": "Agra",
+   "why": "Agra was founded by Sikandar Lodi in 1504.",
+   "difficulty": "hard"
+  },
+  {
+   "id": "473454b1bd",
+   "chapter": "01-delhi-sultanate",
+   "kind": "original",
+   "stem": "The gaz-i-Sikandari was",
+   "options": [
+    "a measure of land",
+    "a gold coin",
+    "a court title",
+    "a military rank"
+   ],
+   "answer": "a measure of land",
+   "why": "Sikandar Lodi introduced it; he wrote verse as Gulrukhi.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "693e196312",
+   "chapter": "01-delhi-sultanate",
+   "kind": "original",
+   "stem": "Babur's tactic of attacking from the flanks at Panipat (1526) is called",
+   "options": [
+    "tulughma",
+    "dagh",
+    "sijda",
+    "iqta"
+   ],
+   "answer": "tulughma",
+   "why": "With artillery it beat Ibrahim Lodi's larger army.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "b732115ab2",
+   "chapter": "01-delhi-sultanate",
+   "kind": "original",
+   "stem": "In the Sultanate, the Diwan-i-Insha handled",
+   "options": [
+    "royal correspondence",
+    "religious affairs",
+    "finance",
+    "the army"
+   ],
+   "answer": "royal correspondence",
+   "why": "The Diwan-i-Risalat dealt with religious affairs and foreign envoys.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "ef67f3a3a8",
+   "chapter": "01-delhi-sultanate",
+   "kind": "original",
+   "stem": "Consider the following pairs (tax : meaning).",
+   "statements": [
+    "Zakat : 2.5% on rich Muslims for charity",
+    "Khams : one-fifth of war booty to the state",
+    "Jizya : land tax on all peasants"
+   ],
+   "tail": "How many of the above pairs are correctly matched?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "answer": "Only two",
+   "why": "Jizya was a poll tax on non-Muslims; kharaj was the land tax.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "470a028c6e",
+   "chapter": "01-delhi-sultanate",
+   "kind": "original",
+   "stem": "A hundi in medieval Indian trade was",
+   "options": [
+    "a bill of exchange",
+    "a bullock cart",
+    "a land grant",
+    "a grain store"
+   ],
+   "answer": "a bill of exchange",
+   "why": "Merchants used it to move money without carrying coins.",
+   "difficulty": "easy"
+  },
+  {
+   "id": "391b0f6e02",
+   "chapter": "01-delhi-sultanate",
+   "kind": "original",
+   "stem": "Sloping (battered) walls, plain and fort-like, mark the architecture of the",
+   "options": [
+    "Tughlaqs",
+    "Lodis",
+    "Khaljis",
+    "Slave dynasty"
+   ],
+   "answer": "Tughlaqs",
+   "why": "The Lodis are known for the double dome and octagonal tombs.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "c9abc990bf",
+   "chapter": "01-delhi-sultanate",
+   "kind": "original",
+   "stem": "Tabaqat-i-Nasiri, a history of the early Sultanate, was written by",
+   "options": [
+    "Minhaj-us-Siraj",
+    "Ziauddin Barani",
+    "Shams Siraj Afif",
+    "Amir Khusrau"
+   ],
+   "answer": "Minhaj-us-Siraj",
+   "why": "Barani wrote the Tarikh-i-Firoz Shahi and Fatawa-i-Jahandari.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "86d60d6ba6",
+   "chapter": "01-delhi-sultanate",
+   "kind": "original",
+   "stem": "The word \"Urdu\" in zaban-i-urdu originally meant",
+   "options": [
+    "camp",
+    "court",
+    "poet",
+    "market"
+   ],
+   "answer": "camp",
+   "why": "The language grew among soldiers and local people in army camps.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "05ce4bb513",
+   "chapter": "02-mughals",
+   "kind": "original",
+   "stem": "Babur was descended from Timur on his father's side and, on his mother's side, from",
+   "options": [
+    "Chengiz Khan",
+    "the Safavids",
+    "the Lodis",
+    "the Abbasid Caliphs"
+   ],
+   "answer": "Chengiz Khan",
+   "why": "He lost Samarkand and Ferghana to the Uzbeks before turning to India.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "5c9e671daf",
+   "chapter": "02-mughals",
+   "kind": "original",
+   "stem": "In the First Battle of Panipat, the araba used by Babur was",
+   "options": [
+    "a line of carts tied together as a defence",
+    "a heavy cannon",
+    "a cavalry charge from the flanks",
+    "a trench filled with water"
+   ],
+   "answer": "a line of carts tied together as a defence",
+   "why": "His gunners Ustad Ali and Mustafa fired from behind it.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "2bcdea1790",
+   "chapter": "02-mughals",
+   "kind": "original",
+   "stem": "Arrange Babur's battles in chronological order.",
+   "statements": [
+    "Chanderi",
+    "Khanwa",
+    "Ghaghara",
+    "First Panipat"
+   ],
+   "tail": "Select the correct order.",
+   "options": [
+    "4-2-1-3",
+    "4-1-2-3",
+    "2-4-1-3",
+    "4-2-3-1"
+   ],
+   "answer": "4-2-1-3",
+   "why": "Panipat 1526, Khanwa 1527, Chanderi 1528, Ghaghara 1529.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "2740a41bad",
+   "chapter": "02-mughals",
+   "kind": "original",
+   "stem": "Before the battle of Khanwa, Babur abolished the tamgha on Muslims. The tamgha was",
+   "options": [
+    "a trade tax",
+    "a pilgrim tax",
+    "a land tax",
+    "a poll tax"
+   ],
+   "answer": "a trade tax",
+   "why": "He also declared jihad and broke his wine cups.",
+   "difficulty": "hard"
+  },
+  {
+   "id": "badab3b2df",
+   "chapter": "02-mughals",
+   "kind": "original",
+   "stem": "The Baburnama was written in",
+   "options": [
+    "Turki (Chaghatai)",
+    "Persian",
+    "Arabic",
+    "Urdu"
+   ],
+   "answer": "Turki (Chaghatai)",
+   "why": "Abdur Rahim Khan-i-Khanan later translated it into Persian.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "42dc2c48f7",
+   "chapter": "02-mughals",
+   "kind": "original",
+   "stem": "Humayun lost his kingdom to Sher Shah Suri at the battles of",
+   "options": [
+    "Chausa (1539) and Kannauj (1540)",
+    "Panipat and Khanwa",
+    "Samugarh and Dharmat",
+    "Haldighati and Chittor"
+   ],
+   "answer": "Chausa (1539) and Kannauj (1540)",
+   "why": "He then spent about fifteen years in exile in Persia.",
+   "difficulty": "easy"
+  },
+  {
+   "id": "534a883e56",
+   "chapter": "02-mughals",
+   "kind": "original",
+   "stem": "Consider the following about Sher Shah Suri.",
+   "statements": [
+    "He issued the silver rupiya.",
+    "He fixed land revenue at one-third of the produce.",
+    "He introduced the mansabdari system."
+   ],
+   "tail": "How many of the above statements are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "answer": "Only two",
+   "why": "Mansabdari came under Akbar in the 1570s.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "5399ddbaa5",
+   "chapter": "02-mughals",
+   "kind": "original",
+   "stem": "Under Sher Shah, the qabuliyat signed by a peasant was",
+   "options": [
+    "a deed accepting the revenue demand",
+    "a title deed to his land",
+    "a loan agreement",
+    "a military oath"
+   ],
+   "answer": "a deed accepting the revenue demand",
+   "why": "The state in turn gave him a patta, the title deed.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "ee96e98468",
+   "chapter": "02-mughals",
+   "kind": "original",
+   "stem": "Sher Shah's tomb stands at",
+   "options": [
+    "Sasaram",
+    "Delhi",
+    "Agra",
+    "Jaunpur"
+   ],
+   "answer": "Sasaram",
+   "why": "He also built the Purana Qila in Delhi.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "beb735bf23",
+   "chapter": "02-mughals",
+   "kind": "original",
+   "stem": "Humayun died in 1556 after falling from the stairs of",
+   "options": [
+    "the Sher Mandal, his library",
+    "the Buland Darwaza",
+    "the Agra Fort",
+    "the Purana Qila gate"
+   ],
+   "answer": "the Sher Mandal, his library",
+   "why": "His son Akbar was then thirteen.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "0155edeea2",
+   "chapter": "02-mughals",
+   "kind": "original",
+   "stem": "At the Second Battle of Panipat (1556), the Mughals under Bairam Khan defeated",
+   "options": [
+    "Hemu",
+    "Ibrahim Lodi",
+    "Rana Sanga",
+    "Sher Shah"
+   ],
+   "answer": "Hemu",
+   "why": "Hemu had taken the title Vikramaditya.",
+   "difficulty": "easy"
+  },
+  {
+   "id": "d6ac40d19a",
+   "chapter": "02-mughals",
+   "kind": "original",
+   "stem": "Akbar's first marriage alliance with a Rajput house (1562) was with the family of",
+   "options": [
+    "Bharmal of Amber",
+    "Maharana Pratap",
+    "Rana Sanga",
+    "Jaswant Singh"
+   ],
+   "answer": "Bharmal of Amber",
+   "why": "Rajputs also received high mansabs and kept their lands as watan jagirs.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "a84e32481a",
+   "chapter": "02-mughals",
+   "kind": "original",
+   "stem": "Akbar abolished the pilgrim tax and jizya in",
+   "options": [
+    "1563 and 1564",
+    "1556 and 1562",
+    "1575 and 1579",
+    "1582 and 1605"
+   ],
+   "answer": "1563 and 1564",
+   "why": "Both steps were meant to win over Hindu subjects.",
+   "difficulty": "hard"
+  },
+  {
+   "id": "883e91b715",
+   "chapter": "02-mughals",
+   "kind": "original",
+   "stem": "In the mansabdari system, the sawar rank showed",
+   "options": [
+    "the number of horsemen to be maintained",
+    "personal pay and status",
+    "the number of jagirs held",
+    "years of service"
+   ],
+   "answer": "the number of horsemen to be maintained",
+   "why": "The zat rank fixed personal status and salary.",
+   "difficulty": "easy"
+  },
+  {
+   "id": "dd085e2fc3",
+   "chapter": "02-mughals",
+   "kind": "original",
+   "stem": "Consider the following about the mansabdari system.",
+   "statements": [
+    "Mansabs were hereditary.",
+    "Officers were usually paid through jagirs.",
+    "The do-aspa sih-aspa rank was added under Jahangir."
+   ],
+   "tail": "How many of the above statements are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "answer": "Only two",
+   "why": "A mansab died with its holder; it was not inherited.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "e86b352be2",
+   "chapter": "02-mughals",
+   "kind": "original",
+   "stem": "Mughal jagirs were transferred every few years mainly to",
+   "options": [
+    "stop nobles building a local power base",
+    "reward peasants",
+    "reduce revenue",
+    "promote trade"
+   ],
+   "answer": "stop nobles building a local power base",
+   "why": "Khalisa was crown land whose revenue went to the treasury.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "b61209fa3d",
+   "chapter": "02-mughals",
+   "kind": "original",
+   "stem": "The dahsala system of Raja Todar Mal fixed revenue on",
+   "options": [
+    "the average produce and prices of the last ten years",
+    "one crop sharing at harvest",
+    "a rough estimate by village headmen",
+    "the produce of a single good year"
+   ],
+   "answer": "the average produce and prices of the last ten years",
+   "why": "The demand was one-third of the average, paid in cash.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "15ec817c39",
+   "chapter": "02-mughals",
+   "kind": "original",
+   "stem": "Under the Mughal land classification, parauti land was land that",
+   "options": [
+    "was left fallow for one or two years",
+    "was cultivated every year",
+    "was left fallow for three or four years",
+    "was left fallow for five years or more"
+   ],
+   "answer": "was left fallow for one or two years",
+   "why": "Polaj was cultivated every year, chachar rested 3-4 years, banjar 5 or more.",
+   "difficulty": "hard"
+  },
+  {
+   "id": "ea3a070a3d",
+   "chapter": "02-mughals",
+   "kind": "original",
+   "stem": "Consider the following pairs (Mughal office : duty).",
+   "statements": [
+    "Mir Saman : household and workshops (karkhanas)",
+    "Sadr-us-Sudur : religious grants and charity",
+    "Faujdar : head of the royal treasury"
+   ],
+   "tail": "How many of the above pairs are correctly matched?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "answer": "Only two",
+   "why": "The faujdar kept law and order in a sarkar.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "a51d965829",
+   "chapter": "02-mughals",
+   "kind": "original",
+   "stem": "The Mughal grant of revenue-free land to scholars and holy men was called",
+   "options": [
+    "madad-i-maash",
+    "khalisa",
+    "watan jagir",
+    "polaj"
+   ],
+   "answer": "madad-i-maash",
+   "why": "It was also called suyurghal and was handled by the sadr.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "15a7764224",
+   "chapter": "02-mughals",
+   "kind": "original",
+   "stem": "Nankar or malikana in Mughal India was",
+   "options": [
+    "the zamindar's share of the revenue",
+    "a military rank",
+    "a tax on traders",
+    "a crown land"
+   ],
+   "answer": "the zamindar's share of the revenue",
+   "why": "Zamindari rights were hereditary and could be sold.",
+   "difficulty": "hard"
+  },
+  {
+   "id": "1a584f5d2d",
+   "chapter": "02-mughals",
+   "kind": "original",
+   "stem": "The Mahzar of 1579 allowed Akbar to",
+   "options": [
+    "choose between conflicting interpretations of Muslim law",
+    "abolish jizya",
+    "build the Ibadat Khana",
+    "start the dahsala system"
+   ],
+   "answer": "choose between conflicting interpretations of Muslim law",
+   "why": "It meant the ulema could no longer overrule the emperor.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "2e686bf7fe",
+   "chapter": "02-mughals",
+   "kind": "original",
+   "stem": "Consider the following about Din-i-Ilahi.",
+   "statements": [
+    "It was a new religion with a large following.",
+    "It was a small discipleship based on loyalty to the emperor.",
+    "Birbal joined it."
+   ],
+   "tail": "Which of the statements given above are correct?",
+   "options": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": "2 and 3 only",
+   "why": "It was also called Tauhid-i-Ilahi and began around 1582.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "dc5d6d7b20",
+   "chapter": "02-mughals",
+   "kind": "original",
+   "stem": "The Jain monk invited by Akbar to the debates at Fatehpur Sikri was",
+   "options": [
+    "Hiravijaya Suri",
+    "Hemachandra",
+    "Bhadrabahu",
+    "Jinasena"
+   ],
+   "answer": "Hiravijaya Suri",
+   "why": "Jesuits from Goa and Zoroastrians also took part.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "741538c46f",
+   "chapter": "02-mughals",
+   "kind": "original",
+   "stem": "The Razmnama is the Persian translation of the",
+   "options": [
+    "Mahabharata",
+    "Ramayana",
+    "Atharvaveda",
+    "Panchatantra"
+   ],
+   "answer": "Mahabharata",
+   "why": "It was made in Akbar's translation bureau (maktab khana).",
+   "difficulty": "easy"
+  },
+  {
+   "id": "1b4c37f206",
+   "chapter": "02-mughals",
+   "kind": "original",
+   "stem": "Lilavati, the mathematical work, was translated into Persian under Akbar by",
+   "options": [
+    "Faizi",
+    "Abul Fazl",
+    "Badauni",
+    "Nizamuddin Panipati"
+   ],
+   "answer": "Faizi",
+   "why": "Faizi was the brother of Abul Fazl.",
+   "difficulty": "hard"
+  },
+  {
+   "id": "37dfcdf9ae",
+   "chapter": "02-mughals",
+   "kind": "original",
+   "stem": "The Ain-i-Akbari, with revenue and administrative statistics, was written by",
+   "options": [
+    "Abul Fazl",
+    "Badauni",
+    "Faizi",
+    "Abdur Rahim"
+   ],
+   "answer": "Abul Fazl",
+   "why": "It forms part of his Akbarnama.",
+   "difficulty": "easy"
+  },
+  {
+   "id": "4f74e8304d",
+   "chapter": "02-mughals",
+   "kind": "original",
+   "stem": "A critical view of Akbar's religious policy is found in",
+   "options": [
+    "Badauni's Muntakhab-ut-Tawarikh",
+    "Abul Fazl's Akbarnama",
+    "Jahangir's Tuzuk",
+    "Lahori's Padshahnama"
+   ],
+   "answer": "Badauni's Muntakhab-ut-Tawarikh",
+   "why": "Badauni disliked the move away from orthodoxy.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "0b643db9fa",
+   "chapter": "02-mughals",
+   "kind": "original",
+   "stem": "The Buland Darwaza at Fatehpur Sikri celebrates Akbar's victory in",
+   "options": [
+    "Gujarat",
+    "Bengal",
+    "Kashmir",
+    "Khandesh"
+   ],
+   "answer": "Gujarat",
+   "why": "Salim Chishti's dargah stands in the same mosque courtyard.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "57f696961e",
+   "chapter": "02-mughals",
+   "kind": "original",
+   "stem": "Humayun's tomb, the first large Mughal garden-tomb with a charbagh, was built by",
+   "options": [
+    "Hamida Banu Begum",
+    "Akbar alone",
+    "Nur Jahan",
+    "Jahanara"
+   ],
+   "answer": "Hamida Banu Begum",
+   "why": "The Persian architect was Mirak Mirza Ghiyas.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "e8a3fb1dea",
+   "chapter": "02-mughals",
+   "kind": "original",
+   "stem": "Nur Jahan's junta at court included her",
+   "options": [
+    "father Itimad-ud-Daula and brother Asaf Khan",
+    "sons Khurram and Khusrau",
+    "husband Akbar",
+    "cousin Bairam Khan"
+   ],
+   "answer": "father Itimad-ud-Daula and brother Asaf Khan",
+   "why": "Power under Jahangir gathered around this family circle.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "affd868f8a",
+   "chapter": "02-mughals",
+   "kind": "original",
+   "stem": "Guru Arjan Dev was executed in 1606 by Jahangir for",
+   "options": [
+    "helping the rebel prince Khusrau",
+    "refusing to pay jizya",
+    "building the Golden Temple",
+    "founding the Khalsa"
+   ],
+   "answer": "helping the rebel prince Khusrau",
+   "why": "Guru Tegh Bahadur was executed later, in 1675, under Aurangzeb.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "4c643e293f",
+   "chapter": "02-mughals",
+   "kind": "original",
+   "stem": "The Mughal painter famous for birds and animals, such as the Siberian crane, was",
+   "options": [
+    "Ustad Mansur",
+    "Abul Hasan",
+    "Bishandas",
+    "Abdus Samad"
+   ],
+   "answer": "Ustad Mansur",
+   "why": "Abul Hasan was called Nadir-uz-Zaman and Bishandas painted portraits.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "98739123ff",
+   "chapter": "02-mughals",
+   "kind": "original",
+   "stem": "The Taj Mahal's chief architect is usually named as",
+   "options": [
+    "Ustad Ahmad Lahori",
+    "Mirak Mirza Ghiyas",
+    "Ustad Mansur",
+    "Abdul Hamid Lahori"
+   ],
+   "answer": "Ustad Ahmad Lahori",
+   "why": "Abdul Hamid Lahori was the court historian of Shah Jahan.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "da5fd65e0e",
+   "chapter": "02-mughals",
+   "kind": "original",
+   "stem": "The Peacock Throne was carried off from Delhi in 1739 by",
+   "options": [
+    "Nadir Shah",
+    "Ahmad Shah Abdali",
+    "Timur",
+    "Shah Abbas"
+   ],
+   "answer": "Nadir Shah",
+   "why": "He also took the Koh-i-noor.",
+   "difficulty": "easy"
+  },
+  {
+   "id": "4888bb93d6",
+   "chapter": "02-mughals",
+   "kind": "original",
+   "stem": "Dara Shikoh's Majma-ul-Bahrain compares",
+   "options": [
+    "Sufism and Vedanta",
+    "Islam and Christianity",
+    "Persian and Sanskrit grammar",
+    "Mughal and Rajput painting"
+   ],
+   "answer": "Sufism and Vedanta",
+   "why": "He also translated 52 Upanishads as the Sirr-i-Akbar.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "acf3d11950",
+   "chapter": "02-mughals",
+   "kind": "original",
+   "stem": "Dara Shikoh was finally defeated by Aurangzeb in 1658 at",
+   "options": [
+    "Samugarh",
+    "Dharmat",
+    "Khanwa",
+    "Haldighati"
+   ],
+   "answer": "Samugarh",
+   "why": "The war of succession ran from 1657 to 1658.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "78635b8559",
+   "chapter": "02-mughals",
+   "kind": "original",
+   "stem": "The European visitor who wrote that there was no private property in land in Mughal India was",
+   "options": [
+    "Francois Bernier",
+    "Tavernier",
+    "Manucci",
+    "Peter Mundy"
+   ],
+   "answer": "Francois Bernier",
+   "why": "His view fed the European idea of Oriental despotism.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "4b32d4d17b",
+   "chapter": "02-mughals",
+   "kind": "original",
+   "stem": "Consider the following about Aurangzeb.",
+   "statements": [
+    "He reimposed jizya in 1679.",
+    "He annexed Bijapur and Golconda.",
+    "He died at Delhi and is buried in Humayun's tomb."
+   ],
+   "tail": "How many of the above statements are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "answer": "Only two",
+   "why": "He died at Ahmednagar and is buried at Khuldabad.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "8b9d9b3e81",
+   "chapter": "02-mughals",
+   "kind": "original",
+   "stem": "Guru Gobind Singh founded the Khalsa in",
+   "options": [
+    "1699",
+    "1675",
+    "1606",
+    "1708"
+   ],
+   "answer": "1699",
+   "why": "It was one of many revolts against Aurangzeb's rule.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "98f7fd1b61",
+   "chapter": "02-mughals",
+   "kind": "original",
+   "stem": "Be-jagiri, a cause of Mughal decline, refers to",
+   "options": [
+    "nobles without jagirs",
+    "jagirs without nobles",
+    "peasants without land",
+    "a tax on jagirs"
+   ],
+   "answer": "nobles without jagirs",
+   "why": "Satish Chandra traced the decline to this jagirdari crisis.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "5fc843902f",
+   "chapter": "02-mughals",
+   "kind": "original",
+   "stem": "The farman of 1717 giving trade privileges to the English Company was issued by",
+   "options": [
+    "Farrukhsiyar",
+    "Muhammad Shah",
+    "Bahadur Shah I",
+    "Jahandar Shah"
+   ],
+   "answer": "Farrukhsiyar",
+   "why": "The Sayyid brothers were the kingmakers of this period.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "96f3a50a37",
+   "chapter": "03-bhakti-sufi",
+   "kind": "original",
+   "stem": "Which of the following are early roots of the bhakti idea?",
+   "statements": [
+    "The Bhagavad Gita",
+    "The Puranas",
+    "The Shvetashvatara Upanishad"
+   ],
+   "tail": "Select the correct answer using the code given below.",
+   "options": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": "1, 2 and 3",
+   "why": "Loving devotion to a personal God is an old idea in these texts.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "86609a750e",
+   "chapter": "03-bhakti-sufi",
+   "kind": "original",
+   "stem": "The hymns of Appar, Sambandar and Sundarar are collected in the",
+   "options": [
+    "Tevaram",
+    "Nalayira Divya Prabandham",
+    "Tiruppavai",
+    "Vachanas"
+   ],
+   "answer": "Tevaram",
+   "why": "They were Shaiva Nayanars; the full Shaiva canon is the Tirumurai.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "27d3e3c821",
+   "chapter": "03-bhakti-sufi",
+   "kind": "original",
+   "stem": "The Nalayira Divya Prabandham, called the Tamil Veda, was compiled by",
+   "options": [
+    "Nathamuni",
+    "Ramanuja",
+    "Nammalvar",
+    "Manikkavasagar"
+   ],
+   "answer": "Nathamuni",
+   "why": "He collected the hymns of the twelve Alvars in the 10th century.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "c209e534b7",
+   "chapter": "03-bhakti-sufi",
+   "kind": "original",
+   "stem": "Karaikkal Ammaiyar was",
+   "options": [
+    "a woman Nayanar saint",
+    "a woman Alvar saint",
+    "a Chola queen",
+    "a Lingayat poet"
+   ],
+   "answer": "a woman Nayanar saint",
+   "why": "Andal was the only woman among the Alvars.",
+   "difficulty": "hard"
+  },
+  {
+   "id": "bb9c90920d",
+   "chapter": "03-bhakti-sufi",
+   "kind": "original",
+   "stem": "Consider the following about the Tamil bhakti saints.",
+   "statements": [
+    "They sang in Tamil rather than Sanskrit.",
+    "Some of them came from castes treated as untouchable.",
+    "They were close allies of the Buddhists and Jains."
+   ],
+   "tail": "How many of the above statements are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "answer": "Only two",
+   "why": "They opposed Buddhism and Jainism, rivals for royal patronage.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "402495a2d7",
+   "chapter": "03-bhakti-sufi",
+   "kind": "original",
+   "stem": "Consider the following pairs (acharya : school).",
+   "statements": [
+    "Ramanuja : Vishishtadvaita",
+    "Madhvacharya : Dvaita",
+    "Nimbarka : Shuddhadvaita"
+   ],
+   "tail": "How many of the above pairs are correctly matched?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "answer": "Only two",
+   "why": "Nimbarka taught Dvaitadvaita; Shuddhadvaita was Vallabhacharya's.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "8ab310830c",
+   "chapter": "03-bhakti-sufi",
+   "kind": "original",
+   "stem": "Which of the following is NOT one of the four mathas set up by Shankaracharya?",
+   "options": [
+    "Udupi",
+    "Sringeri",
+    "Dwarka",
+    "Jyotirmath"
+   ],
+   "answer": "Udupi",
+   "why": "Udupi is linked with Madhvacharya; Puri is the fourth Shankara matha.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "04550b70bf",
+   "chapter": "03-bhakti-sufi",
+   "kind": "original",
+   "stem": "Prapatti, total surrender to God, is a key idea of",
+   "options": [
+    "Ramanuja",
+    "Shankaracharya",
+    "Basavanna",
+    "Kabir"
+   ],
+   "answer": "Ramanuja",
+   "why": "He held that souls and the world are real parts of God.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "16010c4859",
+   "chapter": "03-bhakti-sufi",
+   "kind": "original",
+   "stem": "Basavanna, leader of the Virashaivas, was a minister of the Kalachuri king",
+   "options": [
+    "Bijjala",
+    "Krishnadeva Raya",
+    "Vikramaditya VI",
+    "Ballala II"
+   ],
+   "answer": "Bijjala",
+   "why": "Allama Prabhu and Akkamahadevi were in the same movement.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "625e726d9b",
+   "chapter": "03-bhakti-sufi",
+   "kind": "original",
+   "stem": "Consider the following about the Lingayats.",
+   "statements": [
+    "They supported widow remarriage.",
+    "They buried their dead.",
+    "Their poems, called vachanas, were in Telugu."
+   ],
+   "tail": "How many of the above statements are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "answer": "Only two",
+   "why": "The vachanas are in Kannada.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "abe3c1937b",
+   "chapter": "03-bhakti-sufi",
+   "kind": "original",
+   "stem": "The Varkari sect of Maharashtra centres on the worship of",
+   "options": [
+    "Vithoba of Pandharpur",
+    "Jagannath of Puri",
+    "Shrinathji of Nathdwara",
+    "Venkateshwara of Tirupati"
+   ],
+   "answer": "Vithoba of Pandharpur",
+   "why": "Its annual wari pilgrimage still continues.",
+   "difficulty": "easy"
+  },
+  {
+   "id": "c39246ae0a",
+   "chapter": "03-bhakti-sufi",
+   "kind": "original",
+   "stem": "The Jnaneshwari is",
+   "options": [
+    "a Marathi commentary on the Bhagavad Gita",
+    "a Kannada book of vachanas",
+    "a Tamil hymn collection",
+    "a Persian Sufi text"
+   ],
+   "answer": "a Marathi commentary on the Bhagavad Gita",
+   "why": "Jnaneshwar wrote it in the 13th century.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "f206fabe69",
+   "chapter": "03-bhakti-sufi",
+   "kind": "original",
+   "stem": "Chokhamela, a Varkari saint, came from the",
+   "options": [
+    "Mahar community",
+    "Brahmin community",
+    "Jat peasantry",
+    "weaver caste"
+   ],
+   "answer": "Mahar community",
+   "why": "The Varkaris welcomed devotees of every caste.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "29f361a09d",
+   "chapter": "03-bhakti-sufi",
+   "kind": "original",
+   "stem": "Dasbodh is a work of",
+   "options": [
+    "Ramdas",
+    "Tukaram",
+    "Eknath",
+    "Namdev"
+   ],
+   "answer": "Ramdas",
+   "why": "Tradition calls Ramdas the guru of Shivaji.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "995ef04535",
+   "chapter": "03-bhakti-sufi",
+   "kind": "original",
+   "stem": "Which of the following were disciples of Ramananda?",
+   "statements": [
+    "Kabir",
+    "Raidas",
+    "Tulsidas"
+   ],
+   "tail": "Select the correct answer using the code given below.",
+   "options": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": "1 and 2 only",
+   "why": "Tulsidas lived in the 16th century, long after Ramananda.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "ae8ec297a7",
+   "chapter": "03-bhakti-sufi",
+   "kind": "original",
+   "stem": "Tulsidas wrote the Ramcharitmanas in",
+   "options": [
+    "Awadhi",
+    "Braj",
+    "Sanskrit",
+    "Maithili"
+   ],
+   "answer": "Awadhi",
+   "why": "He was a contemporary of Akbar.",
+   "difficulty": "easy"
+  },
+  {
+   "id": "8300de4100",
+   "chapter": "03-bhakti-sufi",
+   "kind": "original",
+   "stem": "Surdas, the blind poet of Krishna, was a disciple of",
+   "options": [
+    "Vallabhacharya",
+    "Ramananda",
+    "Chaitanya",
+    "Nimbarka"
+   ],
+   "answer": "Vallabhacharya",
+   "why": "His Sursagar is in Braj.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "9dfa957740",
+   "chapter": "03-bhakti-sufi",
+   "kind": "original",
+   "stem": "Mirabai was a Rajput princess of Merta who married into the royal house of",
+   "options": [
+    "Mewar",
+    "Amber",
+    "Marwar",
+    "Bundi"
+   ],
+   "answer": "Mewar",
+   "why": "Tradition makes her a disciple of Raidas.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "4e894eaf66",
+   "chapter": "03-bhakti-sufi",
+   "kind": "original",
+   "stem": "Sankirtan, group chanting and dancing in praise of Radha-Krishna, was spread by",
+   "options": [
+    "Chaitanya Mahaprabhu",
+    "Sankaradeva",
+    "Kabir",
+    "Basavanna"
+   ],
+   "answer": "Chaitanya Mahaprabhu",
+   "why": "His Gaudiya Vaishnavism began in Bengal and later inspired ISKCON.",
+   "difficulty": "easy"
+  },
+  {
+   "id": "1fd72b73b3",
+   "chapter": "03-bhakti-sufi",
+   "kind": "original",
+   "stem": "Consider the following about Sankaradeva of Assam.",
+   "statements": [
+    "He taught Ekasarana dharma, devotion to one God.",
+    "He set up sattras and namghars.",
+    "The Sattriya dance grew from his tradition."
+   ],
+   "tail": "How many of the above statements are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "answer": "All three",
+   "why": "He also created the Ankiya Naat plays.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "dfdb5ee8f9",
+   "chapter": "03-bhakti-sufi",
+   "kind": "original",
+   "stem": "The saint called the father of Carnatic music is",
+   "options": [
+    "Purandara Dasa",
+    "Tyagaraja",
+    "Annamacharya",
+    "Kanaka Dasa"
+   ],
+   "answer": "Purandara Dasa",
+   "why": "He lived in 16th-century Karnataka.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "a36d422522",
+   "chapter": "03-bhakti-sufi",
+   "kind": "original",
+   "stem": "The difference between saguna and nirguna bhakti is that",
+   "options": [
+    "saguna worships God with form and nirguna God without form",
+    "saguna rejects caste and nirguna accepts it",
+    "saguna is Sufi and nirguna is Hindu",
+    "saguna uses Sanskrit and nirguna Persian"
+   ],
+   "answer": "saguna worships God with form and nirguna God without form",
+   "why": "Tulsidas and Surdas are saguna poets; Kabir and Nanak are nirguna.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "89b137b32e",
+   "chapter": "03-bhakti-sufi",
+   "kind": "original",
+   "stem": "Kabir's sayings, called dohas and sakhis, are collected in the",
+   "options": [
+    "Bijak",
+    "Dasbodh",
+    "Sursagar",
+    "Tevaram"
+   ],
+   "answer": "Bijak",
+   "why": "Some of his verses are also in the Guru Granth Sahib.",
+   "difficulty": "easy"
+  },
+  {
+   "id": "2d720520b3",
+   "chapter": "03-bhakti-sufi",
+   "kind": "original",
+   "stem": "Guru Nanak's teachings of kirat karni and vand chakna mean",
+   "options": [
+    "honest work and sharing with others",
+    "remembering God's name and singing",
+    "pilgrimage and fasting",
+    "renouncing the world and begging"
+   ],
+   "answer": "honest work and sharing with others",
+   "why": "Nam japna, remembering God's name, was the third pillar.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "95a6aa8862",
+   "chapter": "03-bhakti-sufi",
+   "kind": "original",
+   "stem": "Guru Nanak was born at Talwandi, now known as",
+   "options": [
+    "Nankana Sahib",
+    "Kartarpur",
+    "Amritsar",
+    "Anandpur Sahib"
+   ],
+   "answer": "Nankana Sahib",
+   "why": "He later founded the town of Kartarpur.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "8f4ec09f31",
+   "chapter": "03-bhakti-sufi",
+   "kind": "original",
+   "stem": "Consider the following pairs (Sikh Guru : contribution).",
+   "statements": [
+    "Guru Angad : Gurmukhi script",
+    "Guru Amar Das : manji system",
+    "Guru Hargobind : Akal Takht"
+   ],
+   "tail": "How many of the above pairs are correctly matched?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "answer": "All three",
+   "why": "Hargobind's two swords stood for miri (worldly power) and piri (spiritual authority).",
+   "difficulty": "medium"
+  },
+  {
+   "id": "11b2e2a36e",
+   "chapter": "03-bhakti-sufi",
+   "kind": "original",
+   "stem": "The land for the town of Amritsar was granted by Akbar to",
+   "options": [
+    "Guru Ram Das",
+    "Guru Nanak",
+    "Guru Arjan Dev",
+    "Guru Hargobind"
+   ],
+   "answer": "Guru Ram Das",
+   "why": "Guru Arjan Dev later built the Harmandir Sahib there.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "9aca9aca29",
+   "chapter": "03-bhakti-sufi",
+   "kind": "original",
+   "stem": "The Guru who declared the Guru Granth Sahib the eternal Guru was",
+   "options": [
+    "Guru Gobind Singh",
+    "Guru Arjan Dev",
+    "Guru Tegh Bahadur",
+    "Guru Har Krishan"
+   ],
+   "answer": "Guru Gobind Singh",
+   "why": "He also founded the Khalsa in 1699.",
+   "difficulty": "easy"
+  },
+  {
+   "id": "3ed44b54c2",
+   "chapter": "03-bhakti-sufi",
+   "kind": "original",
+   "stem": "In Sufi terms, a khanqah is",
+   "options": [
+    "a hospice where a master lived with disciples",
+    "the tomb of a saint",
+    "the death anniversary of a saint",
+    "a gathering for music"
+   ],
+   "answer": "a hospice where a master lived with disciples",
+   "why": "A dargah is a shrine at the tomb, the urs a death anniversary and sama a music gathering.",
+   "difficulty": "easy"
+  },
+  {
+   "id": "756bc7c3a1",
+   "chapter": "03-bhakti-sufi",
+   "kind": "original",
+   "stem": "Fana in Sufi thought means",
+   "options": [
+    "dissolving the self in God",
+    "remembering God's name",
+    "a chain of masters",
+    "a vow of poverty"
+   ],
+   "answer": "dissolving the self in God",
+   "why": "Zikr is remembering God's name; a silsila is a chain or order.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "e5a7ecf784",
+   "chapter": "03-bhakti-sufi",
+   "kind": "original",
+   "stem": "Consider the following about the Chishti order in India.",
+   "statements": [
+    "It was founded in India by Muinuddin Chishti at Ajmer.",
+    "Its saints readily accepted state land grants and posts.",
+    "It used sama and local languages."
+   ],
+   "tail": "How many of the above statements are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "answer": "Only two",
+   "why": "The Chishtis kept away from the state; the Suhrawardis accepted grants.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "70fcf1bb18",
+   "chapter": "03-bhakti-sufi",
+   "kind": "original",
+   "stem": "Baba Farid, whose verses are in the Guru Granth Sahib, had his centre at",
+   "options": [
+    "Pakpattan",
+    "Ajmer",
+    "Multan",
+    "Gulbarga"
+   ],
+   "answer": "Pakpattan",
+   "why": "His title was Ganj-i-Shakar.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "e108f9b059",
+   "chapter": "03-bhakti-sufi",
+   "kind": "original",
+   "stem": "The Suhrawardi order in India was led from Multan by",
+   "options": [
+    "Bahauddin Zakariya",
+    "Nizamuddin Auliya",
+    "Baqi Billah",
+    "Mian Mir"
+   ],
+   "answer": "Bahauddin Zakariya",
+   "why": "It worked mostly in Punjab and Sindh.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "a9c04a45a6",
+   "chapter": "03-bhakti-sufi",
+   "kind": "original",
+   "stem": "Shaikh Ahmad Sirhindi, called the Mujaddid, belonged to the",
+   "options": [
+    "Naqshbandi order",
+    "Chishti order",
+    "Qadiri order",
+    "Rishi order"
+   ],
+   "answer": "Naqshbandi order",
+   "why": "He was orthodox and preached wahdat-ul-shuhud against Akbar's liberal policies.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "06d7b82f11",
+   "chapter": "03-bhakti-sufi",
+   "kind": "original",
+   "stem": "Dara Shikoh was a disciple of Mian Mir of the",
+   "options": [
+    "Qadiri order",
+    "Naqshbandi order",
+    "Suhrawardi order",
+    "Firdausi order"
+   ],
+   "answer": "Qadiri order",
+   "why": "Tradition says Mian Mir laid the foundation stone of the Harmandir Sahib.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "337d648d37",
+   "chapter": "03-bhakti-sufi",
+   "kind": "original",
+   "stem": "The Rishi order of Kashmir, led by Nund Rishi, was influenced by the woman mystic",
+   "options": [
+    "Lal Ded",
+    "Akkamahadevi",
+    "Janabai",
+    "Andal"
+   ],
+   "answer": "Lal Ded",
+   "why": "Lal Ded was a Shaiva mystic.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "1fb7b228a0",
+   "chapter": "03-bhakti-sufi",
+   "kind": "original",
+   "stem": "Wahdat-ul-wujud, the doctrine of unity of being, is linked with",
+   "options": [
+    "Ibn Arabi",
+    "Ahmad Sirhindi",
+    "Al-Biruni",
+    "Abul Fazl"
+   ],
+   "answer": "Ibn Arabi",
+   "why": "Sirhindi set wahdat-ul-shuhud against it.",
+   "difficulty": "hard"
+  },
+  {
+   "id": "cd03fbc396",
+   "chapter": "04-vijayanagara-regional-kingdoms",
+   "kind": "original",
+   "stem": "Harihara and Bukka founded Vijayanagara with the blessing of the sage",
+   "options": [
+    "Vidyaranya",
+    "Ramanuja",
+    "Madhvacharya",
+    "Basavanna"
+   ],
+   "answer": "Vidyaranya",
+   "why": "Vidyaranya is linked with the Sringeri matha.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "c9096ad5b3",
+   "chapter": "04-vijayanagara-regional-kingdoms",
+   "kind": "original",
+   "stem": "Arrange the dynasties of Vijayanagara in the order they ruled.",
+   "statements": [
+    "Tuluva",
+    "Sangama",
+    "Aravidu",
+    "Saluva"
+   ],
+   "tail": "Select the correct order.",
+   "options": [
+    "2-4-1-3",
+    "2-1-4-3",
+    "4-2-1-3",
+    "2-4-3-1"
+   ],
+   "answer": "2-4-1-3",
+   "why": "Sangama, Saluva, Tuluva, Aravidu.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "ceaa1e6701",
+   "chapter": "04-vijayanagara-regional-kingdoms",
+   "kind": "original",
+   "stem": "The Persian envoy Abdur Razzaq, who described the seven walls of Vijayanagara, came during the reign of",
+   "options": [
+    "Devaraya II",
+    "Devaraya I",
+    "Krishnadeva Raya",
+    "Achyuta Raya"
+   ],
+   "answer": "Devaraya II",
+   "why": "He was sent by Shah Rukh, Timur's son.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "bcb4a9b8b4",
+   "chapter": "04-vijayanagara-regional-kingdoms",
+   "kind": "original",
+   "stem": "The Italian traveller who visited Vijayanagara under Devaraya I was",
+   "options": [
+    "Nicolo Conti",
+    "Domingo Paes",
+    "Duarte Barbosa",
+    "Afanasy Nikitin"
+   ],
+   "answer": "Nicolo Conti",
+   "why": "Paes and Barbosa came a century later, under Krishnadeva Raya.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "c4cc9e15f7",
+   "chapter": "04-vijayanagara-regional-kingdoms",
+   "kind": "original",
+   "stem": "Devaraya II recruited Muslim cavalry and archers mainly to",
+   "options": [
+    "match the Bahmani armies",
+    "please the Delhi Sultan",
+    "guard the coast against the Portuguese",
+    "collect land revenue"
+   ],
+   "answer": "match the Bahmani armies",
+   "why": "He gave them land and built a mosque for them.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "fb513f12b0",
+   "chapter": "04-vijayanagara-regional-kingdoms",
+   "kind": "original",
+   "stem": "Krishnadeva Raya won Raichur in 1520 from",
+   "options": [
+    "Bijapur",
+    "the Gajapatis",
+    "Golconda",
+    "the Portuguese"
+   ],
+   "answer": "Bijapur",
+   "why": "He also took Udayagiri and Kondavidu from the Gajapatis of Odisha.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "aba96e0ffc",
+   "chapter": "04-vijayanagara-regional-kingdoms",
+   "kind": "original",
+   "stem": "Krishnadeva Raya let the Portuguese build a fort at Bhatkal mainly in return for",
+   "options": [
+    "a monopoly of horse supply",
+    "a share of the spice trade",
+    "naval help against the Mughals",
+    "Goa"
+   ],
+   "answer": "a monopoly of horse supply",
+   "why": "Horses were vital for war and the Portuguese also fought his rival Bijapur.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "fd78283811",
+   "chapter": "04-vijayanagara-regional-kingdoms",
+   "kind": "original",
+   "stem": "Amuktamalyada, written by Krishnadeva Raya, is a",
+   "options": [
+    "Telugu work on the story of Andal",
+    "Sanskrit play on Rama",
+    "Kannada work on statecraft only",
+    "Tamil hymn collection"
+   ],
+   "answer": "Telugu work on the story of Andal",
+   "why": "It also has sections on statecraft; he wrote Jambavati Kalyanam in Sanskrit.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "bf5e8634ca",
+   "chapter": "04-vijayanagara-regional-kingdoms",
+   "kind": "original",
+   "stem": "Allasani Peddana, called Andhra Kavita Pitamaha, was",
+   "options": [
+    "one of the Ashtadiggajas of Krishnadeva Raya",
+    "a Bahmani minister",
+    "a Kakatiya general",
+    "a Portuguese envoy"
+   ],
+   "answer": "one of the Ashtadiggajas of Krishnadeva Raya",
+   "why": "The Ashtadiggajas were eight Telugu poets at his court.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "3eb8e4f7b2",
+   "chapter": "04-vijayanagara-regional-kingdoms",
+   "kind": "original",
+   "stem": "The Portuguese traveller who compared Hampi in size with Rome was",
+   "options": [
+    "Domingo Paes",
+    "Fernao Nuniz",
+    "Duarte Barbosa",
+    "Vasco da Gama"
+   ],
+   "answer": "Domingo Paes",
+   "why": "Nuniz, a horse trader, described the court and its working women.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "4585606cb3",
+   "chapter": "04-vijayanagara-regional-kingdoms",
+   "kind": "original",
+   "stem": "Under the nayankara system of Vijayanagara, amaram was",
+   "options": [
+    "land given to military chiefs for keeping troops",
+    "a village council",
+    "a temple festival",
+    "a gold coin"
+   ],
+   "answer": "land given to military chiefs for keeping troops",
+   "why": "The chiefs became hereditary and later independent rulers.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "eafed2164d",
+   "chapter": "04-vijayanagara-regional-kingdoms",
+   "kind": "original",
+   "stem": "Which of the following kingdoms grew out of the Vijayanagara nayakas?",
+   "statements": [
+    "Madurai",
+    "Tanjore",
+    "Mysore (Wodeyars)"
+   ],
+   "tail": "Select the correct answer using the code given below.",
+   "options": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": "1, 2 and 3",
+   "why": "Ikkeri was another such state.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "4e42adba9e",
+   "chapter": "04-vijayanagara-regional-kingdoms",
+   "kind": "original",
+   "stem": "The ayagars of Vijayanagara villages were",
+   "options": [
+    "twelve village functionaries paid with tax-free land",
+    "military chiefs",
+    "temple dancers",
+    "foreign traders"
+   ],
+   "answer": "twelve village functionaries paid with tax-free land",
+   "why": "They included the headman, accountant (karnam) and watchman.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "5f3656b828",
+   "chapter": "04-vijayanagara-regional-kingdoms",
+   "kind": "original",
+   "stem": "The gold coin of Vijayanagara called pagoda by Europeans was the",
+   "options": [
+    "varaha",
+    "jital",
+    "tanka",
+    "dam"
+   ],
+   "answer": "varaha",
+   "why": "The pratap was half a varaha.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "dc80d2bd39",
+   "chapter": "04-vijayanagara-regional-kingdoms",
+   "kind": "original",
+   "stem": "The Mahanavami Dibba at Hampi is linked with",
+   "options": [
+    "the great Mahanavami festival",
+    "the royal mint",
+    "the elephant stables",
+    "the queen's bath"
+   ],
+   "answer": "the great Mahanavami festival",
+   "why": "Kings watched the festival from this platform.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "87de35960e",
+   "chapter": "04-vijayanagara-regional-kingdoms",
+   "kind": "original",
+   "stem": "The Bahmani kingdom was founded in 1347 at",
+   "options": [
+    "Gulbarga",
+    "Bidar",
+    "Bijapur",
+    "Golconda"
+   ],
+   "answer": "Gulbarga",
+   "why": "Its founder was Alauddin Hasan Bahman Shah; the capital later moved to Bidar.",
+   "difficulty": "easy"
+  },
+  {
+   "id": "a7ea77a5e6",
+   "chapter": "04-vijayanagara-regional-kingdoms",
+   "kind": "original",
+   "stem": "The Raichur doab, fought over by Vijayanagara and the Bahmanis, lies between",
+   "options": [
+    "the Krishna and Tungabhadra",
+    "the Godavari and Krishna",
+    "the Kaveri and Tungabhadra",
+    "the Narmada and Tapi"
+   ],
+   "answer": "the Krishna and Tungabhadra",
+   "why": "Its fertile land made it the main prize.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "617328c791",
+   "chapter": "04-vijayanagara-regional-kingdoms",
+   "kind": "original",
+   "stem": "Consider the following about Mahmud Gawan.",
+   "statements": [
+    "He was a Persian minister of the Bahmani kingdom.",
+    "He built a famous madrasa at Bidar.",
+    "He died fighting Vijayanagara at Talikota."
+   ],
+   "tail": "How many of the above statements are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "answer": "Only two",
+   "why": "He was executed in 1481 after a plot by rival noble factions.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "3e2f53b4f2",
+   "chapter": "04-vijayanagara-regional-kingdoms",
+   "kind": "original",
+   "stem": "The Russian traveller who visited the Bahmani kingdom in the 1470s was",
+   "options": [
+    "Afanasy Nikitin",
+    "Abdur Razzaq",
+    "Nicolo Conti",
+    "Marco Polo"
+   ],
+   "answer": "Afanasy Nikitin",
+   "why": "He came during Mahmud Gawan's time.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "883c217422",
+   "chapter": "04-vijayanagara-regional-kingdoms",
+   "kind": "original",
+   "stem": "Consider the following pairs (sultanate : dynasty).",
+   "statements": [
+    "Bijapur : Adil Shahi",
+    "Golconda : Qutb Shahi",
+    "Ahmednagar : Imad Shahi"
+   ],
+   "tail": "How many of the above pairs are correctly matched?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "answer": "Only two",
+   "why": "Ahmednagar was Nizam Shahi; Berar was Imad Shahi.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "6a5fd5510d",
+   "chapter": "04-vijayanagara-regional-kingdoms",
+   "kind": "original",
+   "stem": "The Charminar and the city of Hyderabad are associated with",
+   "options": [
+    "Muhammad Quli Qutb Shah",
+    "Ibrahim Adil Shah II",
+    "Malik Ambar",
+    "Hasan Gangu"
+   ],
+   "answer": "Muhammad Quli Qutb Shah",
+   "why": "He was also a poet in Dakhni Urdu.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "4e1cd81536",
+   "chapter": "04-vijayanagara-regional-kingdoms",
+   "kind": "original",
+   "stem": "Chand Bibi is remembered for defending",
+   "options": [
+    "Ahmednagar",
+    "Bijapur",
+    "Golconda",
+    "Vijayanagara"
+   ],
+   "answer": "Ahmednagar",
+   "why": "Malik Ambar later served the same Nizam Shahi kingdom.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "09b9421901",
+   "chapter": "04-vijayanagara-regional-kingdoms",
+   "kind": "original",
+   "stem": "At the battle of Talikota (1565), Vijayanagara's army was led by",
+   "options": [
+    "Aliya Rama Raya",
+    "Krishnadeva Raya",
+    "Achyuta Raya",
+    "Venkata II"
+   ],
+   "answer": "Aliya Rama Raya",
+   "why": "Four Deccan sultanates united against him and Hampi was sacked.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "41445cfa08",
+   "chapter": "04-vijayanagara-regional-kingdoms",
+   "kind": "original",
+   "stem": "After Talikota, the Aravidu rulers carried on from",
+   "options": [
+    "Penukonda and Chandragiri",
+    "Bidar and Gulbarga",
+    "Madurai and Tanjore",
+    "Warangal and Kondavidu"
+   ],
+   "answer": "Penukonda and Chandragiri",
+   "why": "The nayakas meanwhile became independent.",
+   "difficulty": "hard"
+  },
+  {
+   "id": "1256f7abca",
+   "chapter": "04-vijayanagara-regional-kingdoms",
+   "kind": "original",
+   "stem": "The city of Ahmedabad was founded in 1411 by",
+   "options": [
+    "Ahmad Shah",
+    "Mahmud Begarha",
+    "Bahadur Shah",
+    "Ahmad Shah Abdali"
+   ],
+   "answer": "Ahmad Shah",
+   "why": "Mahmud Begarha later took Girnar and Champaner.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "9206956eec",
+   "chapter": "04-vijayanagara-regional-kingdoms",
+   "kind": "original",
+   "stem": "Hoshang Shah's tomb, called the first marble building in India, is at",
+   "options": [
+    "Mandu",
+    "Chittor",
+    "Jaunpur",
+    "Ahmedabad"
+   ],
+   "answer": "Mandu",
+   "why": "Mandu was the capital of Malwa; the Jahaz Mahal is also there.",
+   "difficulty": "hard"
+  },
+  {
+   "id": "2842ccd7de",
+   "chapter": "04-vijayanagara-regional-kingdoms",
+   "kind": "original",
+   "stem": "The Vijay Stambh at Chittor and the fort of Kumbhalgarh were built by",
+   "options": [
+    "Rana Kumbha",
+    "Rana Sanga",
+    "Maharana Pratap",
+    "Rana Hammir"
+   ],
+   "answer": "Rana Kumbha",
+   "why": "Kumbha also wrote on music.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "b5599a1194",
+   "chapter": "04-vijayanagara-regional-kingdoms",
+   "kind": "original",
+   "stem": "Jaunpur under the Sharqi dynasty was called",
+   "options": [
+    "the Shiraz of India",
+    "the Rome of the East",
+    "the Gate of Makka",
+    "the city of victory"
+   ],
+   "answer": "the Shiraz of India",
+   "why": "The Atala Masjid is its best-known building.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "1909cc5b71",
+   "chapter": "04-vijayanagara-regional-kingdoms",
+   "kind": "original",
+   "stem": "Krittivasa, who wrote a Bengali Ramayana, worked in",
+   "options": [
+    "Bengal under its sultans",
+    "Kashmir under Zain-ul-Abidin",
+    "Assam under the Ahoms",
+    "Vijayanagara"
+   ],
+   "answer": "Bengal under its sultans",
+   "why": "The Ilyas Shahi and Hussain Shahi sultans patronised Bengali literature.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "09afa8f9d6",
+   "chapter": "04-vijayanagara-regional-kingdoms",
+   "kind": "original",
+   "stem": "Consider the following about Zain-ul-Abidin of Kashmir.",
+   "statements": [
+    "He abolished jizya.",
+    "He had the Mahabharata and Rajatarangini translated into Persian.",
+    "He was called Budshah, the great king."
+   ],
+   "tail": "How many of the above statements are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "answer": "All three",
+   "why": "He also brought crafts such as papier-mache and carpet weaving.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "54e2635218",
+   "chapter": "04-vijayanagara-regional-kingdoms",
+   "kind": "original",
+   "stem": "The paik system of the Ahoms was",
+   "options": [
+    "a system of labour service by adult males",
+    "a land tax",
+    "a temple grant",
+    "a naval force"
+   ],
+   "answer": "a system of labour service by adult males",
+   "why": "Paiks were organised into units called khels.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "6ffc57141c",
+   "chapter": "04-vijayanagara-regional-kingdoms",
+   "kind": "original",
+   "stem": "Lachit Borphukan defeated the Mughals in 1671 at the battle of",
+   "options": [
+    "Saraighat",
+    "Talikota",
+    "Haldighati",
+    "Raichur"
+   ],
+   "answer": "Saraighat",
+   "why": "The battle was fought on the Brahmaputra.",
+   "difficulty": "easy"
+  },
+  {
+   "id": "88f55ca39e",
+   "chapter": "04-vijayanagara-regional-kingdoms",
+   "kind": "original",
+   "stem": "The Moidams of Charaideo, a World Heritage site since 2024, are",
+   "options": [
+    "royal burial mounds of the Ahoms",
+    "Sufi shrines of Bengal",
+    "stepwells of Gujarat",
+    "forts of the Gonds"
+   ],
+   "answer": "royal burial mounds of the Ahoms",
+   "why": "The Ahoms came from Burma under Sukapha in 1228; their chronicles are the buranjis.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "457f6d82cd",
+   "chapter": "04-vijayanagara-regional-kingdoms",
+   "kind": "original",
+   "stem": "Rani Durgavati of Garha-Katanga died in 1564 fighting",
+   "options": [
+    "Akbar's general Asaf Khan",
+    "Sher Shah",
+    "the Bahmanis",
+    "the Portuguese"
+   ],
+   "answer": "Akbar's general Asaf Khan",
+   "why": "She ruled the Gond kingdom for her young son.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "382c2b0e51",
+   "chapter": "04-vijayanagara-regional-kingdoms",
+   "kind": "original",
+   "stem": "The Portuguese \"blue water policy\" of controlling the sea rather than land is linked with",
+   "options": [
+    "Francisco de Almeida",
+    "Afonso de Albuquerque",
+    "Vasco da Gama",
+    "Nuno da Cunha"
+   ],
+   "answer": "Francisco de Almeida",
+   "why": "He was the first Portuguese viceroy in India.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "4b6943395b",
+   "chapter": "04-vijayanagara-regional-kingdoms",
+   "kind": "original",
+   "stem": "Consider the following about Afonso de Albuquerque.",
+   "statements": [
+    "He captured Goa from Bijapur in 1510.",
+    "He introduced the cartaz system of passes for ships.",
+    "He banned mixed marriages between Portuguese and Indians."
+   ],
+   "tail": "How many of the above statements are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "answer": "Only two",
+   "why": "He encouraged mixed marriages.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "f396a4e6c7",
+   "chapter": "04-vijayanagara-regional-kingdoms",
+   "kind": "original",
+   "stem": "The east-coast headquarters of the Dutch for many years was",
+   "options": [
+    "Pulicat",
+    "Masulipatnam",
+    "Tranquebar",
+    "Pondicherry"
+   ],
+   "answer": "Pulicat",
+   "why": "Tranquebar belonged to the Danes and Pondicherry to the French.",
+   "difficulty": "hard"
+  },
+  {
+   "id": "1dd35aec97",
+   "chapter": "04-vijayanagara-regional-kingdoms",
+   "kind": "original",
+   "stem": "Which European power held Tranquebar and Serampore?",
+   "options": [
+    "The Danes",
+    "The Dutch",
+    "The French",
+    "The Portuguese"
+   ],
+   "answer": "The Danes",
+   "why": "The French founded Pondicherry in 1674.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "22a06a64b3",
+   "chapter": "05-marathas-successor-states",
+   "kind": "original",
+   "stem": "Historians today describe the 18th century after 1707 as",
+   "options": [
+    "a time of strong regional states, not a dark age",
+    "a dark age of total economic collapse",
+    "a period of firm Mughal control",
+    "a time of British rule over all India"
+   ],
+   "answer": "a time of strong regional states, not a dark age",
+   "why": "Bengal, Awadh, Hyderabad, Mysore and Punjab prospered; India lacked one strong centre.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "b83e9fcf6b",
+   "chapter": "05-marathas-successor-states",
+   "kind": "original",
+   "stem": "Which of the following helped the rise of Maratha power in the 17th century?",
+   "statements": [
+    "The hilly terrain of the Western Ghats",
+    "The Varkari bhakti tradition",
+    "Service in the Deccan sultanates"
+   ],
+   "tail": "Select the correct answer using the code given below.",
+   "options": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": "1, 2 and 3",
+   "why": "Shivaji's father Shahji Bhonsle served Ahmednagar and Bijapur.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "c3d5ca21a7",
+   "chapter": "05-marathas-successor-states",
+   "kind": "original",
+   "stem": "The Bijapur general killed by Shivaji in 1659 was",
+   "options": [
+    "Afzal Khan",
+    "Shaista Khan",
+    "Jai Singh",
+    "Malik Ambar"
+   ],
+   "answer": "Afzal Khan",
+   "why": "It was a turning point in Shivaji's rise.",
+   "difficulty": "easy"
+  },
+  {
+   "id": "6f79c3a6f6",
+   "chapter": "05-marathas-successor-states",
+   "kind": "original",
+   "stem": "By the Treaty of Purandar (1665), Shivaji",
+   "options": [
+    "gave up 23 forts to the Mughals",
+    "was crowned Chhatrapati",
+    "won chauth over the Deccan",
+    "ceded Surat to the English"
+   ],
+   "answer": "gave up 23 forts to the Mughals",
+   "why": "The treaty was signed with Aurangzeb's general Jai Singh.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "b1cd212bd3",
+   "chapter": "05-marathas-successor-states",
+   "kind": "original",
+   "stem": "Arrange the following events in Shivaji's life in order.",
+   "statements": [
+    "Escape from Agra",
+    "Coronation at Raigad",
+    "First raid on Surat",
+    "Treaty of Purandar"
+   ],
+   "tail": "Select the correct order.",
+   "options": [
+    "3-4-1-2",
+    "4-3-1-2",
+    "3-1-4-2",
+    "1-3-4-2"
+   ],
+   "answer": "3-4-1-2",
+   "why": "Surat 1664, Purandar 1665, Agra 1666, Raigad 1674.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "6afc134b4a",
+   "chapter": "05-marathas-successor-states",
+   "kind": "original",
+   "stem": "Ganimi kava, Shivaji's method of war, means",
+   "options": [
+    "guerrilla warfare",
+    "naval warfare",
+    "siege warfare",
+    "trench warfare"
+   ],
+   "answer": "guerrilla warfare",
+   "why": "He fought from a chain of hill forts.",
+   "difficulty": "easy"
+  },
+  {
+   "id": "d69e83bd15",
+   "chapter": "05-marathas-successor-states",
+   "kind": "original",
+   "stem": "In Shivaji's Ashtapradhan, the Amatya was in charge of",
+   "options": [
+    "finance",
+    "foreign affairs",
+    "justice",
+    "religion"
+   ],
+   "answer": "finance",
+   "why": "The Sumant handled foreign affairs, the Nyayadhish justice and the Panditrao religion.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "bad9551ba4",
+   "chapter": "05-marathas-successor-states",
+   "kind": "original",
+   "stem": "Consider the following about Shivaji's administration.",
+   "statements": [
+    "He preferred paying officials in cash to giving jagirs.",
+    "He built a navy against the Siddis of Janjira.",
+    "His home land revenue followed Malik Ambar's system."
+   ],
+   "tail": "How many of the above statements are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "answer": "All three",
+   "why": "He learnt from the Mughal jagir crisis.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "c173f5ddac",
+   "chapter": "05-marathas-successor-states",
+   "kind": "original",
+   "stem": "Chauth collected by the Marathas was",
+   "options": [
+    "one-fourth of the revenue of an area",
+    "one-tenth of the revenue as hereditary right",
+    "one-half of the produce",
+    "a tax on pilgrims"
+   ],
+   "answer": "one-fourth of the revenue of an area",
+   "why": "Sardeshmukhi was an extra one-tenth claimed as head deshmukh.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "d3041d3c86",
+   "chapter": "05-marathas-successor-states",
+   "kind": "original",
+   "stem": "After Rajaram's death, the Maratha fight against Aurangzeb was carried on by the regent",
+   "options": [
+    "Tarabai",
+    "Jijabai",
+    "Ahilyabai",
+    "Rani Durgavati"
+   ],
+   "answer": "Tarabai",
+   "why": "Rajaram had earlier moved to Jinji.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "6ed74bcd2c",
+   "chapter": "05-marathas-successor-states",
+   "kind": "original",
+   "stem": "In 1719 the Mughal emperor granted the Marathas chauth and sardeshmukhi of the six Deccan subas, thanks to",
+   "options": [
+    "Balaji Vishwanath",
+    "Baji Rao I",
+    "Nana Phadnavis",
+    "Madhav Rao I"
+   ],
+   "answer": "Balaji Vishwanath",
+   "why": "This made the protection money legal.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "d0388383e3",
+   "chapter": "05-marathas-successor-states",
+   "kind": "original",
+   "stem": "Baji Rao I defeated the Nizam in 1728 at",
+   "options": [
+    "Palkhed",
+    "Panipat",
+    "Shakarkheda",
+    "Salbai"
+   ],
+   "answer": "Palkhed",
+   "why": "He beat the Nizam again near Bhopal in 1738.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "adbb39ffb0",
+   "chapter": "05-marathas-successor-states",
+   "kind": "original",
+   "stem": "Bassein was captured from the Portuguese in 1739 by",
+   "options": [
+    "Chimaji Appa",
+    "Baji Rao I",
+    "Kanhoji Angre",
+    "Balaji Baji Rao"
+   ],
+   "answer": "Chimaji Appa",
+   "why": "He was Baji Rao I's brother.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "a886af17b6",
+   "chapter": "05-marathas-successor-states",
+   "kind": "original",
+   "stem": "Consider the following pairs (Maratha house : seat).",
+   "statements": [
+    "Gaekwads : Baroda",
+    "Holkars : Gwalior",
+    "Bhonsles : Nagpur"
+   ],
+   "tail": "How many of the above pairs are correctly matched?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "answer": "Only two",
+   "why": "The Holkars ruled from Indore; the Scindias from Gwalior.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "52f3246797",
+   "chapter": "05-marathas-successor-states",
+   "kind": "original",
+   "stem": "The Marathas reached Attock in 1758 under the Peshwa",
+   "options": [
+    "Balaji Baji Rao",
+    "Baji Rao I",
+    "Madhav Rao I",
+    "Baji Rao II"
+   ],
+   "answer": "Balaji Baji Rao",
+   "why": "He was also known as Nana Saheb.",
+   "difficulty": "hard"
+  },
+  {
+   "id": "7e220788be",
+   "chapter": "05-marathas-successor-states",
+   "kind": "original",
+   "stem": "In the Third Battle of Panipat (1761), Ahmad Shah Abdali was allied with",
+   "options": [
+    "the Rohillas and Shuja-ud-daula of Awadh",
+    "the Jats and Rajputs",
+    "the Sikhs and the Nizam",
+    "the British and the French"
+   ],
+   "answer": "the Rohillas and Shuja-ud-daula of Awadh",
+   "why": "The Marathas under Sadashiv Rao Bhau fought with no major allies.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "cf003254e7",
+   "chapter": "05-marathas-successor-states",
+   "kind": "original",
+   "stem": "Which of the following were causes of the Maratha defeat at Panipat in 1761?",
+   "statements": [
+    "Lack of allies because chauth had alienated neighbours",
+    "Shortage of food and many camp followers",
+    "Superior British artillery on Abdali's side"
+   ],
+   "tail": "Select the correct answer using the code given below.",
+   "options": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": "1 and 2 only",
+   "why": "The British were not at Panipat; Abdali used mobile cavalry and swivel guns.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "a48c57f405",
+   "chapter": "05-marathas-successor-states",
+   "kind": "original",
+   "stem": "The Peshwa who revived Maratha power after Panipat and restored Shah Alam II to Delhi (1771) was",
+   "options": [
+    "Madhav Rao I",
+    "Raghunath Rao",
+    "Baji Rao II",
+    "Narayan Rao"
+   ],
+   "answer": "Madhav Rao I",
+   "why": "The later quarrel of Raghunath Rao and Nana Phadnavis drew in the British.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "3c70722cff",
+   "chapter": "05-marathas-successor-states",
+   "kind": "original",
+   "stem": "The First Anglo-Maratha War (1775-82) ended with the Treaty of",
+   "options": [
+    "Salbai",
+    "Bassein",
+    "Purandar",
+    "Amritsar"
+   ],
+   "answer": "Salbai",
+   "why": "The third war of 1817-18 ended the Peshwa's rule.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "de3056b2f7",
+   "chapter": "05-marathas-successor-states",
+   "kind": "original",
+   "stem": "Nizam-ul-Mulk Asaf Jah made Hyderabad independent in 1724 after the battle of",
+   "options": [
+    "Shakarkheda",
+    "Palkhed",
+    "Buxar",
+    "Colachel"
+   ],
+   "answer": "Shakarkheda",
+   "why": "He was earlier the Mughal viceroy of the Deccan.",
+   "difficulty": "hard"
+  },
+  {
+   "id": "836ef214f3",
+   "chapter": "05-marathas-successor-states",
+   "kind": "original",
+   "stem": "The Nawabs of the Carnatic (Arcot) began as deputies of the",
+   "options": [
+    "Nizam of Hyderabad",
+    "Peshwa",
+    "Mughal emperor directly",
+    "Wodeyars of Mysore"
+   ],
+   "answer": "Nizam of Hyderabad",
+   "why": "Arcot's succession dispute became the stage for the Carnatic wars.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "26883b2bbb",
+   "chapter": "05-marathas-successor-states",
+   "kind": "original",
+   "stem": "Murshid Quli Khan of Bengal collected revenue through",
+   "options": [
+    "ijaradars (revenue farmers)",
+    "mansabdars",
+    "amaranayakas",
+    "misldars"
+   ],
+   "answer": "ijaradars (revenue farmers)",
+   "why": "This raised new big zamindars and the Jagat Seth bankers.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "1d81c25425",
+   "chapter": "05-marathas-successor-states",
+   "kind": "original",
+   "stem": "The bargis that Alivardi Khan of Bengal fought were",
+   "options": [
+    "Maratha raiders",
+    "Portuguese pirates",
+    "Afghan rebels",
+    "Ahom soldiers"
+   ],
+   "answer": "Maratha raiders",
+   "why": "Their raids hit Bengal in the 1740s.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "aa9bdf6b0b",
+   "chapter": "05-marathas-successor-states",
+   "kind": "original",
+   "stem": "The founder of the autonomous state of Awadh (1722) was",
+   "options": [
+    "Saadat Khan Burhan-ul-Mulk",
+    "Safdar Jang",
+    "Shuja-ud-daula",
+    "Asaf-ud-daula"
+   ],
+   "answer": "Saadat Khan Burhan-ul-Mulk",
+   "why": "Asaf-ud-daula later built the Bara Imambara as famine relief.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "ba232be668",
+   "chapter": "05-marathas-successor-states",
+   "kind": "original",
+   "stem": "Rohilkhand, with its centre at Bareilly, was founded by",
+   "options": [
+    "Ali Muhammad Khan and Afghan settlers",
+    "Ahmad Shah Durrani",
+    "Najib-ud-daula alone",
+    "Saadat Khan"
+   ],
+   "answer": "Ali Muhammad Khan and Afghan settlers",
+   "why": "It rose from Mughal weakness, not from Durrani's conquests.",
+   "difficulty": "hard"
+  },
+  {
+   "id": "3a136449c1",
+   "chapter": "05-marathas-successor-states",
+   "kind": "original",
+   "stem": "Consider the following about Tipu Sultan.",
+   "statements": [
+    "He used rocket artillery.",
+    "He planted a Tree of Liberty at Srirangapatna.",
+    "He signed the Treaty of Amritsar with the British."
+   ],
+   "tail": "How many of the above statements are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "answer": "Only two",
+   "why": "The Treaty of Amritsar (1809) was signed by Ranjit Singh.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "ebd24842de",
+   "chapter": "05-marathas-successor-states",
+   "kind": "original",
+   "stem": "Martanda Varma of Travancore defeated the Dutch in 1741 at",
+   "options": [
+    "Colachel",
+    "Bassein",
+    "Pulicat",
+    "Chinsura"
+   ],
+   "answer": "Colachel",
+   "why": "It was the first defeat of a European navy by an Indian state.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "bf0fae142c",
+   "chapter": "05-marathas-successor-states",
+   "kind": "original",
+   "stem": "Rakhi, collected by the Sikh misls, was",
+   "options": [
+    "a protection tax of about one-fifth of produce",
+    "a temple offering",
+    "a land grant",
+    "a war booty share"
+   ],
+   "answer": "a protection tax of about one-fifth of produce",
+   "why": "It worked much like the Maratha chauth.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "a550584797",
+   "chapter": "05-marathas-successor-states",
+   "kind": "original",
+   "stem": "Ranjit Singh belonged to the misl of the",
+   "options": [
+    "Sukerchakias",
+    "Bhangis",
+    "Ahluwalias",
+    "Phulkians"
+   ],
+   "answer": "Sukerchakias",
+   "why": "He took Lahore in 1799.",
+   "difficulty": "hard"
+  },
+  {
+   "id": "ceb6be4e88",
+   "chapter": "05-marathas-successor-states",
+   "kind": "original",
+   "stem": "The Treaty of Amritsar (1809) between Ranjit Singh and the British fixed the boundary along the",
+   "options": [
+    "Sutlej",
+    "Ravi",
+    "Beas",
+    "Indus"
+   ],
+   "answer": "Sutlej",
+   "why": "It stopped his expansion east of the river.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "0051aaadb5",
+   "chapter": "05-marathas-successor-states",
+   "kind": "original",
+   "stem": "Suraj Mal, called the Plato of the Jats, made strong the state of",
+   "options": [
+    "Bharatpur",
+    "Jaipur",
+    "Gwalior",
+    "Alwar"
+   ],
+   "answer": "Bharatpur",
+   "why": "He built the palace at Deeg.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "6c8ae7da8c",
+   "chapter": "05-marathas-successor-states",
+   "kind": "original",
+   "stem": "Sawai Jai Singh built Jantar Mantar observatories at several places. Which of the following is NOT one of them?",
+   "options": [
+    "Agra",
+    "Ujjain",
+    "Mathura",
+    "Varanasi"
+   ],
+   "answer": "Agra",
+   "why": "The others were at Delhi and Jaipur, whose observatory is a World Heritage site.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "374ac56641",
+   "chapter": "05-marathas-successor-states",
+   "kind": "original",
+   "stem": "Consider the following reasons for the Company's success over Indian powers.",
+   "statements": [
+    "Disunity among Indian states",
+    "Bengal's revenue and trade money",
+    "Subsidiary alliances and naval power"
+   ],
+   "tail": "How many of the above are valid reasons?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "answer": "All three",
+   "why": "Indian bankers such as the Jagat Seths also backed the Company.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "pyq-2022-d124dd",
+   "chapter": "03-bhakti-sufi",
+   "kind": "pyq",
+   "upsc": "2022",
+   "stem": "The world's second tallest statue in sitting pose of Ramanuja was inaugurated by the Prime Minister of India at Hyderabad recently. Which one of the following statements correctly represents the teachings of Ramanuja ?",
+   "options": [
+    "The best means of salvation was devotion.",
+    "Vedas are eternal, self-existent and wholly authoritative.",
+    "Logical arguments were essential means for the highest bliss.",
+    "Salvation was to be obtained through meditation."
+   ],
+   "answer": "The best means of salvation was devotion.",
+   "why": "Ramanuja taught that devotion and surrender to God is the best path to liberation."
+  }
+ ]
+}

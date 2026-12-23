@@ -17,6 +17,7 @@
     "@fontsource/dm-mono": "^5.3.1",
     "@supabase/supabase-js": "^2.120.1",
     "@tesseract.js-data/eng": "^1.0.0",
+    "@vercel/analytics": "^2.0.1",
     "gray-matter": "^4.0.3",
     "leaflet": "^1.9.4",
     "marked": "^18.4.2",
